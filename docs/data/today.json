@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28T20:45:37Z",
+  "generated_at": "2026-11-28T21:59:19Z",
   "date": "2026-11-28",
   "early_look": false,
   "model": "lightgbm",
-  "note": "Projections come from the PRA model (LightGBM trained on three seasons: recent form, minutes, opponent, pace and spread, rest, and teammates out). Lines from FanDuel/DraftKings (57 of 60 players have at least one). Colors show where the projection sits vs. the line: red below, gold about even, green above (a guide, not a bet signal). 0 cells are boxed: the model's chance beats the price's break-even by 2+ points.",
+  "note": "Projections come from the PRA model (LightGBM trained on three seasons: recent form, minutes, opponent, pace and spread, rest, and teammates out). Lines from FanDuel/DraftKings (60 of 60 players have at least one). Colors show where the projection sits vs. the line: red below, gold about even, green above (a guide, not a bet signal). 0 cells are boxed: the model's chance beats the price's break-even by 2+ points.",
   "lines_fetched_at": "2026-11-28T20:45:37Z",
   "unmatched_lines": [],
   "players": [
@@ -156,10 +156,10 @@
       "home": false,
       "time_et": "3:00 PM",
       "status": null,
-      "minutes": 36.0,
+      "minutes": 36.1,
       "stats": {
         "points": {
-          "proj": 27.1,
+          "proj": 27.2,
           "line": 24.5,
           "book": "DraftKings",
           "over": -123,
@@ -189,7 +189,7 @@
           "edge": 0.0
         },
         "pra": {
-          "proj": 41.7,
+          "proj": 41.8,
           "line": 39.5,
           "book": "DraftKings",
           "over": -115,
@@ -569,147 +569,6 @@
       ]
     },
     {
-      "player": "Anthony Davis",
-      "player_id": "6583",
-      "team": "WAS",
-      "opp": "ORL",
-      "home": true,
-      "time_et": "3:00 PM",
-      "status": "day-to-day",
-      "minutes": 35.3,
-      "stats": {
-        "points": {
-          "proj": 24.3,
-          "line": 22.5,
-          "book": "DraftKings",
-          "over": -105,
-          "under": -122,
-          "p_over": 0.482,
-          "call": null,
-          "edge": 0.0
-        },
-        "rebounds": {
-          "proj": 10.5,
-          "line": 10.5,
-          "book": "DraftKings",
-          "over": 107,
-          "under": -141,
-          "p_over": 0.446,
-          "call": null,
-          "edge": 0.0
-        },
-        "assists": {
-          "proj": 2.4,
-          "line": 2.5,
-          "book": "DraftKings",
-          "over": 143,
-          "under": -190,
-          "p_over": 0.377,
-          "call": null,
-          "edge": 0.0
-        },
-        "pra": {
-          "proj": 37.6,
-          "line": 34.5,
-          "book": "DraftKings",
-          "over": -117,
-          "under": -112,
-          "p_over": 0.508,
-          "call": null,
-          "edge": 0.0
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-16",
-          "pts": 23,
-          "reb": 4,
-          "ast": 0,
-          "pra": 27
-        },
-        {
-          "date": "2026-11-18",
-          "pts": 25,
-          "reb": 14,
-          "ast": 2,
-          "pra": 41
-        },
-        {
-          "date": "2026-11-20",
-          "pts": 36,
-          "reb": 11,
-          "ast": 3,
-          "pra": 50
-        },
-        {
-          "date": "2026-11-22",
-          "pts": 22,
-          "reb": 7,
-          "ast": 1,
-          "pra": 30
-        },
-        {
-          "date": "2026-11-24",
-          "pts": 33,
-          "reb": 13,
-          "ast": 1,
-          "pra": 47
-        }
-      ],
-      "l10": [
-        [
-          26,
-          10,
-          3
-        ],
-        [
-          44,
-          13,
-          1
-        ],
-        [
-          21,
-          13,
-          0
-        ],
-        [
-          30,
-          15,
-          4
-        ],
-        [
-          14,
-          8,
-          5
-        ],
-        [
-          23,
-          4,
-          0
-        ],
-        [
-          25,
-          14,
-          2
-        ],
-        [
-          36,
-          11,
-          3
-        ],
-        [
-          22,
-          7,
-          1
-        ],
-        [
-          33,
-          13,
-          1
-        ]
-      ]
-    },
-    {
       "player": "Brandon Miller",
       "player_id": "4433287",
       "team": "CHA",
@@ -996,7 +855,7 @@
       "home": false,
       "time_et": "3:00 PM",
       "status": null,
-      "minutes": 34.2,
+      "minutes": 34.3,
       "stats": {
         "points": {
           "proj": 21.9,
@@ -1029,12 +888,12 @@
           "edge": 0.0
         },
         "pra": {
-          "proj": 30.9,
+          "proj": 30.8,
           "line": 27.5,
           "book": "DraftKings",
           "over": -104,
           "under": -127,
-          "p_over": 0.483,
+          "p_over": 0.482,
           "call": null,
           "edge": 0.0
         }
@@ -1694,6 +1553,156 @@
       ]
     },
     {
+      "player": "AJ Dybantsa",
+      "player_id": "5142718",
+      "team": "WAS",
+      "opp": "ORL",
+      "home": true,
+      "time_et": "3:00 PM",
+      "status": null,
+      "minutes": 37.4,
+      "stats": {
+        "points": {
+          "proj": 19.5,
+          "line": 19.5,
+          "book": "DraftKings",
+          "over": -113,
+          "under": -112,
+          "p_over": 0.489,
+          "call": null,
+          "edge": 0.0
+        },
+        "rebounds": {
+          "proj": 8.5,
+          "line": 7.5,
+          "book": "DraftKings",
+          "over": -114,
+          "under": -115,
+          "p_over": 0.505,
+          "call": null,
+          "edge": 0.0
+        },
+        "assists": {
+          "proj": 4.4,
+          "line": 3.5,
+          "book": "DraftKings",
+          "over": -140,
+          "under": 107,
+          "p_over": 0.556,
+          "call": null,
+          "edge": 0.0
+        },
+        "pra": {
+          "proj": 31.6,
+          "line": 31.5,
+          "book": "DraftKings",
+          "over": -113,
+          "under": -116,
+          "p_over": 0.486,
+          "call": null,
+          "edge": 0.0
+        }
+      },
+      "last5": [
+        {
+          "date": "2026-11-16",
+          "pts": 21,
+          "reb": 5,
+          "ast": 3,
+          "pra": 29
+        },
+        {
+          "date": "2026-11-18",
+          "pts": 23,
+          "reb": 12,
+          "ast": 2,
+          "pra": 37
+        },
+        {
+          "date": "2026-11-20",
+          "pts": 20,
+          "reb": 10,
+          "ast": 6,
+          "pra": 36
+        },
+        {
+          "date": "2026-11-22",
+          "pts": 16,
+          "reb": 8,
+          "ast": 6,
+          "pra": 30
+        },
+        {
+          "date": "2026-11-24",
+          "pts": 20,
+          "reb": 11,
+          "ast": 7,
+          "pra": 38
+        }
+      ],
+      "l10": [
+        [
+          19,
+          6,
+          3
+        ],
+        [
+          21,
+          8,
+          1
+        ],
+        [
+          13,
+          4,
+          2
+        ],
+        [
+          5,
+          8,
+          4
+        ],
+        [
+          16,
+          7,
+          1
+        ],
+        [
+          21,
+          5,
+          3
+        ],
+        [
+          23,
+          12,
+          2
+        ],
+        [
+          20,
+          10,
+          6
+        ],
+        [
+          16,
+          8,
+          6
+        ],
+        [
+          20,
+          11,
+          7
+        ]
+      ],
+      "since": {
+        "delta": {
+          "points": 0.8,
+          "rebounds": 0.7,
+          "assists": 0.4,
+          "pra": 2.0
+        },
+        "call_flips": {}
+      }
+    },
+    {
       "player": "Michael Porter Jr.",
       "player_id": "4278104",
       "team": "BKN",
@@ -1832,181 +1841,52 @@
       ]
     },
     {
-      "player": "Cormac Ryan",
-      "player_id": "4397114",
-      "team": "MIL",
-      "opp": "OKC",
-      "home": true,
-      "time_et": "6:00 PM",
-      "status": null,
-      "minutes": 35.0,
-      "stats": {
-        "points": {
-          "proj": 19.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 4.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 3.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 26.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-04-05",
-          "pts": 21,
-          "reb": 4,
-          "ast": 3,
-          "pra": 28
-        },
-        {
-          "date": "2026-04-07",
-          "pts": 14,
-          "reb": 5,
-          "ast": 2,
-          "pra": 21
-        },
-        {
-          "date": "2026-04-08",
-          "pts": 16,
-          "reb": 0,
-          "ast": 0,
-          "pra": 16
-        },
-        {
-          "date": "2026-04-10",
-          "pts": 28,
-          "reb": 5,
-          "ast": 3,
-          "pra": 36
-        },
-        {
-          "date": "2026-04-12",
-          "pts": 22,
-          "reb": 10,
-          "ast": 4,
-          "pra": 36
-        }
-      ],
-      "l10": [
-        [
-          2,
-          0,
-          0
-        ],
-        [
-          0,
-          1,
-          0
-        ],
-        [
-          13,
-          0,
-          0
-        ],
-        [
-          25,
-          2,
-          4
-        ],
-        [
-          11,
-          1,
-          2
-        ],
-        [
-          21,
-          4,
-          3
-        ],
-        [
-          14,
-          5,
-          2
-        ],
-        [
-          16,
-          0,
-          0
-        ],
-        [
-          28,
-          5,
-          3
-        ],
-        [
-          22,
-          10,
-          4
-        ]
-      ]
-    },
-    {
-      "player": "AJ Dybantsa",
-      "player_id": "5142718",
+      "player": "Kyshawn George",
+      "player_id": "5174563",
       "team": "WAS",
       "opp": "ORL",
       "home": true,
       "time_et": "3:00 PM",
       "status": null,
-      "minutes": 37.0,
+      "minutes": 35.0,
       "stats": {
         "points": {
-          "proj": 18.7,
-          "line": 19.5,
+          "proj": 18.6,
+          "line": 17.5,
           "book": "DraftKings",
-          "over": -113,
-          "under": -112,
-          "p_over": 0.484,
+          "over": -121,
+          "under": -105,
+          "p_over": 0.511,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
-          "proj": 7.8,
-          "line": 7.5,
+          "proj": 4.8,
+          "line": 4.5,
           "book": "DraftKings",
-          "over": -114,
-          "under": -115,
-          "p_over": 0.494,
+          "over": -120,
+          "under": -110,
+          "p_over": 0.504,
           "call": null,
           "edge": 0.0
         },
         "assists": {
           "proj": 4.0,
-          "line": 3.5,
+          "line": 4.5,
           "book": "DraftKings",
-          "over": -140,
-          "under": 107,
-          "p_over": 0.546,
+          "over": 107,
+          "under": -141,
+          "p_over": 0.432,
           "call": null,
           "edge": 0.0
         },
         "pra": {
-          "proj": 29.6,
-          "line": 31.5,
+          "proj": 28.5,
+          "line": 27.5,
           "book": "DraftKings",
-          "over": -113,
-          "under": -116,
-          "p_over": 0.477,
+          "over": -110,
+          "under": -119,
+          "p_over": 0.485,
           "call": null,
           "edge": 0.0
         }
@@ -2014,92 +1894,101 @@
       "last5": [
         {
           "date": "2026-11-16",
-          "pts": 21,
-          "reb": 5,
-          "ast": 3,
-          "pra": 29
+          "pts": 18,
+          "reb": 6,
+          "ast": 1,
+          "pra": 25
         },
         {
           "date": "2026-11-18",
-          "pts": 23,
-          "reb": 12,
-          "ast": 2,
-          "pra": 37
+          "pts": 20,
+          "reb": 2,
+          "ast": 4,
+          "pra": 26
         },
         {
           "date": "2026-11-20",
-          "pts": 20,
-          "reb": 10,
-          "ast": 6,
-          "pra": 36
+          "pts": 11,
+          "reb": 7,
+          "ast": 5,
+          "pra": 23
         },
         {
           "date": "2026-11-22",
-          "pts": 16,
-          "reb": 8,
-          "ast": 6,
-          "pra": 30
+          "pts": 24,
+          "reb": 3,
+          "ast": 4,
+          "pra": 31
         },
         {
           "date": "2026-11-24",
-          "pts": 20,
-          "reb": 11,
-          "ast": 7,
-          "pra": 38
+          "pts": 24,
+          "reb": 9,
+          "ast": 3,
+          "pra": 36
         }
       ],
       "l10": [
         [
-          19,
-          6,
-          3
+          14,
+          7,
+          6
         ],
         [
-          21,
-          8,
-          1
-        ],
-        [
-          13,
-          4,
+          12,
+          3,
           2
         ],
         [
-          5,
-          8,
+          25,
+          9,
+          3
+        ],
+        [
+          14,
+          1,
+          5
+        ],
+        [
+          11,
+          2,
           4
         ],
         [
-          16,
-          7,
+          18,
+          6,
           1
         ],
         [
-          21,
-          5,
-          3
-        ],
-        [
-          23,
-          12,
-          2
-        ],
-        [
           20,
-          10,
-          6
+          2,
+          4
         ],
         [
-          16,
-          8,
-          6
-        ],
-        [
-          20,
           11,
-          7
+          7,
+          5
+        ],
+        [
+          24,
+          3,
+          4
+        ],
+        [
+          24,
+          9,
+          3
         ]
-      ]
+      ],
+      "since": {
+        "delta": {
+          "points": 0.9,
+          "rebounds": 0.1,
+          "assists": 0.1,
+          "pra": 2.1
+        },
+        "call_flips": {}
+      }
     },
     {
       "player": "Andrew Nembhard",
@@ -2384,6 +2273,147 @@
       ]
     },
     {
+      "player": "Trae Young",
+      "player_id": "4277905",
+      "team": "WAS",
+      "opp": "ORL",
+      "home": true,
+      "time_et": "3:00 PM",
+      "status": null,
+      "minutes": 34.1,
+      "stats": {
+        "points": {
+          "proj": 18.2,
+          "line": 17.5,
+          "book": "DraftKings",
+          "over": -102,
+          "under": -125,
+          "p_over": 0.469,
+          "call": null,
+          "edge": 0.0
+        },
+        "rebounds": {
+          "proj": 2.9,
+          "line": 2.5,
+          "book": "DraftKings",
+          "over": -107,
+          "under": -123,
+          "p_over": 0.481,
+          "call": null,
+          "edge": 0.0
+        },
+        "assists": {
+          "proj": 9.1,
+          "line": 8.5,
+          "book": "DraftKings",
+          "over": 101,
+          "under": -133,
+          "p_over": 0.467,
+          "call": null,
+          "edge": 0.0
+        },
+        "pra": {
+          "proj": 30.3,
+          "line": 28.5,
+          "book": "DraftKings",
+          "over": -111,
+          "under": -119,
+          "p_over": 0.49,
+          "call": null,
+          "edge": 0.0
+        }
+      },
+      "last5": [
+        {
+          "date": "2026-11-16",
+          "pts": 13,
+          "reb": 2,
+          "ast": 12,
+          "pra": 27
+        },
+        {
+          "date": "2026-11-18",
+          "pts": 11,
+          "reb": 1,
+          "ast": 8,
+          "pra": 20
+        },
+        {
+          "date": "2026-11-20",
+          "pts": 16,
+          "reb": 2,
+          "ast": 5,
+          "pra": 23
+        },
+        {
+          "date": "2026-11-22",
+          "pts": 11,
+          "reb": 4,
+          "ast": 11,
+          "pra": 26
+        },
+        {
+          "date": "2026-11-24",
+          "pts": 17,
+          "reb": 0,
+          "ast": 12,
+          "pra": 29
+        }
+      ],
+      "l10": [
+        [
+          4,
+          5,
+          3
+        ],
+        [
+          20,
+          1,
+          7
+        ],
+        [
+          15,
+          3,
+          4
+        ],
+        [
+          37,
+          2,
+          14
+        ],
+        [
+          0,
+          1,
+          8
+        ],
+        [
+          13,
+          2,
+          12
+        ],
+        [
+          11,
+          1,
+          8
+        ],
+        [
+          16,
+          2,
+          5
+        ],
+        [
+          11,
+          4,
+          11
+        ],
+        [
+          17,
+          0,
+          12
+        ]
+      ]
+    },
+    {
       "player": "Matas Buzelis",
       "player_id": "4711294",
       "team": "CHI",
@@ -2662,288 +2692,6 @@
           18,
           10,
           4
-        ]
-      ]
-    },
-    {
-      "player": "Kyshawn George",
-      "player_id": "5174563",
-      "team": "WAS",
-      "opp": "ORL",
-      "home": true,
-      "time_et": "3:00 PM",
-      "status": null,
-      "minutes": 35.2,
-      "stats": {
-        "points": {
-          "proj": 17.7,
-          "line": 17.5,
-          "book": "DraftKings",
-          "over": -121,
-          "under": -105,
-          "p_over": 0.504,
-          "call": null,
-          "edge": 0.0
-        },
-        "rebounds": {
-          "proj": 4.7,
-          "line": 4.5,
-          "book": "DraftKings",
-          "over": -120,
-          "under": -110,
-          "p_over": 0.501,
-          "call": null,
-          "edge": 0.0
-        },
-        "assists": {
-          "proj": 3.9,
-          "line": 4.5,
-          "book": "DraftKings",
-          "over": 107,
-          "under": -141,
-          "p_over": 0.429,
-          "call": null,
-          "edge": 0.0
-        },
-        "pra": {
-          "proj": 26.4,
-          "line": 27.5,
-          "book": "DraftKings",
-          "over": -110,
-          "under": -119,
-          "p_over": 0.474,
-          "call": null,
-          "edge": 0.0
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-16",
-          "pts": 18,
-          "reb": 6,
-          "ast": 1,
-          "pra": 25
-        },
-        {
-          "date": "2026-11-18",
-          "pts": 20,
-          "reb": 2,
-          "ast": 4,
-          "pra": 26
-        },
-        {
-          "date": "2026-11-20",
-          "pts": 11,
-          "reb": 7,
-          "ast": 5,
-          "pra": 23
-        },
-        {
-          "date": "2026-11-22",
-          "pts": 24,
-          "reb": 3,
-          "ast": 4,
-          "pra": 31
-        },
-        {
-          "date": "2026-11-24",
-          "pts": 24,
-          "reb": 9,
-          "ast": 3,
-          "pra": 36
-        }
-      ],
-      "l10": [
-        [
-          14,
-          7,
-          6
-        ],
-        [
-          12,
-          3,
-          2
-        ],
-        [
-          25,
-          9,
-          3
-        ],
-        [
-          14,
-          1,
-          5
-        ],
-        [
-          11,
-          2,
-          4
-        ],
-        [
-          18,
-          6,
-          1
-        ],
-        [
-          20,
-          2,
-          4
-        ],
-        [
-          11,
-          7,
-          5
-        ],
-        [
-          24,
-          3,
-          4
-        ],
-        [
-          24,
-          9,
-          3
-        ]
-      ]
-    },
-    {
-      "player": "Trae Young",
-      "player_id": "4277905",
-      "team": "WAS",
-      "opp": "ORL",
-      "home": true,
-      "time_et": "3:00 PM",
-      "status": null,
-      "minutes": 34.3,
-      "stats": {
-        "points": {
-          "proj": 17.4,
-          "line": 17.5,
-          "book": "DraftKings",
-          "over": -102,
-          "under": -125,
-          "p_over": 0.464,
-          "call": null,
-          "edge": 0.0
-        },
-        "rebounds": {
-          "proj": 2.8,
-          "line": 2.5,
-          "book": "DraftKings",
-          "over": -107,
-          "under": -123,
-          "p_over": 0.478,
-          "call": null,
-          "edge": 0.0
-        },
-        "assists": {
-          "proj": 8.9,
-          "line": 8.5,
-          "book": "DraftKings",
-          "over": 101,
-          "under": -133,
-          "p_over": 0.465,
-          "call": null,
-          "edge": 0.0
-        },
-        "pra": {
-          "proj": 29.2,
-          "line": 28.5,
-          "book": "DraftKings",
-          "over": -111,
-          "under": -119,
-          "p_over": 0.484,
-          "call": null,
-          "edge": 0.0
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-16",
-          "pts": 13,
-          "reb": 2,
-          "ast": 12,
-          "pra": 27
-        },
-        {
-          "date": "2026-11-18",
-          "pts": 11,
-          "reb": 1,
-          "ast": 8,
-          "pra": 20
-        },
-        {
-          "date": "2026-11-20",
-          "pts": 16,
-          "reb": 2,
-          "ast": 5,
-          "pra": 23
-        },
-        {
-          "date": "2026-11-22",
-          "pts": 11,
-          "reb": 4,
-          "ast": 11,
-          "pra": 26
-        },
-        {
-          "date": "2026-11-24",
-          "pts": 17,
-          "reb": 0,
-          "ast": 12,
-          "pra": 29
-        }
-      ],
-      "l10": [
-        [
-          4,
-          5,
-          3
-        ],
-        [
-          20,
-          1,
-          7
-        ],
-        [
-          15,
-          3,
-          4
-        ],
-        [
-          37,
-          2,
-          14
-        ],
-        [
-          0,
-          1,
-          8
-        ],
-        [
-          13,
-          2,
-          12
-        ],
-        [
-          11,
-          1,
-          8
-        ],
-        [
-          16,
-          2,
-          5
-        ],
-        [
-          11,
-          4,
-          11
-        ],
-        [
-          17,
-          0,
-          12
         ]
       ]
     },
@@ -3237,7 +2985,7 @@
       "home": false,
       "time_et": "3:00 PM",
       "status": null,
-      "minutes": 32.3,
+      "minutes": 32.0,
       "stats": {
         "points": {
           "proj": 15.4,
@@ -3270,12 +3018,12 @@
           "edge": 0.0
         },
         "pra": {
-          "proj": 24.1,
+          "proj": 24.2,
           "line": 21.5,
           "book": "DraftKings",
           "over": -111,
           "under": -119,
-          "p_over": 0.494,
+          "p_over": 0.495,
           "call": null,
           "edge": 0.0
         }
@@ -3371,6 +3119,148 @@
       ]
     },
     {
+      "player": "Wendell Carter Jr.",
+      "player_id": "4277847",
+      "team": "ORL",
+      "opp": "WAS",
+      "home": false,
+      "time_et": "3:00 PM",
+      "status": null,
+      "minutes": 34.1,
+      "stats": {
+        "points": {
+          "proj": 15.2,
+          "line": 11.5,
+          "book": "DraftKings",
+          "over": 102,
+          "under": -130,
+          "p_over": 0.484,
+          "call": null,
+          "edge": 0.0
+        },
+        "rebounds": {
+          "proj": 10.4,
+          "line": 7.5,
+          "book": "DraftKings",
+          "over": -133,
+          "under": 101,
+          "p_over": 0.567,
+          "call": null,
+          "edge": 0.0
+        },
+        "assists": {
+          "proj": 2.4,
+          "line": 1.5,
+          "book": "DraftKings",
+          "over": -139,
+          "under": 106,
+          "p_over": 0.558,
+          "call": null,
+          "edge": 0.0,
+          "flag": "far"
+        },
+        "pra": {
+          "proj": 27.7,
+          "line": 21.5,
+          "book": "DraftKings",
+          "over": -115,
+          "under": -115,
+          "p_over": 0.521,
+          "call": null,
+          "edge": 0.0
+        }
+      },
+      "last5": [
+        {
+          "date": "2026-11-16",
+          "pts": 10,
+          "reb": 3,
+          "ast": 1,
+          "pra": 14
+        },
+        {
+          "date": "2026-11-18",
+          "pts": 15,
+          "reb": 8,
+          "ast": 3,
+          "pra": 26
+        },
+        {
+          "date": "2026-11-20",
+          "pts": 8,
+          "reb": 8,
+          "ast": 2,
+          "pra": 18
+        },
+        {
+          "date": "2026-11-22",
+          "pts": 9,
+          "reb": 6,
+          "ast": 3,
+          "pra": 18
+        },
+        {
+          "date": "2026-11-24",
+          "pts": 9,
+          "reb": 13,
+          "ast": 2,
+          "pra": 24
+        }
+      ],
+      "l10": [
+        [
+          27,
+          13,
+          2
+        ],
+        [
+          19,
+          11,
+          0
+        ],
+        [
+          8,
+          11,
+          1
+        ],
+        [
+          9,
+          7,
+          3
+        ],
+        [
+          12,
+          8,
+          0
+        ],
+        [
+          10,
+          3,
+          1
+        ],
+        [
+          15,
+          8,
+          3
+        ],
+        [
+          8,
+          8,
+          2
+        ],
+        [
+          9,
+          6,
+          3
+        ],
+        [
+          9,
+          13,
+          2
+        ]
+      ]
+    },
+    {
       "player": "Tristan da Silva",
       "player_id": "4702382",
       "team": "ORL",
@@ -3378,15 +3268,15 @@
       "home": false,
       "time_et": "3:00 PM",
       "status": null,
-      "minutes": 29.8,
+      "minutes": 29.7,
       "stats": {
         "points": {
-          "proj": 15.3,
+          "proj": 15.1,
           "line": 13.5,
           "book": "DraftKings",
           "over": -121,
           "under": -105,
-          "p_over": 0.516,
+          "p_over": 0.515,
           "call": null,
           "edge": 0.0
         },
@@ -3408,7 +3298,7 @@
           "under": null
         },
         "pra": {
-          "proj": 21.8,
+          "proj": 21.7,
           "line": null,
           "book": null,
           "over": null,
@@ -3502,144 +3392,6 @@
           16,
           3,
           1
-        ]
-      ]
-    },
-    {
-      "player": "Wendell Carter Jr.",
-      "player_id": "4277847",
-      "team": "ORL",
-      "opp": "WAS",
-      "home": false,
-      "time_et": "3:00 PM",
-      "status": null,
-      "minutes": 34.0,
-      "stats": {
-        "points": {
-          "proj": 15.2,
-          "line": 11.5,
-          "book": "DraftKings",
-          "over": 102,
-          "under": -130,
-          "p_over": 0.484,
-          "call": null,
-          "edge": 0.0
-        },
-        "rebounds": {
-          "proj": 10.4,
-          "line": 7.5,
-          "book": "DraftKings",
-          "over": -133,
-          "under": 101,
-          "p_over": 0.567,
-          "call": null,
-          "edge": 0.0
-        },
-        "assists": {
-          "proj": 2.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 27.8,
-          "line": 21.5,
-          "book": "DraftKings",
-          "over": -115,
-          "under": -115,
-          "p_over": 0.522,
-          "call": null,
-          "edge": 0.0
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-16",
-          "pts": 10,
-          "reb": 3,
-          "ast": 1,
-          "pra": 14
-        },
-        {
-          "date": "2026-11-18",
-          "pts": 15,
-          "reb": 8,
-          "ast": 3,
-          "pra": 26
-        },
-        {
-          "date": "2026-11-20",
-          "pts": 8,
-          "reb": 8,
-          "ast": 2,
-          "pra": 18
-        },
-        {
-          "date": "2026-11-22",
-          "pts": 9,
-          "reb": 6,
-          "ast": 3,
-          "pra": 18
-        },
-        {
-          "date": "2026-11-24",
-          "pts": 9,
-          "reb": 13,
-          "ast": 2,
-          "pra": 24
-        }
-      ],
-      "l10": [
-        [
-          27,
-          13,
-          2
-        ],
-        [
-          19,
-          11,
-          0
-        ],
-        [
-          8,
-          11,
-          1
-        ],
-        [
-          9,
-          7,
-          3
-        ],
-        [
-          12,
-          8,
-          0
-        ],
-        [
-          10,
-          3,
-          1
-        ],
-        [
-          15,
-          8,
-          3
-        ],
-        [
-          8,
-          8,
-          2
-        ],
-        [
-          9,
-          6,
-          3
-        ],
-        [
-          9,
-          13,
-          2
         ]
       ]
     },
@@ -4780,10 +4532,13 @@
       "stats": {
         "points": {
           "proj": 14.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 12.5,
+          "book": "DraftKings",
+          "over": -112,
+          "under": -114,
+          "p_over": 0.497,
+          "call": null,
+          "edge": 0.0
         },
         "rebounds": {
           "proj": 2.4,
@@ -4794,17 +4549,23 @@
         },
         "assists": {
           "proj": 3.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 3.5,
+          "book": "DraftKings",
+          "over": -112,
+          "under": -117,
+          "p_over": 0.491,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 20.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 18.5,
+          "book": "DraftKings",
+          "over": -110,
+          "under": -119,
+          "p_over": 0.489,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -5464,6 +5225,156 @@
       ]
     },
     {
+      "player": "Alex Sarr",
+      "player_id": "5160992",
+      "team": "WAS",
+      "opp": "ORL",
+      "home": true,
+      "time_et": "3:00 PM",
+      "status": null,
+      "minutes": 29.0,
+      "stats": {
+        "points": {
+          "proj": 13.0,
+          "line": 11.5,
+          "book": "DraftKings",
+          "over": 101,
+          "under": -129,
+          "p_over": 0.468,
+          "call": null,
+          "edge": 0.0
+        },
+        "rebounds": {
+          "proj": 7.4,
+          "line": 7.5,
+          "book": "DraftKings",
+          "over": 105,
+          "under": -138,
+          "p_over": 0.446,
+          "call": null,
+          "edge": 0.0
+        },
+        "assists": {
+          "proj": 2.0,
+          "line": 1.5,
+          "book": "DraftKings",
+          "over": -127,
+          "under": -104,
+          "p_over": 0.525,
+          "call": null,
+          "edge": 0.0
+        },
+        "pra": {
+          "proj": 21.5,
+          "line": 20.5,
+          "book": "DraftKings",
+          "over": -106,
+          "under": -124,
+          "p_over": 0.476,
+          "call": null,
+          "edge": 0.0
+        }
+      },
+      "last5": [
+        {
+          "date": "2026-11-16",
+          "pts": 6,
+          "reb": 4,
+          "ast": 1,
+          "pra": 11
+        },
+        {
+          "date": "2026-11-18",
+          "pts": 13,
+          "reb": 2,
+          "ast": 3,
+          "pra": 18
+        },
+        {
+          "date": "2026-11-20",
+          "pts": 3,
+          "reb": 3,
+          "ast": 0,
+          "pra": 6
+        },
+        {
+          "date": "2026-11-22",
+          "pts": 10,
+          "reb": 9,
+          "ast": 2,
+          "pra": 21
+        },
+        {
+          "date": "2026-11-24",
+          "pts": 7,
+          "reb": 2,
+          "ast": 0,
+          "pra": 9
+        }
+      ],
+      "l10": [
+        [
+          15,
+          14,
+          1
+        ],
+        [
+          4,
+          8,
+          0
+        ],
+        [
+          5,
+          8,
+          0
+        ],
+        [
+          30,
+          9,
+          2
+        ],
+        [
+          25,
+          9,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          13,
+          2,
+          3
+        ],
+        [
+          3,
+          3,
+          0
+        ],
+        [
+          10,
+          9,
+          2
+        ],
+        [
+          7,
+          2,
+          0
+        ]
+      ],
+      "since": {
+        "delta": {
+          "points": 1.6,
+          "rebounds": 0.7,
+          "assists": 0.3,
+          "pra": 2.4
+        },
+        "call_flips": {}
+      }
+    },
+    {
       "player": "Anfernee Simons",
       "player_id": "4351851",
       "team": "PHI",
@@ -5757,10 +5668,13 @@
       "stats": {
         "points": {
           "proj": 12.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 10.5,
+          "book": "DraftKings",
+          "over": -109,
+          "under": -116,
+          "p_over": 0.495,
+          "call": null,
+          "edge": 0.0
         },
         "rebounds": {
           "proj": 7.8,
@@ -6168,17 +6082,23 @@
       "stats": {
         "points": {
           "proj": 11.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 11.5,
+          "book": "DraftKings",
+          "over": -111,
+          "under": -115,
+          "p_over": 0.484,
+          "call": null,
+          "edge": 0.0
         },
         "rebounds": {
           "proj": 4.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 4.5,
+          "book": "DraftKings",
+          "over": 101,
+          "under": -133,
+          "p_over": 0.455,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 2.2,
@@ -6422,144 +6342,6 @@
         [
           10,
           3,
-          0
-        ]
-      ]
-    },
-    {
-      "player": "Alex Sarr",
-      "player_id": "5160992",
-      "team": "WAS",
-      "opp": "ORL",
-      "home": true,
-      "time_et": "3:00 PM",
-      "status": null,
-      "minutes": 27.8,
-      "stats": {
-        "points": {
-          "proj": 11.4,
-          "line": 11.5,
-          "book": "DraftKings",
-          "over": 101,
-          "under": -129,
-          "p_over": 0.455,
-          "call": null,
-          "edge": 0.0
-        },
-        "rebounds": {
-          "proj": 6.7,
-          "line": 7.5,
-          "book": "DraftKings",
-          "over": 105,
-          "under": -138,
-          "p_over": 0.436,
-          "call": null,
-          "edge": 0.0
-        },
-        "assists": {
-          "proj": 1.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 19.1,
-          "line": 20.5,
-          "book": "DraftKings",
-          "over": -106,
-          "under": -124,
-          "p_over": 0.462,
-          "call": null,
-          "edge": 0.0
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-16",
-          "pts": 6,
-          "reb": 4,
-          "ast": 1,
-          "pra": 11
-        },
-        {
-          "date": "2026-11-18",
-          "pts": 13,
-          "reb": 2,
-          "ast": 3,
-          "pra": 18
-        },
-        {
-          "date": "2026-11-20",
-          "pts": 3,
-          "reb": 3,
-          "ast": 0,
-          "pra": 6
-        },
-        {
-          "date": "2026-11-22",
-          "pts": 10,
-          "reb": 9,
-          "ast": 2,
-          "pra": 21
-        },
-        {
-          "date": "2026-11-24",
-          "pts": 7,
-          "reb": 2,
-          "ast": 0,
-          "pra": 9
-        }
-      ],
-      "l10": [
-        [
-          15,
-          14,
-          1
-        ],
-        [
-          4,
-          8,
-          0
-        ],
-        [
-          5,
-          8,
-          0
-        ],
-        [
-          30,
-          9,
-          2
-        ],
-        [
-          25,
-          9,
-          2
-        ],
-        [
-          6,
-          4,
-          1
-        ],
-        [
-          13,
-          2,
-          3
-        ],
-        [
-          3,
-          3,
-          0
-        ],
-        [
-          10,
-          9,
-          2
-        ],
-        [
-          7,
-          2,
           0
         ]
       ]
@@ -6988,6 +6770,147 @@
       ]
     },
     {
+      "player": "Egor Demin",
+      "player_id": "5175643",
+      "team": "BKN",
+      "opp": "CHA",
+      "home": false,
+      "time_et": "4:00 PM",
+      "status": null,
+      "minutes": 22.7,
+      "stats": {
+        "points": {
+          "proj": 10.6,
+          "line": 9.5,
+          "book": "DraftKings",
+          "over": -115,
+          "under": -111,
+          "p_over": 0.499,
+          "call": null,
+          "edge": 0.0
+        },
+        "rebounds": {
+          "proj": 2.4,
+          "line": 2.5,
+          "book": "DraftKings",
+          "over": -111,
+          "under": -118,
+          "p_over": 0.474,
+          "call": null,
+          "edge": 0.0
+        },
+        "assists": {
+          "proj": 2.5,
+          "line": 2.5,
+          "book": "DraftKings",
+          "over": -115,
+          "under": -115,
+          "p_over": 0.487,
+          "call": null,
+          "edge": 0.0
+        },
+        "pra": {
+          "proj": 15.0,
+          "line": 15.5,
+          "book": "DraftKings",
+          "over": -101,
+          "under": -130,
+          "p_over": 0.455,
+          "call": null,
+          "edge": 0.0
+        }
+      },
+      "last5": [
+        {
+          "date": "2026-11-18",
+          "pts": 22,
+          "reb": 4,
+          "ast": 4,
+          "pra": 30
+        },
+        {
+          "date": "2026-11-20",
+          "pts": 6,
+          "reb": 3,
+          "ast": 2,
+          "pra": 11
+        },
+        {
+          "date": "2026-11-23",
+          "pts": 10,
+          "reb": 3,
+          "ast": 4,
+          "pra": 17
+        },
+        {
+          "date": "2026-11-25",
+          "pts": 15,
+          "reb": 3,
+          "ast": 4,
+          "pra": 22
+        },
+        {
+          "date": "2026-11-27",
+          "pts": 7,
+          "reb": 1,
+          "ast": 1,
+          "pra": 9
+        }
+      ],
+      "l10": [
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          22,
+          1,
+          1
+        ],
+        [
+          11,
+          1,
+          2
+        ],
+        [
+          9,
+          3,
+          4
+        ],
+        [
+          22,
+          4,
+          4
+        ],
+        [
+          6,
+          3,
+          2
+        ],
+        [
+          10,
+          3,
+          4
+        ],
+        [
+          15,
+          3,
+          4
+        ],
+        [
+          7,
+          1,
+          1
+        ]
+      ]
+    },
+    {
       "player": "Danny Wolf",
       "player_id": "5107173",
       "team": "BKN",
@@ -7121,6 +7044,150 @@
           3
         ]
       ]
+    },
+    {
+      "player": "Bilal Coulibaly",
+      "player_id": "5104155",
+      "team": "WAS",
+      "opp": "ORL",
+      "home": true,
+      "time_et": "3:00 PM",
+      "status": null,
+      "minutes": 26.9,
+      "stats": {
+        "points": {
+          "proj": 9.7,
+          "line": 8.5,
+          "book": "DraftKings",
+          "over": 104,
+          "under": -133,
+          "p_over": 0.46,
+          "call": null,
+          "edge": 0.0
+        },
+        "rebounds": {
+          "proj": 4.5,
+          "line": 3.5,
+          "book": "DraftKings",
+          "over": -154,
+          "under": 117,
+          "p_over": 0.575,
+          "call": null,
+          "edge": 0.0
+        },
+        "assists": {
+          "proj": 1.5,
+          "line": null,
+          "book": null,
+          "over": null,
+          "under": null
+        },
+        "pra": {
+          "proj": 16.4,
+          "line": null,
+          "book": null,
+          "over": null,
+          "under": null
+        }
+      },
+      "last5": [
+        {
+          "date": "2026-11-16",
+          "pts": 11,
+          "reb": 5,
+          "ast": 0,
+          "pra": 16
+        },
+        {
+          "date": "2026-11-18",
+          "pts": 3,
+          "reb": 8,
+          "ast": 2,
+          "pra": 13
+        },
+        {
+          "date": "2026-11-20",
+          "pts": 2,
+          "reb": 5,
+          "ast": 0,
+          "pra": 7
+        },
+        {
+          "date": "2026-11-22",
+          "pts": 12,
+          "reb": 3,
+          "ast": 1,
+          "pra": 16
+        },
+        {
+          "date": "2026-11-24",
+          "pts": 10,
+          "reb": 3,
+          "ast": 1,
+          "pra": 14
+        }
+      ],
+      "l10": [
+        [
+          9,
+          5,
+          0
+        ],
+        [
+          0,
+          5,
+          0
+        ],
+        [
+          5,
+          6,
+          2
+        ],
+        [
+          4,
+          7,
+          0
+        ],
+        [
+          9,
+          2,
+          0
+        ],
+        [
+          11,
+          5,
+          0
+        ],
+        [
+          3,
+          8,
+          2
+        ],
+        [
+          2,
+          5,
+          0
+        ],
+        [
+          12,
+          3,
+          1
+        ],
+        [
+          10,
+          3,
+          1
+        ]
+      ],
+      "since": {
+        "delta": {
+          "points": 1.2,
+          "rebounds": 0.3,
+          "assists": 0.2,
+          "pra": 2.8
+        },
+        "call_flips": {}
+      }
     },
     {
       "player": "Nate Ament",
@@ -7813,32 +7880,32 @@
       ]
     },
     {
-      "player": "Bilal Coulibaly",
-      "player_id": "5104155",
-      "team": "WAS",
-      "opp": "ORL",
-      "home": true,
-      "time_et": "3:00 PM",
+      "player": "Noah Clowney",
+      "player_id": "4712896",
+      "team": "BKN",
+      "opp": "CHA",
+      "home": false,
+      "time_et": "4:00 PM",
       "status": null,
-      "minutes": 24.4,
+      "minutes": 24.0,
       "stats": {
         "points": {
-          "proj": 8.5,
-          "line": 8.5,
+          "proj": 8.8,
+          "line": 7.5,
           "book": "DraftKings",
-          "over": 104,
-          "under": -133,
-          "p_over": 0.447,
+          "over": -120,
+          "under": -106,
+          "p_over": 0.511,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
-          "proj": 4.2,
+          "proj": 3.4,
           "line": 3.5,
           "book": "DraftKings",
-          "over": -154,
-          "under": 117,
-          "p_over": 0.568,
+          "over": -124,
+          "under": -106,
+          "p_over": 0.502,
           "call": null,
           "edge": 0.0
         },
@@ -7850,7 +7917,7 @@
           "under": null
         },
         "pra": {
-          "proj": 13.6,
+          "proj": 13.3,
           "line": null,
           "book": null,
           "over": null,
@@ -7859,91 +7926,91 @@
       },
       "last5": [
         {
-          "date": "2026-11-16",
-          "pts": 11,
-          "reb": 5,
-          "ast": 0,
-          "pra": 16
-        },
-        {
           "date": "2026-11-18",
-          "pts": 3,
-          "reb": 8,
-          "ast": 2,
-          "pra": 13
+          "pts": 7,
+          "reb": 3,
+          "ast": 1,
+          "pra": 11
         },
         {
           "date": "2026-11-20",
-          "pts": 2,
-          "reb": 5,
-          "ast": 0,
-          "pra": 7
+          "pts": 0,
+          "reb": 2,
+          "ast": 2,
+          "pra": 4
         },
         {
-          "date": "2026-11-22",
-          "pts": 12,
-          "reb": 3,
+          "date": "2026-11-23",
+          "pts": 13,
+          "reb": 2,
           "ast": 1,
           "pra": 16
         },
         {
-          "date": "2026-11-24",
-          "pts": 10,
-          "reb": 3,
+          "date": "2026-11-25",
+          "pts": 17,
+          "reb": 5,
           "ast": 1,
-          "pra": 14
+          "pra": 23
+        },
+        {
+          "date": "2026-11-27",
+          "pts": 6,
+          "reb": 3,
+          "ast": 3,
+          "pra": 12
         }
       ],
       "l10": [
         [
-          9,
-          5,
+          3,
+          10,
           0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          16,
+          3,
+          0
+        ],
+        [
+          15,
+          7,
+          3
+        ],
+        [
+          9,
+          3,
+          3
+        ],
+        [
+          7,
+          3,
+          1
         ],
         [
           0,
-          5,
-          0
+          2,
+          2
         ],
         [
+          13,
+          2,
+          1
+        ],
+        [
+          17,
           5,
+          1
+        ],
+        [
           6,
-          2
-        ],
-        [
-          4,
-          7,
-          0
-        ],
-        [
-          9,
-          2,
-          0
-        ],
-        [
-          11,
-          5,
-          0
-        ],
-        [
           3,
-          8,
-          2
-        ],
-        [
-          2,
-          5,
-          0
-        ],
-        [
-          12,
-          3,
-          1
-        ],
-        [
-          10,
-          3,
-          1
+          3
         ]
       ]
     },
@@ -8358,5 +8425,117 @@
         ]
       ]
     }
-  ]
+  ],
+  "injury_check": {
+    "checked_at": "2026-11-28T21:59:19Z",
+    "since": "2026-11-28T20:45:38Z",
+    "since_label": "this morning's board",
+    "status_changes": [
+      {
+        "player_id": "6583",
+        "player": "Anthony Davis",
+        "team": "WAS",
+        "game_id": "401910046",
+        "from": "day-to-day",
+        "to": "out"
+      }
+    ],
+    "moves": [
+      {
+        "player": "Bilal Coulibaly",
+        "team": "WAS",
+        "delta": {
+          "points": 1.2,
+          "rebounds": 0.3,
+          "assists": 0.2,
+          "pra": 2.8
+        },
+        "from": {
+          "points": 8.5,
+          "rebounds": 4.2,
+          "assists": 1.3,
+          "pra": 13.6
+        },
+        "to": {
+          "points": 9.7,
+          "rebounds": 4.5,
+          "assists": 1.5,
+          "pra": 16.4
+        },
+        "call_flips": {}
+      },
+      {
+        "player": "Alex Sarr",
+        "team": "WAS",
+        "delta": {
+          "points": 1.6,
+          "rebounds": 0.7,
+          "assists": 0.3,
+          "pra": 2.4
+        },
+        "from": {
+          "points": 11.4,
+          "rebounds": 6.7,
+          "assists": 1.7,
+          "pra": 19.1
+        },
+        "to": {
+          "points": 13.0,
+          "rebounds": 7.4,
+          "assists": 2.0,
+          "pra": 21.5
+        },
+        "call_flips": {}
+      },
+      {
+        "player": "Kyshawn George",
+        "team": "WAS",
+        "delta": {
+          "points": 0.9,
+          "rebounds": 0.1,
+          "assists": 0.1,
+          "pra": 2.1
+        },
+        "from": {
+          "points": 17.7,
+          "rebounds": 4.7,
+          "assists": 3.9,
+          "pra": 26.4
+        },
+        "to": {
+          "points": 18.6,
+          "rebounds": 4.8,
+          "assists": 4.0,
+          "pra": 28.5
+        },
+        "call_flips": {}
+      },
+      {
+        "player": "AJ Dybantsa",
+        "team": "WAS",
+        "delta": {
+          "points": 0.8,
+          "rebounds": 0.7,
+          "assists": 0.4,
+          "pra": 2.0
+        },
+        "from": {
+          "points": 18.7,
+          "rebounds": 7.8,
+          "assists": 4.0,
+          "pra": 29.6
+        },
+        "to": {
+          "points": 19.5,
+          "rebounds": 8.5,
+          "assists": 4.4,
+          "pra": 31.6
+        },
+        "call_flips": {}
+      }
+    ],
+    "games_affected": [
+      "401910046"
+    ]
+  }
 }
