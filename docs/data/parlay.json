@@ -5029,7 +5029,7 @@
   ],
   "early": {},
   "note": "3 PRA overs (2 if no 3-leg parlay fits) from the greenest stars on the board (book PRA line 30.5+, our projection furthest over it), one per game, at about +100 to +300 real odds. First picked the evening before, refreshed by each run, then re-picked from the full morning board and locked. Graded the next morning. It's for fun: expect the book's cut over time.",
-  "generated_at": "2026-11-28T21:59:19Z",
+  "generated_at": "2026-11-29T02:47:20Z",
   "early_history": [
     {
       "date": "2026-10-20",
@@ -5295,7 +5295,13 @@
         "minutes_confidence": "high",
         "green": 0.0569,
         "reasoning": "Model projects 41.7 PRA, 6% over the book's 39.5 line; this leg is 34.5 at -272 (book 70%, model 70%). Projected for 36.0 minutes; ORL -5.5 spread.",
-        "night_odds": -268
+        "night_odds": -268,
+        "check": {
+          "kind": "projection",
+          "proj_from": 41.7,
+          "proj_to": 38.7,
+          "against": true
+        }
       },
       {
         "player": "Julius Randle",
@@ -5351,7 +5357,7 @@
     "status": "pending",
     "first_picked_at": "2026-11-28T11:08:36Z",
     "refreshed": 2,
-    "checked_at": "2026-11-28T21:59:19Z",
+    "checked_at": "2026-11-29T02:47:20Z",
     "morning_repick": true,
     "night": {
       "combined_odds": 131,
