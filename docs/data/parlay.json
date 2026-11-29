@@ -5025,11 +5025,143 @@
         }
       ],
       "result": "win"
+    },
+    {
+      "date": "2026-11-28",
+      "method": "night",
+      "picked_at": "2026-11-28T15:44:57Z",
+      "missing_games": [],
+      "candidates": 6,
+      "legs": [
+        {
+          "player": "Franz Wagner",
+          "player_id": "4566434",
+          "game_id": "401910046",
+          "team": "ORL",
+          "opp": "WAS",
+          "home": false,
+          "time_et": "3:00 PM",
+          "stat": "pra",
+          "side": "over",
+          "line": 34.5,
+          "line_type": "alt",
+          "book_line": 39.5,
+          "proj": 41.7,
+          "prob": 0.701,
+          "book_prob": 0.7,
+          "gap": 0.001,
+          "odds": -272,
+          "book": "DraftKings",
+          "blowout_risk": "low",
+          "minutes_confidence": "high",
+          "green": 0.0569,
+          "reasoning": "Model projects 41.7 PRA, 6% over the book's 39.5 line; this leg is 34.5 at -272 (book 70%, model 70%). Projected for 36.0 minutes; ORL -5.5 spread.",
+          "night_odds": -268,
+          "check": {
+            "kind": "projection",
+            "proj_from": 41.7,
+            "proj_to": 38.7,
+            "against": true
+          },
+          "actual": 33,
+          "hit": false
+        },
+        {
+          "player": "Julius Randle",
+          "player_id": "3064514",
+          "game_id": "401910047",
+          "team": "BKN",
+          "opp": "CHA",
+          "home": false,
+          "time_et": "4:00 PM",
+          "stat": "pra",
+          "side": "over",
+          "line": 29.5,
+          "line_type": "alt",
+          "book_line": 30.5,
+          "proj": 32.2,
+          "prob": 0.56,
+          "book_prob": 0.565,
+          "gap": -0.004,
+          "odds": -144,
+          "book": "DraftKings",
+          "blowout_risk": "low",
+          "minutes_confidence": "high",
+          "green": 0.0556,
+          "reasoning": "Model projects 32.2 PRA, 6% over the book's 30.5 line; this leg is 29.5 at -144 (book 56%, model 56%). Projected for 34.2 minutes; BKN +6.5 spread.",
+          "night_odds": -146,
+          "actual": 37,
+          "hit": true
+        },
+        {
+          "player": "Pascal Siakam",
+          "player_id": "3149673",
+          "game_id": "401910048",
+          "team": "IND",
+          "opp": "CHI",
+          "home": false,
+          "time_et": "6:00 PM",
+          "stat": "pra",
+          "side": "over",
+          "line": 29.5,
+          "line_type": "alt",
+          "book_line": 34.5,
+          "proj": 35.2,
+          "prob": 0.666,
+          "book_prob": 0.714,
+          "gap": -0.048,
+          "odds": -294,
+          "book": "DraftKings",
+          "blowout_risk": "low",
+          "minutes_confidence": "high",
+          "green": 0.021,
+          "reasoning": "Model projects 35.2 PRA, 2% over the book's 34.5 line; this leg is 29.5 at -294 (book 71%, model 67%). Projected for 33.8 minutes; IND -1.5 spread.",
+          "actual": 23,
+          "hit": false
+        }
+      ],
+      "combined_odds": 211,
+      "status": "loss",
+      "first_picked_at": "2026-11-28T11:08:36Z",
+      "refreshed": 2,
+      "checked_at": "2026-11-29T02:47:20Z",
+      "morning_repick": true,
+      "night": {
+        "combined_odds": 131,
+        "picked_at": "2026-11-28T15:44:57Z",
+        "legs": [
+          {
+            "player": "Julius Randle",
+            "stat": "pra",
+            "line": 29.5,
+            "odds": -146
+          },
+          {
+            "player": "Franz Wagner",
+            "stat": "pra",
+            "line": 34.5,
+            "odds": -268
+          }
+        ]
+      },
+      "morning_checked": "2026-11-28T20:45:38Z",
+      "changes": [
+        {
+          "in": {
+            "player": "Pascal Siakam",
+            "stat": "pra",
+            "line": 29.5,
+            "odds": -294
+          },
+          "why": "re-picked from the morning board"
+        }
+      ],
+      "result": "loss"
     }
   ],
   "early": {},
   "note": "3 PRA overs (2 if no 3-leg parlay fits) from the greenest stars on the board (book PRA line 30.5+, our projection furthest over it), one per game, at about +100 to +300 real odds. First picked the evening before, refreshed by each run, then re-picked from the full morning board and locked. Graded the next morning. It's for fun: expect the book's cut over time.",
-  "generated_at": "2026-11-29T02:47:20Z",
+  "generated_at": "2026-11-29T11:16:35Z",
   "early_history": [
     {
       "date": "2026-10-20",
@@ -5266,128 +5398,87 @@
     }
   ],
   "today": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "method": "night",
-    "picked_at": "2026-11-28T15:44:57Z",
+    "picked_at": "2026-11-29T11:16:35Z",
     "missing_games": [],
-    "candidates": 6,
+    "candidates": 19,
     "legs": [
       {
-        "player": "Franz Wagner",
-        "player_id": "4566434",
-        "game_id": "401910046",
-        "team": "ORL",
-        "opp": "WAS",
-        "home": false,
-        "time_et": "3:00 PM",
-        "stat": "pra",
-        "side": "over",
-        "line": 34.5,
-        "line_type": "alt",
-        "book_line": 39.5,
-        "proj": 41.7,
-        "prob": 0.701,
-        "book_prob": 0.7,
-        "gap": 0.001,
-        "odds": -272,
-        "book": "DraftKings",
-        "blowout_risk": "low",
-        "minutes_confidence": "high",
-        "green": 0.0569,
-        "reasoning": "Model projects 41.7 PRA, 6% over the book's 39.5 line; this leg is 34.5 at -272 (book 70%, model 70%). Projected for 36.0 minutes; ORL -5.5 spread.",
-        "night_odds": -268,
-        "check": {
-          "kind": "projection",
-          "proj_from": 41.7,
-          "proj_to": 38.7,
-          "against": true
-        }
-      },
-      {
-        "player": "Julius Randle",
-        "player_id": "3064514",
-        "game_id": "401910047",
-        "team": "BKN",
-        "opp": "CHA",
-        "home": false,
-        "time_et": "4:00 PM",
-        "stat": "pra",
-        "side": "over",
-        "line": 29.5,
-        "line_type": "alt",
-        "book_line": 30.5,
-        "proj": 32.2,
-        "prob": 0.56,
-        "book_prob": 0.565,
-        "gap": -0.004,
-        "odds": -144,
-        "book": "DraftKings",
-        "blowout_risk": "low",
-        "minutes_confidence": "high",
-        "green": 0.0556,
-        "reasoning": "Model projects 32.2 PRA, 6% over the book's 30.5 line; this leg is 29.5 at -144 (book 56%, model 56%). Projected for 34.2 minutes; BKN +6.5 spread.",
-        "night_odds": -146
-      },
-      {
-        "player": "Pascal Siakam",
-        "player_id": "3149673",
-        "game_id": "401910048",
-        "team": "IND",
-        "opp": "CHI",
-        "home": false,
-        "time_et": "6:00 PM",
+        "player": "Donovan Mitchell",
+        "player_id": "3908809",
+        "game_id": "401910054",
+        "team": "CLE",
+        "opp": "MIA",
+        "home": true,
+        "time_et": "1:30 PM",
         "stat": "pra",
         "side": "over",
         "line": 29.5,
         "line_type": "alt",
         "book_line": 34.5,
-        "proj": 35.2,
-        "prob": 0.666,
-        "book_prob": 0.714,
-        "gap": -0.048,
-        "odds": -294,
+        "proj": 37.6,
+        "prob": 0.739,
+        "book_prob": 0.71,
+        "gap": 0.029,
+        "odds": -288,
         "book": "DraftKings",
         "blowout_risk": "low",
         "minutes_confidence": "high",
-        "green": 0.021,
-        "reasoning": "Model projects 35.2 PRA, 2% over the book's 34.5 line; this leg is 29.5 at -294 (book 71%, model 67%). Projected for 33.8 minutes; IND -1.5 spread."
+        "green": 0.0908,
+        "reasoning": "Model projects 37.6 PRA, 9% over the book's 34.5 line; this leg is 29.5 at -288 (book 71%, model 74%). Projected for 36.0 minutes; CLE +1.5 spread."
+      },
+      {
+        "player": "Deni Avdija",
+        "player_id": "4683021",
+        "game_id": "401910058",
+        "team": "POR",
+        "opp": "NOP",
+        "home": true,
+        "time_et": "4:00 PM",
+        "stat": "pra",
+        "side": "over",
+        "line": 39.5,
+        "line_type": "main",
+        "book_line": 39.5,
+        "proj": 42.8,
+        "prob": 0.573,
+        "book_prob": 0.522,
+        "gap": 0.051,
+        "odds": -120,
+        "book": "DraftKings",
+        "blowout_risk": "medium",
+        "minutes_confidence": "high",
+        "green": 0.0836,
+        "reasoning": "Model projects 42.8 PRA, 8% over the book's 39.5 line; this leg is 39.5 at -120 (book 52%, model 57%). Projected for 34.8 minutes; POR -10.5 spread."
+      },
+      {
+        "player": "Victor Wembanyama",
+        "player_id": "5104157",
+        "game_id": "401910052",
+        "team": "SAS",
+        "opp": "BOS",
+        "home": true,
+        "time_et": "2:00 PM",
+        "stat": "pra",
+        "side": "over",
+        "line": 39.5,
+        "line_type": "alt",
+        "book_line": 44.5,
+        "proj": 47.9,
+        "prob": 0.72,
+        "book_prob": 0.658,
+        "gap": 0.062,
+        "odds": -220,
+        "book": "DraftKings",
+        "blowout_risk": "low",
+        "minutes_confidence": "high",
+        "green": 0.076,
+        "reasoning": "Model projects 47.9 PRA, 8% over the book's 44.5 line; this leg is 39.5 at -220 (book 66%, model 72%). Projected for 34.4 minutes; SAS -4.5 spread."
       }
     ],
-    "combined_odds": 211,
+    "combined_odds": 259,
     "status": "pending",
-    "first_picked_at": "2026-11-28T11:08:36Z",
-    "refreshed": 2,
-    "checked_at": "2026-11-29T02:47:20Z",
-    "morning_repick": true,
-    "night": {
-      "combined_odds": 131,
-      "picked_at": "2026-11-28T15:44:57Z",
-      "legs": [
-        {
-          "player": "Julius Randle",
-          "stat": "pra",
-          "line": 29.5,
-          "odds": -146
-        },
-        {
-          "player": "Franz Wagner",
-          "stat": "pra",
-          "line": 34.5,
-          "odds": -268
-        }
-      ]
-    },
-    "morning_checked": "2026-11-28T20:45:38Z",
-    "changes": [
-      {
-        "in": {
-          "player": "Pascal Siakam",
-          "stat": "pra",
-          "line": 29.5,
-          "odds": -294
-        },
-        "why": "re-picked from the morning board"
-      }
-    ]
+    "checked_at": "2026-11-29T11:16:35Z"
   }
 }
