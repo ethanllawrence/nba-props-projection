@@ -5313,7 +5313,7 @@
   ],
   "early": {},
   "note": "3 PRA overs (2 if no 3-leg parlay fits) from the greenest stars on the board (book PRA line 30.5+, our projection furthest over it), one per game, at about +100 to +300 real odds. First picked the evening before, refreshed by each run, then re-picked from the full morning board and locked. Graded the next morning. It's for fun: expect the book's cut over time.",
-  "generated_at": "2026-11-30T19:36:38Z",
+  "generated_at": "2026-12-01T03:33:22Z",
   "early_history": [
     {
       "date": "2026-10-20",
@@ -5636,5 +5636,76 @@
     "first_picked_at": "2026-11-30T12:40:24Z",
     "refreshed": 1,
     "checked_at": "2026-11-30T19:36:38Z"
+  },
+  "next": {
+    "date": "2026-12-01",
+    "method": "night",
+    "picked_at": "2026-12-01T03:33:22Z",
+    "missing_games": [
+      "IND @ CLE",
+      "MEM @ PHI",
+      "ATL @ MIA",
+      "NYK @ CHI",
+      "TOR @ HOU",
+      "LAC @ PHX",
+      "UTA @ GSW",
+      "MIN @ POR"
+    ],
+    "candidates": 5,
+    "legs": [
+      {
+        "player": "LeBron James",
+        "player_id": "1966",
+        "game_id": "401910069",
+        "team": "PHI",
+        "opp": "MEM",
+        "home": true,
+        "time_et": "5:00 PM",
+        "stat": "pra",
+        "side": "over",
+        "line": 31.5,
+        "line_type": "main",
+        "book_line": 31.5,
+        "proj": 34.6,
+        "prob": 0.574,
+        "book_prob": 0.522,
+        "gap": 0.052,
+        "odds": -120,
+        "book": "FanDuel",
+        "blowout_risk": "low",
+        "minutes_confidence": "high",
+        "green": 0.0984,
+        "tier": 2,
+        "reasoning": "Model projects 34.6 PRA, 10% over the book's 31.5 line; this leg is 31.5 at -120 (book 52%, model 57%). Projected for 34.8 minutes; PHI -5.5 spread."
+      },
+      {
+        "player": "Donovan Mitchell",
+        "player_id": "3908809",
+        "game_id": "401910068",
+        "team": "CLE",
+        "opp": "IND",
+        "home": true,
+        "time_et": "5:00 PM",
+        "stat": "pra",
+        "side": "over",
+        "line": 35.5,
+        "line_type": "main",
+        "book_line": 35.5,
+        "proj": 37.6,
+        "prob": 0.537,
+        "book_prob": 0.532,
+        "gap": 0.006,
+        "odds": -125,
+        "book": "FanDuel",
+        "blowout_risk": "low",
+        "minutes_confidence": "high",
+        "green": 0.0596,
+        "tier": 2,
+        "reasoning": "Model projects 37.6 PRA, 6% over the book's 35.5 line; this leg is 35.5 at -125 (book 53%, model 54%). Projected for 35.6 minutes; CLE -3.5 spread."
+      }
+    ],
+    "combined_odds": 230,
+    "status": "pending",
+    "checked_at": "2026-12-01T03:33:22Z"
   }
 }
