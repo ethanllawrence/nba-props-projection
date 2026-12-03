@@ -939,7 +939,31 @@ def test_threes_model_and_export():
     print("OK 3PM model + export")
 
 
+def test_td_estimate():
+    """Jokic TD chance (Nov 29): long-run number updated with this season."""
+    import sqlite3
+    from nproj.model import predict
+    con = sqlite3.connect(":memory:")
+    con.row_factory = sqlite3.Row
+    con.execute("CREATE TABLE player_game_logs (player_id TEXT, date TEXT, points INT, rebounds INT, "
+                "assists INT, minutes REAL, season INT)")
+    rows = []
+    for i in range(60):          # last season: 30 of 60
+        td = i % 2 == 0
+        rows.append(("15", f"2026-01-{i % 28 + 1:02d}T{i:02d}", 25, 12 if td else 8, 10, 35, 2026))
+    for i in range(20):          # this season: 4 of 20
+        td = i < 4
+        rows.append(("15", f"2026-11-{i + 1:02d}", 25, 12 if td else 8, 10, 35, 2027))
+    con.executemany("INSERT INTO player_game_logs VALUES (?,?,?,?,?,?,?)", rows)
+    p, se, n, tds = predict.td_estimate(con, "15", before_date="2026-12-01")
+    # long run (34/80 = 42.5%, halfway to 50% = 46.25%) counts as 20 games next to 4 of 20
+    assert (n, tds) == (20, 4) and p == 0.331 and se == 0.074, (p, se, n, tds)
+    assert predict.td_estimate(con, "15", before_date="2025-01-01") is None     # too few games
+    print("OK Jokic TD estimate")
+
+
 if __name__ == "__main__":
+    test_td_estimate()
     test_threes_model_and_export()
     test_parlay_mode_after_flip()
     test_green_pra_parlay()

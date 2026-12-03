@@ -1,7 +1,7 @@
 /* Jokic triple-double tracker — season counter + recent games + tonight's projection.
    Season summary and recent games are Jokic's real 2025-26 numbers (see docs/data/jokic.json's
-   note). The call is his long-run triple-double rate against the Yes price;
-   see nproj/model/predict.project_triple_double_prob for why. */
+   note). The call is his chance (long-run rate updated with this season) against the
+   Yes price, with a margin; see nproj/model/predict.td_estimate for why. */
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) =>
   ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));

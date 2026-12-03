@@ -142,8 +142,8 @@ function earlyRow(p) {
   </tr>`;
 }
 
-function table(data) {
-  const players = sorted(data.players || []);
+function table(data, list) {
+  const players = sorted(list || data.players || []);
   if (earlyView) {
     return `<div class="board-tbl threes-tbl"><table class="t">
       <thead><tr>${th("player", "Player")}${th("made", "Proj", true)}</tr></thead>
@@ -193,6 +193,7 @@ async function main() {
     && (!today || early.date > today.date));
   const todayStale = !today || today.date < azToday();
   let view = earlyOk && todayStale ? "early" : "today";
+  let game = null;     // game filter (Dec 2): same buttons as the Today board (games.js)
 
   const render = () => {
     const data = view === "early" ? early : today;
@@ -204,11 +205,22 @@ async function main() {
         </div>` : "";
     const upd = new Date(data.generated_at);
     $("#subtitle").textContent = `${data.date} · updated ${upd.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })} · beta`;
-    $("#threes-body").innerHTML = `${chips}${table(data)}
+    const all = data.players || [];
+    const games = gameList(all, data.date);
+    if (game && !games.some((g) => g.key === game)) game = null;
+    const shown = game ? all.filter((p) => gameKey(p) === game) : all;
+    $("#threes-body").innerHTML = `${chips}${gameChips(games, game, all.length)}${table(data, shown)}
       <h2 class="sec">Track record (beta)</h2>
       ${trackTiles(data.track)}`;
+    const onChip = $("#threes-body .gchip.on");
+    if (onChip) onChip.scrollIntoView({ block: "nearest", inline: "nearest" });
     $("#threes-body").querySelectorAll("[data-view]").forEach((b) => b.addEventListener("click", () => {
       view = b.dataset.view;
+      game = null;
+      render();
+    }));
+    $("#threes-body").querySelectorAll("[data-game]").forEach((b) => b.addEventListener("click", () => {
+      game = b.dataset.game === game || b.dataset.game === "" ? null : b.dataset.game;
       render();
     }));
     $("#threes-body").querySelectorAll("th[data-key]").forEach((h) => h.addEventListener("click", () => {

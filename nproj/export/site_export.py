@@ -250,8 +250,8 @@ def _export_jokic(con, date_s: str):
     ]
 
     season_rate = data["season_summary"]["hit_rate"]
-    prob = predict.project_triple_double_prob(con, JOKIC_ESPN_ID, season_hit_rate=season_rate,
-                                              before_date=date_s)
+    est = predict.td_estimate(con, JOKIC_ESPN_ID, before_date=date_s)
+    prob, se = (est[0], est[1]) if est else (season_rate, 0.1)
     tonight = data.get("tonight") or {}
     game = con.execute(
         """SELECT g.home_team, g.away_team, g.tipoff_utc FROM probable_players pp
@@ -286,27 +286,30 @@ def _export_jokic(con, date_s: str):
                          if td else None)
     if prob is not None:
         from ..model.live import implied
-        n_games = predict.TD_WINDOW
         tp = tonight.setdefault("td_projection", {})
         tp["model_prob"] = prob
+        tp["margin"] = se
+        season_txt = (f"this season's {est[3]} in {est[2]} games" if est else "his season rate")
         if td:
-            # the call is made against the price: yes when the price pays more
-            # than his chance deserves
+            # Nov 29: YES only when his chance beats the price's break-even by
+            # the estimate's own uncertainty (about 8-11 points); nothing tested
+            # knows more than a coin flip about a given night
             be = implied(int(td["odds"]))
-            tonight["call"] = "yes" if prob > be else "no"
+            yes = prob - be >= se
+            tonight["call"] = "yes" if yes else "no"
             tp["break_even"] = round(be, 3)
             why = (f"The best Yes price ({int(td['odds']):+d} {td['book']}) needs {be * 100:.0f}% to break "
-                   f"even, so the call is {'YES' if prob > be else 'NO'}.")
+                   f"even. The call is YES only when his chance clears that by {se * 100:.0f}+ points "
+                   f"(how unsure the estimate is), so tonight it's {'YES' if yes else 'NO'}.")
         else:
-            tonight["call"] = "yes" if prob >= 0.5 else "no"
+            tonight["call"] = "no"
             tp.pop("break_even", None)
-            why = "No Yes price today, so the call is just whether his chance is above 50%."
+            why = "No Yes price today, so no call."
         tp["note"] = (
-            f"His chance is halfway between his triple-double rate over his last {n_games} games "
-            "and 50%. We tested "
-            "fancier versions (the PRA model's rebound and assist projections, recent-form blends) "
-            "on the last two seasons and none predicted his nightly triple-doubles better than a "
-            "coin flip, so his long-run rate pulled toward 50/50 is the honest number. " + why)
+            f"His chance blends his long-run triple-double rate (his last {predict.TD_WINDOW} games, "
+            f"pulled halfway to 50%) with {season_txt}, the long-run number counting as "
+            f"{predict.TD_SEASON_WEIGHT} games. Nothing we've tested predicts a given night better "
+            "than a coin flip, so this is about his level, not tonight's matchup. " + why)
     data["tonight"] = tonight
     if {**data, "generated_at": None} == {**before, "generated_at": None}:
         return False  # nothing new (e.g. offseason); skip so the daily run doesn't commit noise

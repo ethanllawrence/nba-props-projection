@@ -53,20 +53,27 @@ const MOVE_MIN = { points: 1.5, rebounds: 1.0, assists: 1.0, pra: 2.0 };
 const clock = (iso) => new Date(iso).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
 const STAT_ABBR = { points: "pts", rebounds: "reb", assists: "ast", pra: "PRA" };
 
-function checkBanner(ic) {
+/* Injury check, compact (Dec 2, Robin: the full list took half a phone
+   screen): one line with the counts, tap to open the list. The changes also
+   show in the table itself (status next to the name, an arrow on moved
+   numbers). With a game picked, only that game's teams are counted and listed. */
+function checkBanner(ic, teams) {
   if (!ic) {
-    return `<div class="check-box calm">Injury checks run about an hour before each tip-off.
-      Anything that changes after this board (a player ruled out, projections moving because of it)
-      will show up here, so check back before games start.</div>`;
+    return `<div class="check-box calm ck-line">Injury checks run about an hour before each tip-off;
+      changes will show here.</div>`;
   }
-  const head = `Injury check ${clock(ic.checked_at)} · changes since ${esc(ic.since_label || "this morning's board")}
-    (${clock(ic.since)})`;
-  const changes = ic.status_changes || [];
-  const moves = ic.moves || [];
+  const mine = (x) => !teams || teams.has(x.team);
+  const changes = (ic.status_changes || []).filter(mine);
+  const moves = (ic.moves || []).filter(mine);
+  const when = `Injury check ${clock(ic.checked_at)}`;
   if (!changes.length && !moves.length) {
-    return `<div class="check-box calm"><b>${head}</b>
-      <div>No status changes or projection moves. The morning numbers still stand.</div></div>`;
+    return `<div class="check-box calm ck-line">${when} · no changes${teams ? " in this game" : ""} since
+      ${esc(ic.since_label || "this morning's board")}</div>`;
   }
+  const outs = changes.filter((c) => c.to === "out").length;
+  const counts = [outs ? `<b class="neg">${outs} ruled out</b>` : "",
+    changes.length - outs ? `${changes.length - outs} status change${changes.length - outs === 1 ? "" : "s"}` : "",
+    moves.length ? `${moves.length} projection${moves.length === 1 ? "" : "s"} moved` : ""].filter(Boolean).join(" · ");
   const st = changes.slice(0, 12).map((c) =>
     `<li><b>${esc(c.player)}</b> (${esc(c.team)}): ${esc(c.from)} → <b class="${c.to === "out" ? "neg" : c.to === "active" ? "pos" : ""}">${esc(c.to)}</b></li>`).join("");
   const mv = moves.slice(0, 8).map((m) => {
@@ -76,10 +83,11 @@ function checkBanner(ic) {
       `${STAT_ABBR[k]} edge ${f.from || "none"} → ${f.to || "none"}`);
     return `<li><b>${esc(m.player)}</b> (${esc(m.team)}): ${parts.concat(flips).join(" · ")}</li>`;
   }).join("");
-  return `<div class="check-box"><b>${head}</b>
+  return `<details class="check-box ck-fold"><summary><span>${when} · ${counts}</span><span class="ck-more">details</span></summary>
+    <div class="ck-since">Changes since ${esc(ic.since_label || "this morning's board")} (${clock(ic.since)})</div>
     ${st ? `<div class="ck-sub">Status changes</div><ul>${st}</ul>` : ""}
     ${mv ? `<div class="ck-sub">Projections that moved</div><ul>${mv}</ul>` : ""}
-  </div>`;
+  </details>`;
 }
 
 /* PRA: the model's own PRA projection and the book's real PRA line when
@@ -256,6 +264,7 @@ async function main() {
     && (todayMock || early.date > today.date);
   const todayStale = todayMock || today.date < azToday();
   let view = earlyOk && todayStale ? "early" : "today";
+  let game = null;     // game filter (Dec 2, a reader's request): one game's players, or all
 
   const render = () => {
     const data = view === "early" ? early : today;
@@ -279,12 +288,24 @@ async function main() {
       ? ` Lines tonight: ${have.map((k) => names[k]).join(" and ")} only. On big slates the odds budget covers fewer stats per game, so the other columns show projections without a line.`
       : "";
     $("#note").textContent = (data.note || "") + lineNote + " Tap a column header to sort.";
+    const games = gameList(players, data.date);
+    if (game && !games.some((g) => g.key === game)) game = null;
+    const shown = game ? players.filter((p) => gameKey(p) === game) : players;
     const body = !players.length
       ? '<div class="notice">No players on the slate.</div>'
-      : (view === "today" ? checkBanner(data.injury_check) : "") + tableView(players);
+      : gameChips(games, game, players.length)
+        + (view === "today" ? checkBanner(data.injury_check, game ? new Set(shown.map((p) => p.team)) : null) : "")
+        + tableView(shown);
     $("#board").innerHTML = chips + body;
+    const onChip = $("#board .gchip.on");
+    if (onChip) onChip.scrollIntoView({ block: "nearest", inline: "nearest" });
     $("#board").querySelectorAll("[data-view]").forEach((b) => b.addEventListener("click", () => {
       view = b.dataset.view;
+      game = null;
+      render();
+    }));
+    $("#board").querySelectorAll("[data-game]").forEach((b) => b.addEventListener("click", () => {
+      game = b.dataset.game === game || b.dataset.game === "" ? null : b.dataset.game;
       render();
     }));
     $("#board").querySelectorAll("th[data-key]").forEach((th) => th.addEventListener("click", () => {

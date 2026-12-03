@@ -53,6 +53,57 @@ def load_history(root="history", seasons=None):
 
 
 # ------------------------------------------------------------ player form ----
+# Teammates out (Nov 29, 2026). "box": players with a DNP row in that game's
+# box score, which is what the model was first trained on. Box scores almost
+# never list injured players (80-93% of DNP rows are coach's decisions), while
+# tonight's rows count everyone on the injury report, including players out
+# for months with their old minutes: tonight's teammates-out minutes averaged
+# 56 against 22 in training, and the model projected too many 3PA (+9%) and
+# PRA (+0.8 to +1.8). "recent": the same rule for both, built from who
+# actually played: a teammate is out when he played for this team in the
+# last OUT_WINDOW days (and not for another team since) and isn't playing
+# tonight, and a coach's-decision DNP doesn't count (tonight can't know those).
+OUT_MODE = "recent"
+OUT_WINDOW = 21
+OUT_COLS = {"out_minutes": "minutes_ewm_l", "out_fga": "fga_ewm_l", "out_points": "points_ewm_l",
+            "out_assists": "assists_ewm_l", "out_rebounds": "rebounds_ewm_l"}
+
+
+def _teammates_out(df, form):
+    """-> DataFrame (game_id, team, out_*) under OUT_MODE "recent"."""
+    rows = df[["game_id", "date", "team", "player_id", "played"]]
+    # a coach's-decision DNP isn't "out": tonight's rows can't know about those
+    # (they aren't on the injury report), so the box-score rows don't count them either
+    reason = df["dnp_reason"] if "dnp_reason" in df else pd.Series("", index=df.index)
+    benched = (df["played"] == 0) & reason.fillna("").str.contains("COACH", case=False)
+    here_rows = rows[(rows["played"] == 1) | benched]
+    here_by = here_rows.groupby(["game_id", "team"])["player_id"].apply(set).to_dict()
+    playing = rows[rows["played"] == 1].groupby(["game_id", "team"])["player_id"].apply(set).to_dict()
+    tgames = rows.drop_duplicates(["game_id", "team"])[["game_id", "team", "date"]].sort_values("date")
+    window = pd.Timedelta(days=OUT_WINDOW)
+    recent, where = {}, {}          # team -> {player: last date played for it}; player -> team
+    pairs = []
+    for d, grp in tgames.groupby("date", sort=True):
+        for g in grp.itertuples(index=False):
+            here = here_by.get((g.game_id, g.team), set())
+            for p, last in recent.get(g.team, {}).items():
+                if d - last <= window and p not in here:
+                    pairs.append((g.game_id, g.team, p, d))
+        for g in grp.itertuples(index=False):          # then record tonight's players
+            for p in playing.get((g.game_id, g.team), set()):
+                old = where.get(p)
+                if old is not None and old != g.team:
+                    recent.get(old, {}).pop(p, None)
+                where[p] = g.team
+                recent.setdefault(g.team, {})[p] = d
+    if not pairs:
+        return pd.DataFrame(columns=["game_id", "team"] + list(OUT_COLS))
+    out = pd.DataFrame(pairs, columns=["game_id", "team", "player_id", "date"])
+    out = out.join(_asof(out, form, "player_id", list(OUT_COLS.values())))
+    agg = out.groupby(["game_id", "team"])[list(OUT_COLS.values())].sum(min_count=1).fillna(0)
+    return agg.rename(columns={v: k for k, v in OUT_COLS.items()}).reset_index()
+
+
 def _player_form(played):
     """Rolling form per player, INCLUDING each row's game. Joined later with
     strict 'before this date' matching, so a game never sees itself."""
@@ -198,14 +249,17 @@ def build(box, games, upcoming=None):
     df = df.join(_asof(tmp, allowed, "team", acols))
 
     # teammates sitting tonight: their usual minutes / shots / points
-    out_rows = df[df["played"] == 0]
-    miss = out_rows.groupby(["game_id", "team"]).agg(
-        out_minutes=("minutes_ewm_l", lambda x: x.fillna(0).sum()),
-        out_fga=("fga_ewm_l", lambda x: x.fillna(0).sum()),
-        out_points=("points_ewm_l", lambda x: x.fillna(0).sum()),
-        out_assists=("assists_ewm_l", lambda x: x.fillna(0).sum()),
-        out_rebounds=("rebounds_ewm_l", lambda x: x.fillna(0).sum()),
-    ).reset_index()
+    if OUT_MODE == "recent":
+        miss = _teammates_out(df, form)
+    else:
+        out_rows = df[df["played"] == 0]
+        miss = out_rows.groupby(["game_id", "team"]).agg(
+            out_minutes=("minutes_ewm_l", lambda x: x.fillna(0).sum()),
+            out_fga=("fga_ewm_l", lambda x: x.fillna(0).sum()),
+            out_points=("points_ewm_l", lambda x: x.fillna(0).sum()),
+            out_assists=("assists_ewm_l", lambda x: x.fillna(0).sum()),
+            out_rebounds=("rebounds_ewm_l", lambda x: x.fillna(0).sum()),
+        ).reset_index()
     df = df.merge(miss, on=["game_id", "team"], how="left")
     for c in ("out_minutes", "out_fga", "out_points", "out_assists", "out_rebounds"):
         df[c] = df[c].fillna(0)

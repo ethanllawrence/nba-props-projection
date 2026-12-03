@@ -131,30 +131,45 @@ def project_date(con, date_s: str):
     return written
 
 
-TD_WINDOW = 80   # games in the triple-double hit rate
+TD_WINDOW = 80        # games in the long-run triple-double rate
+TD_SEASON_WEIGHT = 20  # the long-run number counts as this many games of this season
 
 
-def project_triple_double_prob(con, player_id, season_hit_rate=None, before_date=None):
-    """Triple-double chance for the Jokic tracker: halfway between his hit
-    rate over his last TD_WINDOW games (regular season and playoffs) and 50%.
+def td_estimate(con, player_id, before_date=None):
+    """Triple-double chance for the Jokic tracker -> (prob, se, season_games, season_tds).
 
-    Tested 2026-09-23 on 2024-25 and 2025-26 (scripts/td_backtest.py): no
-    method predicted his nightly triple-doubles better than a coin flip. The
-    PRA model's rebounds/assists projections drawn together (a copula,
-    nproj/model/live.td_probability) came out about 10 points too low, and
-    the old 60/40 blend of season rate and last-20 rate chased hot and cold
-    streaks and called only 41% of 2025-26 games right. His raw 80-game rate
-    ran about 5 points low both seasons (his rate kept rising); pulled halfway
-    to 50% it scored like a coin flip (Brier 0.2514 both seasons) with its
-    average within a few points of the truth. So that's the number shown, and
-    the yes/no call is made against the sportsbook price (site_export).
+    The long-run number (halfway between his rate over his last TD_WINDOW
+    games and 50%, the Sept 2026 coin-flip finding) is now updated with this
+    season's games, the long-run number counting as TD_SEASON_WEIGHT games.
+
+    Why (Nov 29, 2026): the long-run number alone said 47-50% every night while
+    he went 4 for 17 (rebounds down to 10.8 a game), and the YES calls went
+    2 for 14. Re-tested on every game from 2024-25 to Nov 28, 2026 (174 games,
+    scripts/td_backtest_season.py): no version predicts nightly triple-doubles
+    better than a coin flip (Brier 0.2500); the season update ties it overall
+    (0.2506 vs 0.2502 for the old number) while tracking a season like this one
+    (0.220 vs 0.239 this season). se is the estimate's standard error, about
+    8-11 points, and the call needs the chance to beat the price by that much
+    (site_export), since nothing here knows more than a coin flip about a given night.
     """
     rows = con.execute(
-        """SELECT points, rebounds, assists FROM player_game_logs
-           WHERE player_id = ? AND (? IS NULL OR date < ?) ORDER BY date DESC LIMIT ?""",
+        """SELECT points, rebounds, assists, season FROM player_game_logs
+           WHERE player_id = ? AND (? IS NULL OR date < ?) AND minutes > 0
+           ORDER BY date DESC LIMIT ?""",
         (player_id, before_date, before_date, TD_WINDOW),
     ).fetchall()
     if len(rows) < 20:
-        return season_hit_rate
-    hits = sum(1 for r in rows if r["points"] >= 10 and r["rebounds"] >= 10 and r["assists"] >= 10)
-    return round((hits / len(rows) + 0.5) / 2, 3)
+        return None
+    td = [r["points"] >= 10 and r["rebounds"] >= 10 and r["assists"] >= 10 for r in rows]
+    prior = (sum(td) / len(td) + 0.5) / 2
+    season = rows[0]["season"]
+    cur = [t for t, r in zip(td, rows) if r["season"] == season]
+    n, k = len(cur), TD_SEASON_WEIGHT
+    p = (sum(cur) + k * prior) / (n + k)
+    return round(p, 3), round((p * (1 - p) / (n + k)) ** 0.5, 3), n, sum(cur)
+
+
+def project_triple_double_prob(con, player_id, season_hit_rate=None, before_date=None):
+    """The chance alone (see td_estimate)."""
+    est = td_estimate(con, player_id, before_date=before_date)
+    return est[0] if est else season_hit_rate
