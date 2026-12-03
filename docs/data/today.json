@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:36:27Z",
+  "generated_at": "2026-12-03T17:00:01Z",
   "date": "2026-12-03",
   "early_look": false,
   "model": "lightgbm",
@@ -441,11 +441,14 @@
       "minutes": 33.0,
       "stats": {
         "points": {
-          "proj": 23.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "proj": 23.1,
+          "line": 22.5,
+          "book": "DraftKings",
+          "over": -123,
+          "under": -103,
+          "p_over": 0.512,
+          "call": null,
+          "edge": 0.0
         },
         "rebounds": {
           "proj": 10.3,
@@ -470,10 +473,13 @@
         },
         "pra": {
           "proj": 36.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 35.5,
+          "book": "DraftKings",
+          "over": -114,
+          "under": -115,
+          "p_over": 0.492,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -715,7 +721,7 @@
       "home": false,
       "time_et": "8:00 PM",
       "status": null,
-      "minutes": 34.3,
+      "minutes": 34.2,
       "stats": {
         "points": {
           "proj": 20.7,
@@ -853,7 +859,7 @@
       "home": true,
       "time_et": "8:00 PM",
       "status": null,
-      "minutes": 29.0,
+      "minutes": 28.9,
       "stats": {
         "points": {
           "proj": 20.5,
@@ -1828,14 +1834,17 @@
       "home": false,
       "time_et": "8:00 PM",
       "status": null,
-      "minutes": 31.4,
+      "minutes": 31.3,
       "stats": {
         "points": {
           "proj": 15.0,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 14.5,
+          "book": "DraftKings",
+          "over": -128,
+          "under": 100,
+          "p_over": 0.518,
+          "call": null,
+          "edge": 0.0
         },
         "rebounds": {
           "proj": 5.2,
@@ -2268,12 +2277,12 @@
           "edge": 0.0
         },
         "assists": {
-          "proj": 8.4,
+          "proj": 8.3,
           "line": 8.5,
           "book": "DraftKings",
           "over": -126,
           "under": -105,
-          "p_over": 0.51,
+          "p_over": 0.508,
           "call": null,
           "edge": 0.0
         },
@@ -2386,7 +2395,7 @@
       "home": true,
       "time_et": "8:00 PM",
       "status": null,
-      "minutes": 26.6,
+      "minutes": 26.5,
       "stats": {
         "points": {
           "proj": 14.2,
@@ -3391,10 +3400,13 @@
         },
         "assists": {
           "proj": 5.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 5.5,
+          "book": "DraftKings",
+          "over": 106,
+          "under": -139,
+          "p_over": 0.441,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 19.9,
@@ -3518,12 +3530,12 @@
           "edge": 0.0
         },
         "rebounds": {
-          "proj": 11.7,
+          "proj": 11.8,
           "line": 11.5,
           "book": "DraftKings",
           "over": -124,
           "under": -106,
-          "p_over": 0.511,
+          "p_over": 0.513,
           "call": null,
           "edge": 0.0
         },
@@ -4064,10 +4076,13 @@
       "stats": {
         "points": {
           "proj": 10.0,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 8.5,
+          "book": "DraftKings",
+          "over": -124,
+          "under": -103,
+          "p_over": 0.52,
+          "call": null,
+          "edge": 0.0
         },
         "rebounds": {
           "proj": 9.8,
@@ -4080,12 +4095,12 @@
           "edge": 0.0
         },
         "assists": {
-          "proj": 5.6,
+          "proj": 5.5,
           "line": 6.5,
           "book": "DraftKings",
           "over": -132,
           "under": 100,
-          "p_over": 0.502,
+          "p_over": 0.501,
           "call": null,
           "edge": 0.0
         },
@@ -5998,7 +6013,7 @@
           "under": null
         },
         "pra": {
-          "proj": 14.1,
+          "proj": 14.2,
           "line": null,
           "book": null,
           "over": null,
@@ -6095,5 +6110,13 @@
         ]
       ]
     }
-  ]
+  ],
+  "injury_check": {
+    "checked_at": "2026-12-03T17:00:01Z",
+    "since": "2026-12-03T15:36:38Z",
+    "since_label": "this morning's board",
+    "status_changes": [],
+    "moves": [],
+    "games_affected": []
+  }
 }
