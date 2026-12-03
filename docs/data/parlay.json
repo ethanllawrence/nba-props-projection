@@ -5503,11 +5503,146 @@
       "refreshed": 4,
       "checked_at": "2026-12-01T23:16:44Z",
       "result": "loss"
+    },
+    {
+      "date": "2026-12-02",
+      "method": "night",
+      "picked_at": "2026-12-02T03:15:14Z",
+      "missing_games": [
+        "MEM @ DET",
+        "DEN @ PHI",
+        "CHA @ BOS",
+        "ORL @ DAL",
+        "NYK @ MIL",
+        "LAL @ NOP",
+        "BKN @ OKC",
+        "IND @ ATL",
+        "TOR @ SAS",
+        "SAC @ PHX",
+        "MIN @ LAC"
+      ],
+      "candidates": 27,
+      "legs": [
+        {
+          "player": "Julius Randle",
+          "player_id": "3064514",
+          "game_id": "401910082",
+          "team": "BKN",
+          "opp": "OKC",
+          "home": false,
+          "time_et": "6:00 PM",
+          "stat": "pra",
+          "side": "over",
+          "line": 29.5,
+          "line_type": "alt",
+          "book_line": 30.5,
+          "proj": 32.9,
+          "prob": 0.588,
+          "book_prob": 0.571,
+          "gap": 0.017,
+          "odds": -148,
+          "book": "DraftKings",
+          "blowout_risk": "medium",
+          "minutes_confidence": "high",
+          "green": 0.0794,
+          "reasoning": "Model projects 32.9 PRA, 8% over the book's 30.5 line; this leg is 29.5 at -148 (book 57%, model 59%). Projected for 33.5 minutes; BKN +11.5 spread.",
+          "actual": 30,
+          "hit": true
+        },
+        {
+          "player": "Jamal Murray",
+          "player_id": "3936299",
+          "game_id": "401910077",
+          "team": "DEN",
+          "opp": "PHI",
+          "home": false,
+          "time_et": "5:00 PM",
+          "stat": "pra",
+          "side": "over",
+          "line": 29.5,
+          "line_type": "alt",
+          "book_line": 33.5,
+          "proj": 34.7,
+          "prob": 0.648,
+          "book_prob": 0.675,
+          "gap": -0.026,
+          "odds": -239,
+          "book": "DraftKings",
+          "blowout_risk": "low",
+          "minutes_confidence": "high",
+          "green": 0.0345,
+          "reasoning": "Model projects 34.7 PRA, 3% over the book's 33.5 line; this leg is 29.5 at -239 (book 68%, model 65%). Projected for 35.5 minutes; DEN -6.5 spread.",
+          "actual": 45,
+          "hit": true
+        },
+        {
+          "player": "Zion Williamson",
+          "player_id": "4395628",
+          "game_id": "401910081",
+          "team": "NOP",
+          "opp": "LAL",
+          "home": true,
+          "time_et": "6:00 PM",
+          "stat": "pra",
+          "side": "over",
+          "line": 29.5,
+          "line_type": "alt",
+          "book_line": 31.5,
+          "proj": 32.6,
+          "prob": 0.575,
+          "book_prob": 0.61,
+          "gap": -0.035,
+          "odds": -176,
+          "book": "DraftKings",
+          "blowout_risk": "medium",
+          "minutes_confidence": "high",
+          "green": 0.0344,
+          "reasoning": "Model projects 32.6 PRA, 3% over the book's 31.5 line; this leg is 29.5 at -176 (book 61%, model 57%). Projected for 33.5 minutes; NOP +8.5 spread.",
+          "actual": 28,
+          "hit": false
+        }
+      ],
+      "status": "loss",
+      "note": "No parlay yet: ESPN hasn't posted tomorrow's player lines.",
+      "combined_odds": 273,
+      "morning_repick": true,
+      "morning_checked": "2026-12-02T11:36:20Z",
+      "changes": [
+        {
+          "in": {
+            "player": "Julius Randle",
+            "stat": "pra",
+            "line": 29.5,
+            "odds": -148
+          },
+          "why": "re-picked from the morning board"
+        },
+        {
+          "in": {
+            "player": "Jamal Murray",
+            "stat": "pra",
+            "line": 29.5,
+            "odds": -239
+          },
+          "why": "re-picked from the morning board"
+        },
+        {
+          "in": {
+            "player": "Zion Williamson",
+            "stat": "pra",
+            "line": 29.5,
+            "odds": -176
+          },
+          "why": "re-picked from the morning board"
+        }
+      ],
+      "checked_at": "2026-12-03T01:20:43Z",
+      "result": "loss"
     }
   ],
   "early": {},
   "note": "3 PRA overs (2 if no 3-leg parlay fits) from the greenest stars on the board (book PRA line 30.5+, our projection furthest over it), one per game, at about +100 to +300 real odds. First picked the evening before, refreshed by each run, then re-picked from the full morning board and locked. Graded the next morning. It's for fun: expect the book's cut over time.",
-  "generated_at": "2026-12-03T07:58:15Z",
+  "generated_at": "2026-12-03T15:36:28Z",
   "early_history": [
     {
       "date": "2026-10-20",
@@ -5744,141 +5879,88 @@
     }
   ],
   "today": {
-    "date": "2026-12-02",
-    "method": "night",
-    "picked_at": "2026-12-02T03:15:14Z",
-    "missing_games": [
-      "MEM @ DET",
-      "DEN @ PHI",
-      "CHA @ BOS",
-      "ORL @ DAL",
-      "NYK @ MIL",
-      "LAL @ NOP",
-      "BKN @ OKC",
-      "IND @ ATL",
-      "TOR @ SAS",
-      "SAC @ PHX",
-      "MIN @ LAC"
-    ],
-    "candidates": 27,
-    "legs": [
-      {
-        "player": "Julius Randle",
-        "player_id": "3064514",
-        "game_id": "401910082",
-        "team": "BKN",
-        "opp": "OKC",
-        "home": false,
-        "time_et": "6:00 PM",
-        "stat": "pra",
-        "side": "over",
-        "line": 29.5,
-        "line_type": "alt",
-        "book_line": 30.5,
-        "proj": 32.9,
-        "prob": 0.588,
-        "book_prob": 0.571,
-        "gap": 0.017,
-        "odds": -148,
-        "book": "DraftKings",
-        "blowout_risk": "medium",
-        "minutes_confidence": "high",
-        "green": 0.0794,
-        "reasoning": "Model projects 32.9 PRA, 8% over the book's 30.5 line; this leg is 29.5 at -148 (book 57%, model 59%). Projected for 33.5 minutes; BKN +11.5 spread."
-      },
-      {
-        "player": "Jamal Murray",
-        "player_id": "3936299",
-        "game_id": "401910077",
-        "team": "DEN",
-        "opp": "PHI",
-        "home": false,
-        "time_et": "5:00 PM",
-        "stat": "pra",
-        "side": "over",
-        "line": 29.5,
-        "line_type": "alt",
-        "book_line": 33.5,
-        "proj": 34.7,
-        "prob": 0.648,
-        "book_prob": 0.675,
-        "gap": -0.026,
-        "odds": -239,
-        "book": "DraftKings",
-        "blowout_risk": "low",
-        "minutes_confidence": "high",
-        "green": 0.0345,
-        "reasoning": "Model projects 34.7 PRA, 3% over the book's 33.5 line; this leg is 29.5 at -239 (book 68%, model 65%). Projected for 35.5 minutes; DEN -6.5 spread."
-      },
-      {
-        "player": "Zion Williamson",
-        "player_id": "4395628",
-        "game_id": "401910081",
-        "team": "NOP",
-        "opp": "LAL",
-        "home": true,
-        "time_et": "6:00 PM",
-        "stat": "pra",
-        "side": "over",
-        "line": 29.5,
-        "line_type": "alt",
-        "book_line": 31.5,
-        "proj": 32.6,
-        "prob": 0.575,
-        "book_prob": 0.61,
-        "gap": -0.035,
-        "odds": -176,
-        "book": "DraftKings",
-        "blowout_risk": "medium",
-        "minutes_confidence": "high",
-        "green": 0.0344,
-        "reasoning": "Model projects 32.6 PRA, 3% over the book's 31.5 line; this leg is 29.5 at -176 (book 61%, model 57%). Projected for 33.5 minutes; NOP +8.5 spread."
-      }
-    ],
-    "status": "pending",
-    "note": "No parlay yet: ESPN hasn't posted tomorrow's player lines.",
-    "combined_odds": 273,
-    "morning_repick": true,
-    "morning_checked": "2026-12-02T11:36:20Z",
-    "changes": [
-      {
-        "in": {
-          "player": "Julius Randle",
-          "stat": "pra",
-          "line": 29.5,
-          "odds": -148
-        },
-        "why": "re-picked from the morning board"
-      },
-      {
-        "in": {
-          "player": "Jamal Murray",
-          "stat": "pra",
-          "line": 29.5,
-          "odds": -239
-        },
-        "why": "re-picked from the morning board"
-      },
-      {
-        "in": {
-          "player": "Zion Williamson",
-          "stat": "pra",
-          "line": 29.5,
-          "odds": -176
-        },
-        "why": "re-picked from the morning board"
-      }
-    ],
-    "checked_at": "2026-12-03T01:20:43Z"
-  },
-  "next": {
     "date": "2026-12-03",
     "method": "night",
     "picked_at": "2026-12-03T07:58:15Z",
     "missing_games": [],
-    "candidates": 0,
-    "legs": [],
-    "status": "none",
-    "note": "No parlay yet: ESPN hasn't posted tomorrow's player lines."
+    "candidates": 9,
+    "legs": [
+      {
+        "player": "Keyonte George",
+        "player_id": "4433627",
+        "game_id": "401910089",
+        "team": "UTA",
+        "opp": "POR",
+        "home": false,
+        "time_et": "8:00 PM",
+        "stat": "pra",
+        "side": "over",
+        "line": 24.5,
+        "line_type": "alt",
+        "book_line": 30.5,
+        "proj": 31.3,
+        "prob": 0.726,
+        "book_prob": 0.735,
+        "gap": -0.009,
+        "odds": -332,
+        "book": "DraftKings",
+        "blowout_risk": "medium",
+        "minutes_confidence": "high",
+        "green": 0.0253,
+        "tier": 2,
+        "reasoning": "Model projects 31.3 PRA, 3% over the book's 30.5 line; this leg is 24.5 at -332 (book 74%, model 73%). Projected for 34.3 minutes; UTA +10.5 spread."
+      },
+      {
+        "player": "Bam Adebayo",
+        "player_id": "4066261",
+        "game_id": "401910086",
+        "team": "MIA",
+        "opp": "WAS",
+        "home": true,
+        "time_et": "5:30 PM",
+        "stat": "pra",
+        "side": "over",
+        "line": 32.5,
+        "line_type": "main",
+        "book_line": 32.5,
+        "proj": 33.1,
+        "prob": 0.486,
+        "book_prob": 0.524,
+        "gap": -0.038,
+        "odds": -121,
+        "book": "DraftKings",
+        "blowout_risk": "medium",
+        "minutes_confidence": "high",
+        "green": 0.0186,
+        "tier": 2,
+        "reasoning": "Model projects 33.1 PRA, 2% over the book's 32.5 line; this leg is 32.5 at -121 (book 52%, model 49%). Projected for 33.0 minutes; MIA -10.5 spread."
+      }
+    ],
+    "status": "pending",
+    "note": "No parlay yet: ESPN hasn't posted tomorrow's player lines.",
+    "combined_odds": 138,
+    "morning_repick": true,
+    "morning_checked": "2026-12-03T15:36:28Z",
+    "changes": [
+      {
+        "in": {
+          "player": "Keyonte George",
+          "stat": "pra",
+          "line": 24.5,
+          "odds": -332
+        },
+        "why": "re-picked from the morning board"
+      },
+      {
+        "in": {
+          "player": "Bam Adebayo",
+          "stat": "pra",
+          "line": 32.5,
+          "odds": -121
+        },
+        "why": "re-picked from the morning board"
+      }
+    ],
+    "checked_at": "2026-12-03T15:36:28Z"
   }
 }

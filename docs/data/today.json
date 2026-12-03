@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-03T07:58:15Z",
+  "generated_at": "2026-12-03T15:36:27Z",
   "date": "2026-12-03",
   "early_look": false,
   "model": "lightgbm",
-  "note": "Projections come from the PRA model (LightGBM trained on three seasons: recent form, minutes, opponent, pace and spread, rest, and teammates out). Lines from FanDuel/DraftKings (39 of 44 players have at least one). Colors show where the projection sits vs. the line: red below, gold about even, green above (a guide, not a bet signal). 0 cells are boxed: the model's chance beats the price's break-even by 2+ points.",
-  "lines_fetched_at": "2026-12-03T07:58:15Z",
+  "note": "Projections come from the PRA model (LightGBM trained on three seasons: recent form, minutes, opponent, pace and spread, rest, and teammates out). Lines from FanDuel/DraftKings (41 of 44 players have at least one). Colors show where the projection sits vs. the line: red below, gold about even, green above (a guide, not a bet signal). 0 cells are boxed: the model's chance beats the price's break-even by 2+ points.",
+  "lines_fetched_at": "2026-12-03T15:36:27Z",
   "unmatched_lines": [],
   "players": [
     {
@@ -15,38 +15,47 @@
       "home": true,
       "time_et": "5:30 PM",
       "status": null,
-      "minutes": 31.1,
+      "minutes": 31.2,
       "stats": {
         "points": {
           "proj": 29.5,
           "line": 29.5,
           "book": "DraftKings",
-          "over": -114,
-          "under": -112,
-          "p_over": 0.491,
+          "over": -108,
+          "under": -118,
+          "p_over": 0.479,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 12.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 12.5,
+          "book": "DraftKings",
+          "over": -113,
+          "under": -116,
+          "p_over": 0.486,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 5.9,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 5.5,
+          "book": "DraftKings",
+          "over": -114,
+          "under": -116,
+          "p_over": 0.496,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 48.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 47.5,
+          "book": "DraftKings",
+          "over": -120,
+          "under": -109,
+          "p_over": 0.504,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -151,34 +160,43 @@
       "stats": {
         "points": {
           "proj": 26.0,
-          "line": 27.5,
+          "line": 28.5,
           "book": "DraftKings",
-          "over": -123,
-          "under": -103,
-          "p_over": 0.501,
+          "over": -109,
+          "under": -117,
+          "p_over": 0.468,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 4.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 4.5,
+          "book": "DraftKings",
+          "over": -101,
+          "under": -130,
+          "p_over": 0.454,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 5.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 5.5,
+          "book": "DraftKings",
+          "over": 110,
+          "under": -145,
+          "p_over": 0.43,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 36.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 38.5,
+          "book": "DraftKings",
+          "over": -112,
+          "under": -118,
+          "p_over": 0.473,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -283,34 +301,43 @@
       "stats": {
         "points": {
           "proj": 23.9,
-          "line": 24.5,
+          "line": 23.5,
           "book": "DraftKings",
-          "over": -107,
-          "under": -119,
-          "p_over": 0.474,
+          "over": -112,
+          "under": -113,
+          "p_over": 0.49,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 7.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 7.5,
+          "book": "DraftKings",
+          "over": 102,
+          "under": -134,
+          "p_over": 0.451,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 5.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 5.5,
+          "book": "DraftKings",
+          "over": -133,
+          "under": 101,
+          "p_over": 0.529,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 37.0,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 36.5,
+          "book": "DraftKings",
+          "over": -113,
+          "under": -116,
+          "p_over": 0.489,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -401,16 +428,7 @@
           15,
           7
         ]
-      ],
-      "since": {
-        "delta": {
-          "points": -1.7,
-          "rebounds": -0.4,
-          "assists": -0.3,
-          "pra": -2.2
-        },
-        "call_flips": {}
-      }
+      ]
     },
     {
       "player": "Anthony Davis",
@@ -423,28 +441,32 @@
       "minutes": 33.0,
       "stats": {
         "points": {
-          "proj": 23.1,
-          "line": 23.5,
-          "book": "DraftKings",
-          "over": -103,
-          "under": -124,
-          "p_over": 0.466,
-          "call": null,
-          "edge": 0.0
+          "proj": 23.2,
+          "line": null,
+          "book": null,
+          "over": null,
+          "under": null
         },
         "rebounds": {
           "proj": 10.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 9.5,
+          "book": "DraftKings",
+          "over": -127,
+          "under": -103,
+          "p_over": 0.526,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 2.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 1.5,
+          "book": "DraftKings",
+          "over": -194,
+          "under": 146,
+          "p_over": 0.641,
+          "call": null,
+          "edge": 0.0,
+          "flag": "far"
         },
         "pra": {
           "proj": 36.2,
@@ -542,16 +564,7 @@
           10,
           7
         ]
-      ],
-      "since": {
-        "delta": {
-          "points": -2.1,
-          "rebounds": -0.6,
-          "assists": -0.1,
-          "pra": -2.0
-        },
-        "call_flips": {}
-      }
+      ]
     },
     {
       "player": "James Harden",
@@ -567,32 +580,41 @@
           "proj": 21.1,
           "line": 20.5,
           "book": "DraftKings",
-          "over": -112,
+          "over": -111,
           "under": -114,
-          "p_over": 0.49,
+          "p_over": 0.489,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 4.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 4.5,
+          "book": "DraftKings",
+          "over": -140,
+          "under": 106,
+          "p_over": 0.535,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 6.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 7.5,
+          "book": "DraftKings",
+          "over": 111,
+          "under": -146,
+          "p_over": 0.421,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 32.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 32.5,
+          "book": "DraftKings",
+          "over": -126,
+          "under": -105,
+          "p_over": 0.511,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -697,34 +719,40 @@
       "stats": {
         "points": {
           "proj": 20.7,
-          "line": 21.5,
-          "book": "DraftKings",
-          "over": -111,
-          "under": -115,
-          "p_over": 0.479,
-          "call": null,
-          "edge": 0.0
+          "line": null,
+          "book": null,
+          "over": null,
+          "under": null
         },
         "rebounds": {
           "proj": 3.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 3.5,
+          "book": "DraftKings",
+          "over": -108,
+          "under": -122,
+          "p_over": 0.482,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 5.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 5.5,
+          "book": "DraftKings",
+          "over": 107,
+          "under": -141,
+          "p_over": 0.443,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 31.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 30.5,
+          "book": "DraftKings",
+          "over": -108,
+          "under": -122,
+          "p_over": 0.479,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -815,16 +843,7 @@
           4,
           5
         ]
-      ],
-      "since": {
-        "delta": {
-          "points": -1.4,
-          "rebounds": -0.3,
-          "assists": -0.3,
-          "pra": -2.0
-        },
-        "call_flips": {}
-      }
+      ]
     },
     {
       "player": "Ja Morant",
@@ -840,32 +859,41 @@
           "proj": 20.5,
           "line": 17.5,
           "book": "DraftKings",
-          "over": -112,
-          "under": -114,
-          "p_over": 0.506,
+          "over": -118,
+          "under": -108,
+          "p_over": 0.518,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 3.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 3.5,
+          "book": "DraftKings",
+          "over": 119,
+          "under": -157,
+          "p_over": 0.415,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 7.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 6.5,
+          "book": "DraftKings",
+          "over": -106,
+          "under": -124,
+          "p_over": 0.485,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 31.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 27.5,
+          "book": "DraftKings",
+          "over": -118,
+          "under": -111,
+          "p_over": 0.514,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -956,16 +984,7 @@
           4,
           3
         ]
-      ],
-      "since": {
-        "delta": {
-          "points": -1.9,
-          "rebounds": -0.3,
-          "assists": -0.1,
-          "pra": -1.6
-        },
-        "call_flips": {}
-      }
+      ]
     },
     {
       "player": "Bam Adebayo",
@@ -981,32 +1000,41 @@
           "proj": 19.3,
           "line": 19.5,
           "book": "DraftKings",
-          "over": -120,
-          "under": -106,
-          "p_over": 0.501,
+          "over": -105,
+          "under": -122,
+          "p_over": 0.47,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 9.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 9.5,
+          "book": "DraftKings",
+          "over": -116,
+          "under": -114,
+          "p_over": 0.489,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 3.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 3.5,
+          "book": "DraftKings",
+          "over": -119,
+          "under": -110,
+          "p_over": 0.504,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 33.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 32.5,
+          "book": "DraftKings",
+          "over": -121,
+          "under": -109,
+          "p_over": 0.504,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -1097,16 +1125,7 @@
           10,
           5
         ]
-      ],
-      "since": {
-        "delta": {
-          "points": 1.6,
-          "rebounds": 0.4,
-          "assists": -0.1,
-          "pra": 2.3
-        },
-        "call_flips": {}
-      }
+      ]
     },
     {
       "player": "Trae Young",
@@ -1120,34 +1139,40 @@
       "stats": {
         "points": {
           "proj": 17.8,
-          "line": 16.5,
-          "book": "DraftKings",
-          "over": -110,
-          "under": -116,
-          "p_over": 0.491,
-          "call": null,
-          "edge": 0.0
+          "line": null,
+          "book": null,
+          "over": null,
+          "under": null
         },
         "rebounds": {
           "proj": 2.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 2.5,
+          "book": "DraftKings",
+          "over": 139,
+          "under": -184,
+          "p_over": 0.388,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 8.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 8.5,
+          "book": "DraftKings",
+          "over": 108,
+          "under": -142,
+          "p_over": 0.44,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 28.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 26.5,
+          "book": "DraftKings",
+          "over": -119,
+          "under": -110,
+          "p_over": 0.51,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -1238,16 +1263,7 @@
           2,
           7
         ]
-      ],
-      "since": {
-        "delta": {
-          "points": -1.9,
-          "rebounds": -0.3,
-          "assists": -0.4,
-          "pra": -2.2
-        },
-        "call_flips": {}
-      }
+      ]
     },
     {
       "player": "Matas Buzelis",
@@ -1263,32 +1279,41 @@
           "proj": 17.6,
           "line": 19.5,
           "book": "DraftKings",
-          "over": -105,
-          "under": -122,
-          "p_over": 0.458,
+          "over": -113,
+          "under": -113,
+          "p_over": 0.475,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 5.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 5.5,
+          "book": "DraftKings",
+          "over": -118,
+          "under": -112,
+          "p_over": 0.489,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 1.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 1.5,
+          "book": "DraftKings",
+          "over": -162,
+          "under": 123,
+          "p_over": 0.574,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 26.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 27.5,
+          "book": "DraftKings",
+          "over": -115,
+          "under": -115,
+          "p_over": 0.481,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -1395,25 +1420,31 @@
           "proj": 17.4,
           "line": 16.5,
           "book": "DraftKings",
-          "over": -114,
-          "under": -112,
-          "p_over": 0.496,
+          "over": -126,
+          "under": -101,
+          "p_over": 0.519,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 7.0,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 6.5,
+          "book": "DraftKings",
+          "over": -115,
+          "under": -115,
+          "p_over": 0.499,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 3.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 3.5,
+          "book": "DraftKings",
+          "over": 117,
+          "under": -154,
+          "p_over": 0.425,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 27.6,
@@ -1511,16 +1542,7 @@
           6,
           4
         ]
-      ],
-      "since": {
-        "delta": {
-          "points": -1.7,
-          "rebounds": -0.7,
-          "assists": -0.2,
-          "pra": -2.6
-        },
-        "call_flips": {}
-      }
+      ]
     },
     {
       "player": "Darryn Peterson",
@@ -1534,27 +1556,33 @@
       "stats": {
         "points": {
           "proj": 16.7,
-          "line": 16.5,
+          "line": 17.5,
           "book": "DraftKings",
-          "over": -126,
-          "under": -101,
-          "p_over": 0.514,
+          "over": -118,
+          "under": -108,
+          "p_over": 0.492,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 4.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 4.5,
+          "book": "DraftKings",
+          "over": -116,
+          "under": -114,
+          "p_over": 0.49,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 3.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 3.5,
+          "book": "DraftKings",
+          "over": -123,
+          "under": -107,
+          "p_over": 0.507,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 25.5,
@@ -1652,16 +1680,7 @@
           5,
           4
         ]
-      ],
-      "since": {
-        "delta": {
-          "points": -1.7,
-          "rebounds": -0.3,
-          "assists": -0.4,
-          "pra": -1.7
-        },
-        "call_flips": {}
-      }
+      ]
     },
     {
       "player": "Kyshawn George",
@@ -1675,27 +1694,33 @@
       "stats": {
         "points": {
           "proj": 16.0,
-          "line": 15.5,
+          "line": 16.5,
           "book": "DraftKings",
-          "over": -107,
-          "under": -119,
-          "p_over": 0.479,
+          "over": -104,
+          "under": -122,
+          "p_over": 0.466,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 4.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 4.5,
+          "book": "DraftKings",
+          "over": 102,
+          "under": -134,
+          "p_over": 0.454,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 4.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 4.5,
+          "book": "DraftKings",
+          "over": 109,
+          "under": -144,
+          "p_over": 0.431,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 24.9,
@@ -1793,16 +1818,7 @@
           4,
           5
         ]
-      ],
-      "since": {
-        "delta": {
-          "points": -1.8,
-          "rebounds": -0.2,
-          "assists": -0.1,
-          "pra": -2.3
-        },
-        "call_flips": {}
-      }
+      ]
     },
     {
       "player": "Ace Bailey",
@@ -1816,34 +1832,40 @@
       "stats": {
         "points": {
           "proj": 15.0,
-          "line": 14.5,
-          "book": "DraftKings",
-          "over": -104,
-          "under": -123,
-          "p_over": 0.472,
-          "call": null,
-          "edge": 0.0
+          "line": null,
+          "book": null,
+          "over": null,
+          "under": null
         },
         "rebounds": {
           "proj": 5.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 5.5,
+          "book": "DraftKings",
+          "over": 103,
+          "under": -135,
+          "p_over": 0.447,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 1.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 1.5,
+          "book": "DraftKings",
+          "over": -153,
+          "under": 116,
+          "p_over": 0.56,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 22.0,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 21.5,
+          "book": "DraftKings",
+          "over": -115,
+          "under": -114,
+          "p_over": 0.492,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -1934,16 +1956,7 @@
           6,
           0
         ]
-      ],
-      "since": {
-        "delta": {
-          "points": -1.7,
-          "rebounds": -0.4,
-          "assists": -0.2,
-          "pra": -2.0
-        },
-        "call_flips": {}
-      }
+      ]
     },
     {
       "player": "Jrue Holiday",
@@ -1959,9 +1972,9 @@
           "proj": 14.6,
           "line": 13.5,
           "book": "DraftKings",
-          "over": -119,
-          "under": -107,
-          "p_over": 0.507,
+          "over": -126,
+          "under": -101,
+          "p_over": 0.52,
           "call": null,
           "edge": 0.0
         },
@@ -1974,17 +1987,23 @@
         },
         "assists": {
           "proj": 4.9,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 4.5,
+          "book": "DraftKings",
+          "over": 107,
+          "under": -140,
+          "p_over": 0.454,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 23.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 22.5,
+          "book": "DraftKings",
+          "over": -121,
+          "under": -109,
+          "p_over": 0.503,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -2091,32 +2110,41 @@
           "proj": 14.6,
           "line": 13.5,
           "book": "DraftKings",
-          "over": -114,
-          "under": -112,
-          "p_over": 0.497,
+          "over": -108,
+          "under": -118,
+          "p_over": 0.485,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 2.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 2.5,
+          "book": "DraftKings",
+          "over": 142,
+          "under": -188,
+          "p_over": 0.37,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 2.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 2.5,
+          "book": "DraftKings",
+          "over": 123,
+          "under": -163,
+          "p_over": 0.405,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 19.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 17.5,
+          "book": "DraftKings",
+          "over": -119,
+          "under": -110,
+          "p_over": 0.506,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -2221,34 +2249,43 @@
       "stats": {
         "points": {
           "proj": 14.3,
-          "line": 13.5,
+          "line": 14.5,
           "book": "DraftKings",
-          "over": -110,
-          "under": -116,
-          "p_over": 0.487,
+          "over": -101,
+          "under": -126,
+          "p_over": 0.461,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 2.9,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 2.5,
+          "book": "DraftKings",
+          "over": -111,
+          "under": -119,
+          "p_over": 0.49,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
-          "proj": 8.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "proj": 8.4,
+          "line": 8.5,
+          "book": "DraftKings",
+          "over": -126,
+          "under": -105,
+          "p_over": 0.51,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 26.0,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 25.5,
+          "book": "DraftKings",
+          "over": -119,
+          "under": -111,
+          "p_over": 0.499,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -2353,34 +2390,43 @@
       "stats": {
         "points": {
           "proj": 14.2,
-          "line": 12.5,
+          "line": 13.5,
           "book": "DraftKings",
-          "over": -120,
-          "under": -106,
-          "p_over": 0.514,
+          "over": -108,
+          "under": -118,
+          "p_over": 0.482,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 2.9,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 2.5,
+          "book": "DraftKings",
+          "over": -144,
+          "under": 109,
+          "p_over": 0.546,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 2.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 2.5,
+          "book": "DraftKings",
+          "over": 115,
+          "under": -152,
+          "p_over": 0.427,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 19.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 18.5,
+          "book": "DraftKings",
+          "over": -121,
+          "under": -109,
+          "p_over": 0.504,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -2471,16 +2517,7 @@
           3,
           2
         ]
-      ],
-      "since": {
-        "delta": {
-          "points": -1.3,
-          "rebounds": -0.4,
-          "assists": -0.4,
-          "pra": -2.5
-        },
-        "call_flips": {}
-      }
+      ]
     },
     {
       "player": "Jalen Smith",
@@ -2496,32 +2533,41 @@
           "proj": 13.6,
           "line": 15.5,
           "book": "DraftKings",
-          "over": -119,
-          "under": -107,
-          "p_over": 0.484,
+          "over": -123,
+          "under": -103,
+          "p_over": 0.492,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 6.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 8.5,
+          "book": "DraftKings",
+          "over": -102,
+          "under": -129,
+          "p_over": 0.433,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 2.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 2.5,
+          "book": "DraftKings",
+          "over": 139,
+          "under": -184,
+          "p_over": 0.381,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 23.9,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 26.5,
+          "book": "DraftKings",
+          "over": -121,
+          "under": -109,
+          "p_over": 0.486,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -2636,10 +2682,13 @@
         },
         "rebounds": {
           "proj": 4.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 4.5,
+          "book": "DraftKings",
+          "over": -116,
+          "under": -113,
+          "p_over": 0.489,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 1.7,
@@ -2650,10 +2699,13 @@
         },
         "pra": {
           "proj": 19.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 18.5,
+          "book": "DraftKings",
+          "over": -107,
+          "under": -123,
+          "p_over": 0.48,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -2744,16 +2796,7 @@
           4,
           0
         ]
-      ],
-      "since": {
-        "delta": {
-          "points": -1.1,
-          "rebounds": -0.2,
-          "assists": -0.2,
-          "pra": -2.0
-        },
-        "call_flips": {}
-      }
+      ]
     },
     {
       "player": "Josh Giddey",
@@ -2769,32 +2812,38 @@
           "proj": 13.0,
           "line": 13.5,
           "book": "DraftKings",
-          "over": -116,
-          "under": -110,
-          "p_over": 0.489,
+          "over": -110,
+          "under": -116,
+          "p_over": 0.477,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 6.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 7.5,
+          "book": "DraftKings",
+          "over": 104,
+          "under": -137,
+          "p_over": 0.438,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
-          "proj": 9.7,
+          "proj": 9.6,
           "line": null,
           "book": null,
           "over": null,
           "under": null
         },
         "pra": {
-          "proj": 29.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "proj": 29.1,
+          "line": 31.5,
+          "book": "DraftKings",
+          "over": -106,
+          "under": -125,
+          "p_over": 0.459,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -2885,16 +2934,7 @@
           4,
           12
         ]
-      ],
-      "since": {
-        "delta": {
-          "points": -0.8,
-          "rebounds": -0.4,
-          "assists": -1.1,
-          "pra": -1.2
-        },
-        "call_flips": {}
-      }
+      ]
     },
     {
       "player": "Brice Sensabaugh",
@@ -2908,34 +2948,43 @@
       "stats": {
         "points": {
           "proj": 12.8,
-          "line": 15.5,
+          "line": 16.5,
           "book": "DraftKings",
-          "over": -117,
-          "under": -109,
-          "p_over": 0.473,
+          "over": -101,
+          "under": -126,
+          "p_over": 0.434,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 3.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 3.5,
+          "book": "DraftKings",
+          "over": -164,
+          "under": 124,
+          "p_over": 0.563,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 2.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 2.5,
+          "book": "DraftKings",
+          "over": 119,
+          "under": -157,
+          "p_over": 0.416,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 18.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 22.5,
+          "book": "DraftKings",
+          "over": -117,
+          "under": -112,
+          "p_over": 0.469,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -3026,16 +3075,7 @@
           4,
           6
         ]
-      ],
-      "since": {
-        "delta": {
-          "points": -1.3,
-          "rebounds": -0.5,
-          "assists": -0.3,
-          "pra": -2.0
-        },
-        "call_flips": {}
-      }
+      ]
     },
     {
       "player": "Peyton Watson",
@@ -3051,32 +3091,41 @@
           "proj": 12.6,
           "line": 11.5,
           "book": "DraftKings",
-          "over": -121,
-          "under": -105,
-          "p_over": 0.511,
+          "over": -124,
+          "under": -103,
+          "p_over": 0.516,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 4.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 4.5,
+          "book": "DraftKings",
+          "over": -120,
+          "under": -110,
+          "p_over": 0.5,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 2.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 2.5,
+          "book": "DraftKings",
+          "over": 136,
+          "under": -180,
+          "p_over": 0.391,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 20.0,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 18.5,
+          "book": "DraftKings",
+          "over": -125,
+          "under": -105,
+          "p_over": 0.516,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -3183,32 +3232,41 @@
           "proj": 12.5,
           "line": 15.5,
           "book": "DraftKings",
-          "over": -110,
-          "under": -116,
-          "p_over": 0.457,
+          "over": -111,
+          "under": -115,
+          "p_over": 0.459,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 8.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 9.5,
+          "book": "DraftKings",
+          "over": -142,
+          "under": 108,
+          "p_over": 0.524,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 1.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 2.5,
+          "book": "DraftKings",
+          "over": 146,
+          "under": -193,
+          "p_over": 0.352,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 23.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 27.5,
+          "book": "DraftKings",
+          "over": -121,
+          "under": -109,
+          "p_over": 0.48,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -3313,23 +3371,26 @@
       "stats": {
         "points": {
           "proj": 12.2,
-          "line": 12.5,
+          "line": 13.5,
           "book": "DraftKings",
-          "over": -127,
-          "under": 100,
-          "p_over": 0.511,
+          "over": 100,
+          "under": -127,
+          "p_over": 0.449,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 2.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 2.5,
+          "book": "DraftKings",
+          "over": 122,
+          "under": -161,
+          "p_over": 0.412,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
-          "proj": 5.3,
+          "proj": 5.2,
           "line": null,
           "book": null,
           "over": null,
@@ -3337,10 +3398,13 @@
         },
         "pra": {
           "proj": 19.9,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 20.5,
+          "book": "DraftKings",
+          "over": -121,
+          "under": -109,
+          "p_over": 0.495,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -3447,32 +3511,41 @@
           "proj": 12.0,
           "line": 11.5,
           "book": "DraftKings",
-          "over": -120,
-          "under": -106,
-          "p_over": 0.504,
+          "over": -121,
+          "under": -105,
+          "p_over": 0.506,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 11.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 11.5,
+          "book": "DraftKings",
+          "over": -124,
+          "under": -106,
+          "p_over": 0.511,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 2.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 2.5,
+          "book": "DraftKings",
+          "over": 131,
+          "under": -173,
+          "p_over": 0.395,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 26.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 26.5,
+          "book": "DraftKings",
+          "over": -105,
+          "under": -125,
+          "p_over": 0.467,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -3563,16 +3636,7 @@
           13,
           3
         ]
-      ],
-      "since": {
-        "delta": {
-          "points": -1.0,
-          "rebounds": -1.0,
-          "assists": -0.1,
-          "pra": -1.7
-        },
-        "call_flips": {}
-      }
+      ]
     },
     {
       "player": "Pelle Larsson",
@@ -3586,27 +3650,33 @@
       "stats": {
         "points": {
           "proj": 11.8,
-          "line": 10.5,
+          "line": 11.5,
           "book": "DraftKings",
-          "over": -130,
-          "under": 102,
-          "p_over": 0.528,
+          "over": -110,
+          "under": -116,
+          "p_over": 0.482,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 3.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 3.5,
+          "book": "DraftKings",
+          "over": 124,
+          "under": -164,
+          "p_over": 0.407,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 3.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 3.5,
+          "book": "DraftKings",
+          "over": 108,
+          "under": -143,
+          "p_over": 0.441,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 19.4,
@@ -3720,32 +3790,41 @@
           "proj": 11.5,
           "line": 10.5,
           "book": "DraftKings",
-          "over": -108,
-          "under": -118,
-          "p_over": 0.484,
+          "over": -107,
+          "under": -120,
+          "p_over": 0.482,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 2.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 2.5,
+          "book": "DraftKings",
+          "over": -122,
+          "under": -107,
+          "p_over": 0.505,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 2.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 1.5,
+          "book": "DraftKings",
+          "over": -131,
+          "under": -101,
+          "p_over": 0.535,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 16.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 14.5,
+          "book": "DraftKings",
+          "over": -128,
+          "under": -103,
+          "p_over": 0.525,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -3852,18 +3931,21 @@
           "proj": 10.5,
           "line": 8.5,
           "book": "DraftKings",
-          "over": -117,
-          "under": -109,
-          "p_over": 0.512,
+          "over": -125,
+          "under": -102,
+          "p_over": 0.527,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 5.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 5.5,
+          "book": "DraftKings",
+          "over": -112,
+          "under": -117,
+          "p_over": 0.491,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 1.4,
@@ -3989,24 +4071,33 @@
         },
         "rebounds": {
           "proj": 9.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 8.5,
+          "book": "DraftKings",
+          "over": 110,
+          "under": -145,
+          "p_over": 0.458,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 5.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 6.5,
+          "book": "DraftKings",
+          "over": -132,
+          "under": 100,
+          "p_over": 0.502,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 25.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 24.5,
+          "book": "DraftKings",
+          "over": -111,
+          "under": -119,
+          "p_over": 0.488,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -4113,32 +4204,41 @@
           "proj": 9.9,
           "line": 13.5,
           "book": "DraftKings",
-          "over": -109,
-          "under": -117,
-          "p_over": 0.447,
+          "over": -102,
+          "under": -126,
+          "p_over": 0.432,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 2.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 3.5,
+          "book": "DraftKings",
+          "over": 105,
+          "under": -138,
+          "p_over": 0.427,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 2.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 2.5,
+          "book": "DraftKings",
+          "over": -122,
+          "under": -108,
+          "p_over": 0.487,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 16.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 19.5,
+          "book": "DraftKings",
+          "over": -110,
+          "under": -119,
+          "p_over": 0.457,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -4253,24 +4353,33 @@
         },
         "rebounds": {
           "proj": 2.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 2.5,
+          "book": "DraftKings",
+          "over": -102,
+          "under": -129,
+          "p_over": 0.461,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 1.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 1.5,
+          "book": "DraftKings",
+          "over": -176,
+          "under": 133,
+          "p_over": 0.585,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 13.0,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 13.5,
+          "book": "DraftKings",
+          "over": -128,
+          "under": -103,
+          "p_over": 0.506,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -4361,16 +4470,7 @@
           5,
           3
         ]
-      ],
-      "since": {
-        "delta": {
-          "points": -0.9,
-          "rebounds": -0.4,
-          "assists": -0.2,
-          "pra": -2.4
-        },
-        "call_flips": {}
-      }
+      ]
     },
     {
       "player": "Jordan Hawkins",
@@ -4499,16 +4599,7 @@
           4,
           3
         ]
-      ],
-      "since": {
-        "delta": {
-          "points": -2.6,
-          "rebounds": -0.3,
-          "assists": -0.3,
-          "pra": -3.9
-        },
-        "call_flips": {}
-      }
+      ]
     },
     {
       "player": "Andrew Wiggins",
@@ -4522,20 +4613,23 @@
       "stats": {
         "points": {
           "proj": 8.6,
-          "line": 7.5,
+          "line": 8.5,
           "book": "DraftKings",
-          "over": -128,
-          "under": 101,
-          "p_over": 0.524,
+          "over": -101,
+          "under": -127,
+          "p_over": 0.46,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 3.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 2.5,
+          "book": "DraftKings",
+          "over": -161,
+          "under": 122,
+          "p_over": 0.577,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 1.8,
@@ -4656,32 +4750,41 @@
           "proj": 8.5,
           "line": 9.5,
           "book": "DraftKings",
-          "over": -123,
-          "under": -104,
-          "p_over": 0.494,
+          "over": 100,
+          "under": -128,
+          "p_over": 0.448,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 3.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 2.5,
+          "book": "DraftKings",
+          "over": -146,
+          "under": 110,
+          "p_over": 0.556,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 1.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 1.5,
+          "book": "DraftKings",
+          "over": -150,
+          "under": 114,
+          "p_over": 0.554,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 13.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 14.5,
+          "book": "DraftKings",
+          "over": -103,
+          "under": -128,
+          "p_over": 0.457,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -4796,24 +4899,33 @@
         },
         "rebounds": {
           "proj": 3.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 4.5,
+          "book": "DraftKings",
+          "over": -146,
+          "under": 110,
+          "p_over": 0.521,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 2.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 2.5,
+          "book": "DraftKings",
+          "over": -109,
+          "under": -121,
+          "p_over": 0.46,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
-          "proj": 14.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "proj": 14.0,
+          "line": 17.5,
+          "book": "DraftKings",
+          "over": -115,
+          "under": -114,
+          "p_over": 0.463,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -4904,16 +5016,7 @@
           6,
           2
         ]
-      ],
-      "since": {
-        "delta": {
-          "points": -1.7,
-          "rebounds": -0.5,
-          "assists": -0.3,
-          "pra": -2.8
-        },
-        "call_flips": {}
-      }
+      ]
     },
     {
       "player": "Sidy Cissoko",
@@ -4929,18 +5032,21 @@
           "proj": 8.3,
           "line": 7.5,
           "book": "DraftKings",
-          "over": -110,
-          "under": -116,
-          "p_over": 0.487,
+          "over": -119,
+          "under": -107,
+          "p_over": 0.504,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 3.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 3.5,
+          "book": "DraftKings",
+          "over": -113,
+          "under": -117,
+          "p_over": 0.484,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 1.5,
@@ -4951,10 +5057,13 @@
         },
         "pra": {
           "proj": 13.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 13.5,
+          "book": "DraftKings",
+          "over": -108,
+          "under": -121,
+          "p_over": 0.472,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -5045,16 +5154,7 @@
           3,
           1
         ]
-      ],
-      "since": {
-        "delta": {
-          "points": -2.1,
-          "rebounds": -0.5,
-          "assists": -0.2,
-          "pra": -3.3
-        },
-        "call_flips": {}
-      }
+      ]
     },
     {
       "player": "Bilal Coulibaly",
@@ -5070,18 +5170,21 @@
           "proj": 8.0,
           "line": 6.5,
           "book": "DraftKings",
-          "over": -117,
-          "under": -109,
-          "p_over": 0.507,
+          "over": -123,
+          "under": -104,
+          "p_over": 0.518,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 3.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 3.5,
+          "book": "DraftKings",
+          "over": 126,
+          "under": -167,
+          "p_over": 0.412,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 1.4,
@@ -5186,16 +5289,7 @@
           3,
           1
         ]
-      ],
-      "since": {
-        "delta": {
-          "points": -1.2,
-          "rebounds": -0.5,
-          "assists": -0.1,
-          "pra": -2.7
-        },
-        "call_flips": {}
-      }
+      ]
     },
     {
       "player": "Ryan Conwell",
@@ -5208,21 +5302,24 @@
       "minutes": 20.9,
       "stats": {
         "points": {
-          "proj": 7.8,
+          "proj": 7.9,
           "line": 7.5,
           "book": "DraftKings",
-          "over": -118,
-          "under": -108,
-          "p_over": 0.497,
+          "over": -129,
+          "under": 101,
+          "p_over": 0.518,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 2.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 2.5,
+          "book": "DraftKings",
+          "over": -108,
+          "under": -122,
+          "p_over": 0.47,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 1.7,
@@ -5343,32 +5440,41 @@
           "proj": 7.6,
           "line": 7.5,
           "book": "DraftKings",
-          "over": -119,
-          "under": -107,
-          "p_over": 0.496,
+          "over": -118,
+          "under": -108,
+          "p_over": 0.494,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 4.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 4.5,
+          "book": "DraftKings",
+          "over": -130,
+          "under": -101,
+          "p_over": 0.519,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 1.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 1.5,
+          "book": "DraftKings",
+          "over": -101,
+          "under": -130,
+          "p_over": 0.467,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 13.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 14.5,
+          "book": "DraftKings",
+          "over": -106,
+          "under": -125,
+          "p_over": 0.462,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -5459,16 +5565,7 @@
           3,
           3
         ]
-      ],
-      "since": {
-        "delta": {
-          "points": -0.5,
-          "rebounds": -0.4,
-          "assists": -0.1,
-          "pra": -2.2
-        },
-        "call_flips": {}
-      }
+      ]
     },
     {
       "player": "Jaxson Hayes",
@@ -5482,17 +5579,23 @@
       "stats": {
         "points": {
           "proj": 7.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 8.5,
+          "book": "DraftKings",
+          "over": -127,
+          "under": 100,
+          "p_over": 0.499,
+          "call": null,
+          "edge": 0.0
         },
         "rebounds": {
           "proj": 5.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 6.5,
+          "book": "DraftKings",
+          "over": 110,
+          "under": -145,
+          "p_over": 0.423,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 1.3,
@@ -5597,16 +5700,7 @@
           10,
           3
         ]
-      ],
-      "since": {
-        "delta": {
-          "points": -1.2,
-          "rebounds": -1.5,
-          "assists": -0.2,
-          "pra": -4.2
-        },
-        "call_flips": {}
-      }
+      ]
     },
     {
       "player": "Tyrese Proctor",
@@ -5751,18 +5845,21 @@
           "proj": 7.3,
           "line": 6.5,
           "book": "DraftKings",
-          "over": -113,
-          "under": -113,
-          "p_over": 0.493,
+          "over": -105,
+          "under": -121,
+          "p_over": 0.477,
           "call": null,
           "edge": 0.0
         },
         "rebounds": {
           "proj": 2.9,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 2.5,
+          "book": "DraftKings",
+          "over": -136,
+          "under": 103,
+          "p_over": 0.535,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 1.3,
@@ -5998,359 +6095,5 @@
         ]
       ]
     }
-  ],
-  "injury_check": {
-    "checked_at": "2026-12-03T07:58:15Z",
-    "since": "2026-12-03T04:24:28Z",
-    "since_label": "last night's board",
-    "status_changes": [],
-    "moves": [
-      {
-        "player": "Jaxson Hayes",
-        "team": "UTA",
-        "delta": {
-          "points": -1.2,
-          "rebounds": -1.5,
-          "assists": -0.2,
-          "pra": -4.2
-        },
-        "from": {
-          "points": 8.6,
-          "rebounds": 7.2,
-          "assists": 1.5,
-          "pra": 18.6
-        },
-        "to": {
-          "points": 7.4,
-          "rebounds": 5.7,
-          "assists": 1.3,
-          "pra": 14.4
-        },
-        "call_flips": {}
-      },
-      {
-        "player": "Jordan Hawkins",
-        "team": "CHI",
-        "delta": {
-          "points": -2.6,
-          "rebounds": -0.3,
-          "assists": -0.3,
-          "pra": -3.9
-        },
-        "from": {
-          "points": 11.5,
-          "rebounds": 2.5,
-          "assists": 1.7,
-          "pra": 16.2
-        },
-        "to": {
-          "points": 8.9,
-          "rebounds": 2.2,
-          "assists": 1.4,
-          "pra": 12.3
-        },
-        "call_flips": {}
-      },
-      {
-        "player": "Sidy Cissoko",
-        "team": "POR",
-        "delta": {
-          "points": -2.1,
-          "rebounds": -0.5,
-          "assists": -0.2,
-          "pra": -3.3
-        },
-        "from": {
-          "points": 10.4,
-          "rebounds": 4.0,
-          "assists": 1.7,
-          "pra": 16.6
-        },
-        "to": {
-          "points": 8.3,
-          "rebounds": 3.5,
-          "assists": 1.5,
-          "pra": 13.3
-        },
-        "call_flips": {}
-      },
-      {
-        "player": "Jaylon Tyson",
-        "team": "CLE",
-        "delta": {
-          "points": -1.7,
-          "rebounds": -0.5,
-          "assists": -0.3,
-          "pra": -2.8
-        },
-        "from": {
-          "points": 10.0,
-          "rebounds": 4.2,
-          "assists": 2.4,
-          "pra": 16.9
-        },
-        "to": {
-          "points": 8.3,
-          "rebounds": 3.7,
-          "assists": 2.1,
-          "pra": 14.1
-        },
-        "call_flips": {}
-      },
-      {
-        "player": "Bilal Coulibaly",
-        "team": "WAS",
-        "delta": {
-          "points": -1.2,
-          "rebounds": -0.5,
-          "assists": -0.1,
-          "pra": -2.7
-        },
-        "from": {
-          "points": 9.2,
-          "rebounds": 4.3,
-          "assists": 1.5,
-          "pra": 15.6
-        },
-        "to": {
-          "points": 8.0,
-          "rebounds": 3.8,
-          "assists": 1.4,
-          "pra": 12.9
-        },
-        "call_flips": {}
-      },
-      {
-        "player": "AJ Dybantsa",
-        "team": "WAS",
-        "delta": {
-          "points": -1.7,
-          "rebounds": -0.7,
-          "assists": -0.2,
-          "pra": -2.6
-        },
-        "from": {
-          "points": 19.1,
-          "rebounds": 7.7,
-          "assists": 3.8,
-          "pra": 30.2
-        },
-        "to": {
-          "points": 17.4,
-          "rebounds": 7.0,
-          "assists": 3.6,
-          "pra": 27.6
-        },
-        "call_flips": {}
-      },
-      {
-        "player": "Scoot Henderson",
-        "team": "POR",
-        "delta": {
-          "points": -1.3,
-          "rebounds": -0.4,
-          "assists": -0.4,
-          "pra": -2.5
-        },
-        "from": {
-          "points": 15.5,
-          "rebounds": 3.3,
-          "assists": 3.0,
-          "pra": 21.7
-        },
-        "to": {
-          "points": 14.2,
-          "rebounds": 2.9,
-          "assists": 2.6,
-          "pra": 19.2
-        },
-        "call_flips": {}
-      },
-      {
-        "player": "Sam Merrill",
-        "team": "CLE",
-        "delta": {
-          "points": -0.9,
-          "rebounds": -0.4,
-          "assists": -0.2,
-          "pra": -2.4
-        },
-        "from": {
-          "points": 9.8,
-          "rebounds": 2.9,
-          "assists": 1.9,
-          "pra": 15.4
-        },
-        "to": {
-          "points": 8.9,
-          "rebounds": 2.5,
-          "assists": 1.7,
-          "pra": 13.0
-        },
-        "call_flips": {}
-      },
-      {
-        "player": "Bam Adebayo",
-        "team": "MIA",
-        "delta": {
-          "points": 1.6,
-          "rebounds": 0.4,
-          "assists": -0.1,
-          "pra": 2.3
-        },
-        "from": {
-          "points": 17.7,
-          "rebounds": 8.9,
-          "assists": 3.9,
-          "pra": 30.8
-        },
-        "to": {
-          "points": 19.3,
-          "rebounds": 9.3,
-          "assists": 3.8,
-          "pra": 33.1
-        },
-        "call_flips": {}
-      },
-      {
-        "player": "Kyshawn George",
-        "team": "WAS",
-        "delta": {
-          "points": -1.8,
-          "rebounds": -0.2,
-          "assists": -0.1,
-          "pra": -2.3
-        },
-        "from": {
-          "points": 17.8,
-          "rebounds": 4.7,
-          "assists": 4.3,
-          "pra": 27.2
-        },
-        "to": {
-          "points": 16.0,
-          "rebounds": 4.5,
-          "assists": 4.2,
-          "pra": 24.9
-        },
-        "call_flips": {}
-      },
-      {
-        "player": "Trae Young",
-        "team": "WAS",
-        "delta": {
-          "points": -1.9,
-          "rebounds": -0.3,
-          "assists": -0.4,
-          "pra": -2.2
-        },
-        "from": {
-          "points": 19.7,
-          "rebounds": 2.9,
-          "assists": 8.7,
-          "pra": 31.0
-        },
-        "to": {
-          "points": 17.8,
-          "rebounds": 2.6,
-          "assists": 8.3,
-          "pra": 28.8
-        },
-        "call_flips": {}
-      },
-      {
-        "player": "Nic Claxton",
-        "team": "CHI",
-        "delta": {
-          "points": -0.5,
-          "rebounds": -0.4,
-          "assists": -0.1,
-          "pra": -2.2
-        },
-        "from": {
-          "points": 8.1,
-          "rebounds": 5.0,
-          "assists": 1.9,
-          "pra": 15.9
-        },
-        "to": {
-          "points": 7.6,
-          "rebounds": 4.6,
-          "assists": 1.8,
-          "pra": 13.7
-        },
-        "call_flips": {}
-      },
-      {
-        "player": "Deni Avdija",
-        "team": "POR",
-        "delta": {
-          "points": -1.7,
-          "rebounds": -0.4,
-          "assists": -0.3,
-          "pra": -2.2
-        },
-        "from": {
-          "points": 25.6,
-          "rebounds": 7.7,
-          "assists": 6.1,
-          "pra": 39.2
-        },
-        "to": {
-          "points": 23.9,
-          "rebounds": 7.3,
-          "assists": 5.8,
-          "pra": 37.0
-        },
-        "call_flips": {}
-      },
-      {
-        "player": "Anthony Davis",
-        "team": "WAS",
-        "delta": {
-          "points": -2.1,
-          "rebounds": -0.6,
-          "assists": -0.1,
-          "pra": -2.0
-        },
-        "from": {
-          "points": 25.2,
-          "rebounds": 10.9,
-          "assists": 2.9,
-          "pra": 38.2
-        },
-        "to": {
-          "points": 23.1,
-          "rebounds": 10.3,
-          "assists": 2.8,
-          "pra": 36.2
-        },
-        "call_flips": {}
-      },
-      {
-        "player": "Toumani Camara",
-        "team": "POR",
-        "delta": {
-          "points": -1.1,
-          "rebounds": -0.2,
-          "assists": -0.2,
-          "pra": -2.0
-        },
-        "from": {
-          "points": 14.2,
-          "rebounds": 4.6,
-          "assists": 1.9,
-          "pra": 21.7
-        },
-        "to": {
-          "points": 13.1,
-          "rebounds": 4.4,
-          "assists": 1.7,
-          "pra": 19.7
-        },
-        "call_flips": {}
-      }
-    ],
-    "games_affected": []
-  }
+  ]
 }
