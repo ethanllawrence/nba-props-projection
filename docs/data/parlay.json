@@ -5638,11 +5638,101 @@
       ],
       "checked_at": "2026-12-03T01:20:43Z",
       "result": "loss"
+    },
+    {
+      "date": "2026-12-03",
+      "method": "night",
+      "picked_at": "2026-12-03T07:58:15Z",
+      "missing_games": [],
+      "candidates": 9,
+      "legs": [
+        {
+          "player": "Keyonte George",
+          "player_id": "4433627",
+          "game_id": "401910089",
+          "team": "UTA",
+          "opp": "POR",
+          "home": false,
+          "time_et": "8:00 PM",
+          "stat": "pra",
+          "side": "over",
+          "line": 24.5,
+          "line_type": "alt",
+          "book_line": 30.5,
+          "proj": 31.3,
+          "prob": 0.726,
+          "book_prob": 0.735,
+          "gap": -0.009,
+          "odds": -332,
+          "book": "DraftKings",
+          "blowout_risk": "medium",
+          "minutes_confidence": "high",
+          "green": 0.0253,
+          "tier": 2,
+          "reasoning": "Model projects 31.3 PRA, 3% over the book's 30.5 line; this leg is 24.5 at -332 (book 74%, model 73%). Projected for 34.3 minutes; UTA +10.5 spread.",
+          "actual": 25,
+          "hit": true
+        },
+        {
+          "player": "Bam Adebayo",
+          "player_id": "4066261",
+          "game_id": "401910086",
+          "team": "MIA",
+          "opp": "WAS",
+          "home": true,
+          "time_et": "5:30 PM",
+          "stat": "pra",
+          "side": "over",
+          "line": 32.5,
+          "line_type": "main",
+          "book_line": 32.5,
+          "proj": 33.1,
+          "prob": 0.486,
+          "book_prob": 0.524,
+          "gap": -0.038,
+          "odds": -121,
+          "book": "DraftKings",
+          "blowout_risk": "medium",
+          "minutes_confidence": "high",
+          "green": 0.0186,
+          "tier": 2,
+          "reasoning": "Model projects 33.1 PRA, 2% over the book's 32.5 line; this leg is 32.5 at -121 (book 52%, model 49%). Projected for 33.0 minutes; MIA -10.5 spread.",
+          "actual": 45,
+          "hit": true
+        }
+      ],
+      "status": "win",
+      "note": "No parlay yet: ESPN hasn't posted tomorrow's player lines.",
+      "combined_odds": 138,
+      "morning_repick": true,
+      "morning_checked": "2026-12-03T15:36:28Z",
+      "changes": [
+        {
+          "in": {
+            "player": "Keyonte George",
+            "stat": "pra",
+            "line": 24.5,
+            "odds": -332
+          },
+          "why": "re-picked from the morning board"
+        },
+        {
+          "in": {
+            "player": "Bam Adebayo",
+            "stat": "pra",
+            "line": 32.5,
+            "odds": -121
+          },
+          "why": "re-picked from the morning board"
+        }
+      ],
+      "checked_at": "2026-12-04T00:45:33Z",
+      "result": "win"
     }
   ],
   "early": {},
   "note": "3 PRA overs (2 if no 3-leg parlay fits) from the greenest stars on the board (book PRA line 30.5+, our projection furthest over it), one per game, at about +100 to +300 real odds. First picked the evening before, refreshed by each run, then re-picked from the full morning board and locked. Graded the next morning. It's for fun: expect the book's cut over time.",
-  "generated_at": "2026-12-04T05:38:33Z",
+  "generated_at": "2026-12-04T10:54:02Z",
   "early_history": [
     {
       "date": "2026-10-20",
@@ -5879,91 +5969,6 @@
     }
   ],
   "today": {
-    "date": "2026-12-03",
-    "method": "night",
-    "picked_at": "2026-12-03T07:58:15Z",
-    "missing_games": [],
-    "candidates": 9,
-    "legs": [
-      {
-        "player": "Keyonte George",
-        "player_id": "4433627",
-        "game_id": "401910089",
-        "team": "UTA",
-        "opp": "POR",
-        "home": false,
-        "time_et": "8:00 PM",
-        "stat": "pra",
-        "side": "over",
-        "line": 24.5,
-        "line_type": "alt",
-        "book_line": 30.5,
-        "proj": 31.3,
-        "prob": 0.726,
-        "book_prob": 0.735,
-        "gap": -0.009,
-        "odds": -332,
-        "book": "DraftKings",
-        "blowout_risk": "medium",
-        "minutes_confidence": "high",
-        "green": 0.0253,
-        "tier": 2,
-        "reasoning": "Model projects 31.3 PRA, 3% over the book's 30.5 line; this leg is 24.5 at -332 (book 74%, model 73%). Projected for 34.3 minutes; UTA +10.5 spread."
-      },
-      {
-        "player": "Bam Adebayo",
-        "player_id": "4066261",
-        "game_id": "401910086",
-        "team": "MIA",
-        "opp": "WAS",
-        "home": true,
-        "time_et": "5:30 PM",
-        "stat": "pra",
-        "side": "over",
-        "line": 32.5,
-        "line_type": "main",
-        "book_line": 32.5,
-        "proj": 33.1,
-        "prob": 0.486,
-        "book_prob": 0.524,
-        "gap": -0.038,
-        "odds": -121,
-        "book": "DraftKings",
-        "blowout_risk": "medium",
-        "minutes_confidence": "high",
-        "green": 0.0186,
-        "tier": 2,
-        "reasoning": "Model projects 33.1 PRA, 2% over the book's 32.5 line; this leg is 32.5 at -121 (book 52%, model 49%). Projected for 33.0 minutes; MIA -10.5 spread."
-      }
-    ],
-    "status": "pending",
-    "note": "No parlay yet: ESPN hasn't posted tomorrow's player lines.",
-    "combined_odds": 138,
-    "morning_repick": true,
-    "morning_checked": "2026-12-03T15:36:28Z",
-    "changes": [
-      {
-        "in": {
-          "player": "Keyonte George",
-          "stat": "pra",
-          "line": 24.5,
-          "odds": -332
-        },
-        "why": "re-picked from the morning board"
-      },
-      {
-        "in": {
-          "player": "Bam Adebayo",
-          "stat": "pra",
-          "line": 32.5,
-          "odds": -121
-        },
-        "why": "re-picked from the morning board"
-      }
-    ],
-    "checked_at": "2026-12-04T00:45:33Z"
-  },
-  "next": {
     "date": "2026-12-04",
     "method": "night",
     "picked_at": "2026-12-04T03:44:37Z",
@@ -6023,6 +6028,6 @@
     ],
     "combined_odds": 130,
     "status": "pending",
-    "checked_at": "2026-12-04T05:38:33Z"
+    "checked_at": "2026-12-04T10:54:02Z"
   }
 }
