@@ -5642,7 +5642,7 @@
   ],
   "early": {},
   "note": "3 PRA overs (2 if no 3-leg parlay fits) from the greenest stars on the board (book PRA line 30.5+, our projection furthest over it), one per game, at about +100 to +300 real odds. First picked the evening before, refreshed by each run, then re-picked from the full morning board and locked. Graded the next morning. It's for fun: expect the book's cut over time.",
-  "generated_at": "2026-12-04T00:45:33Z",
+  "generated_at": "2026-12-04T03:44:37Z",
   "early_history": [
     {
       "date": "2026-10-20",
@@ -5962,5 +5962,67 @@
       }
     ],
     "checked_at": "2026-12-04T00:45:33Z"
+  },
+  "next": {
+    "date": "2026-12-04",
+    "method": "night",
+    "picked_at": "2026-12-04T03:44:37Z",
+    "missing_games": [],
+    "candidates": 5,
+    "legs": [
+      {
+        "player": "Victor Wembanyama",
+        "player_id": "5104157",
+        "game_id": "401909451",
+        "team": "SAS",
+        "opp": "DAL",
+        "home": false,
+        "time_et": "7:30 PM",
+        "stat": "pra",
+        "side": "over",
+        "line": 44.5,
+        "line_type": "alt",
+        "book_line": 46.5,
+        "proj": 47.6,
+        "prob": 0.57,
+        "book_prob": 0.582,
+        "gap": -0.012,
+        "odds": -155,
+        "book": "DraftKings",
+        "blowout_risk": "medium",
+        "minutes_confidence": "high",
+        "green": 0.0238,
+        "tier": 2,
+        "reasoning": "Model projects 47.6 PRA, 2% over the book's 46.5 line; this leg is 44.5 at -155 (book 58%, model 57%). Projected for 32.7 minutes; SAS -8.5 spread."
+      },
+      {
+        "player": "LeBron James",
+        "player_id": "1966",
+        "game_id": "401909450",
+        "team": "PHI",
+        "opp": "ATL",
+        "home": false,
+        "time_et": "5:00 PM",
+        "stat": "pra",
+        "side": "over",
+        "line": 29.5,
+        "line_type": "alt",
+        "book_line": 33.5,
+        "proj": 33.5,
+        "prob": 0.617,
+        "book_prob": 0.684,
+        "gap": -0.066,
+        "odds": -250,
+        "book": "DraftKings",
+        "blowout_risk": "low",
+        "minutes_confidence": "high",
+        "green": 0.0011,
+        "tier": 2,
+        "reasoning": "Model projects 33.5 PRA, 0% over the book's 33.5 line; this leg is 29.5 at -250 (book 68%, model 62%). Projected for 33.8 minutes; PHI -1.5 spread."
+      }
+    ],
+    "combined_odds": 130,
+    "status": "pending",
+    "checked_at": "2026-12-04T03:44:37Z"
   }
 }

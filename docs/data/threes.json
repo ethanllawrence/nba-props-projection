@@ -1,2000 +1,1278 @@
 {
- "generated_at": "2026-12-04T00:45:32Z",
- "date": "2026-12-03",
+ "generated_at": "2026-12-04T03:44:37Z",
+ "date": "2026-12-04",
  "beta": true,
  "early": false,
  "lines_from": "ESPN (DraftKings)",
- "lines_fetched_at": "2026-12-04T00:45:32Z",
+ "lines_fetched_at": "2026-12-04T03:44:37Z",
  "players": [
   {
-   "player": "Klay Thompson",
-   "player_id": "6475",
-   "team": "MIA",
-   "opp": "WAS",
+   "player": "Nickeil Alexander-Walker",
+   "player_id": "4278039",
+   "team": "ATL",
+   "opp": "PHI",
    "home": true,
-   "game_id": "401910086",
-   "time_et": "5:30 PM",
+   "game_id": "401909450",
+   "time_et": "5:00 PM",
    "status": "active",
-   "minutes": 25.7,
+   "minutes": 32.5,
    "attempts": 9.05,
-   "p3": 0.3886,
-   "made": 3.52,
+   "p3": 0.3776,
+   "made": 3.42,
    "rungs": [
-    0.9573,
-    0.829,
-    0.6374,
-    0.4294,
-    0.2429,
-    0.1446
+    0.9535,
+    0.8178,
+    0.6204,
+    0.4113,
+    0.2291,
+    0.1341
    ],
-   "tipped": true,
+   "tipped": false,
    "line": {
     "line": 3.5,
-    "over": 116,
-    "under": -153,
-    "model_over": 0.4294,
-    "book_over": 0.4336,
-    "edge": -0.0042,
+    "over": 122,
+    "under": -161,
+    "model_over": 0.4113,
+    "book_over": 0.422,
+    "edge": -0.0107,
     "book": "DraftKings"
    },
    "ladder": [
     {
      "n": 2,
-     "price": -640,
-     "model": 0.829,
-     "book": 0.8276,
-     "edge": 0.0014
+     "price": -579,
+     "model": 0.8178,
+     "book": 0.816,
+     "edge": 0.0018
     },
     {
      "n": 3,
-     "price": -205,
-     "model": 0.6374,
-     "book": 0.6432,
-     "edge": -0.0058
+     "price": -189,
+     "model": 0.6204,
+     "book": 0.6258,
+     "edge": -0.0055
     },
     {
      "n": 4,
-     "price": 114,
-     "model": 0.4294,
-     "book": 0.4472,
-     "edge": -0.0178
+     "price": 125,
+     "model": 0.4113,
+     "book": 0.4253,
+     "edge": -0.014
     },
     {
      "n": 5,
-     "price": 246,
-     "model": 0.2429,
-     "book": 0.2766,
-     "edge": -0.0337
+     "price": 272,
+     "model": 0.2291,
+     "book": 0.2572,
+     "edge": -0.0282
     },
     {
      "n": 6,
-     "price": 514,
-     "model": 0.1446,
-     "book": 0.1559,
-     "edge": -0.0112
+     "price": 572,
+     "model": 0.1341,
+     "book": 0.1424,
+     "edge": -0.0083
     },
     {
      "n": 7,
-     "price": 1020,
-     "model": 0.0807,
-     "book": 0.0854,
-     "edge": -0.0048
+     "price": 1080,
+     "model": 0.0734,
+     "book": 0.0811,
+     "edge": -0.0077
     },
     {
      "n": 8,
-     "price": 1860,
-     "model": 0.0422,
-     "book": 0.0488,
-     "edge": -0.0066
+     "price": 1980,
+     "model": 0.0377,
+     "book": 0.046,
+     "edge": -0.0083
     }
    ],
    "last5": [
     {
      "date": "2026-11-22",
-     "made": 3,
-     "att": 7
-    },
-    {
-     "date": "2026-11-25",
-     "made": 1,
-     "att": 7
+     "made": 6,
+     "att": 10
     },
     {
      "date": "2026-11-27",
      "made": 2,
-     "att": 7
-    },
-    {
-     "date": "2026-11-29",
-     "made": 3,
-     "att": 7
-    },
-    {
-     "date": "2026-12-01",
-     "made": 7,
-     "att": 16
-    }
-   ]
-  },
-  {
-   "player": "James Harden",
-   "player_id": "3992",
-   "team": "CLE",
-   "opp": "CHI",
-   "home": false,
-   "game_id": "401910087",
-   "time_et": "6:00 PM",
-   "status": "active",
-   "minutes": 35.1,
-   "attempts": 7.47,
-   "p3": 0.364,
-   "made": 2.72,
-   "rungs": [
-    0.9109,
-    0.7121,
-    0.4814,
-    0.2811,
-    0.14,
-    0.0723
-   ],
-   "tipped": false,
-   "line": {
-    "line": 2.5,
-    "over": -104,
-    "under": -126,
-    "model_over": 0.4814,
-    "book_over": 0.4776,
-    "edge": 0.0038,
-    "book": "DraftKings"
-   },
-   "ladder": [
-    {
-     "n": 1,
-     "price": -1740,
-     "model": 0.9109,
-     "book": 0.9049,
-     "edge": 0.006
-    },
-    {
-     "n": 2,
-     "price": -305,
-     "model": 0.7121,
-     "book": 0.7207,
-     "edge": -0.0085
-    },
-    {
-     "n": 3,
-     "price": -104,
-     "model": 0.4814,
-     "book": 0.4879,
-     "edge": -0.0064
-    },
-    {
-     "n": 4,
-     "price": 230,
-     "model": 0.2811,
-     "book": 0.29,
-     "edge": -0.0089
-    },
-    {
-     "n": 5,
-     "price": 536,
-     "model": 0.14,
-     "book": 0.1505,
-     "edge": -0.0105
-    },
-    {
-     "n": 6,
-     "price": 1140,
-     "model": 0.0723,
-     "book": 0.0772,
-     "edge": -0.0048
-    },
-    {
-     "n": 7,
-     "price": 2100,
-     "model": 0.0347,
-     "book": 0.0435,
-     "edge": -0.0088
-    }
-   ],
-   "last5": [
-    {
-     "date": "2026-11-18",
-     "made": 3,
-     "att": 7
-    },
-    {
-     "date": "2026-11-20",
-     "made": 7,
      "att": 11
     },
     {
-     "date": "2026-11-23",
+     "date": "2026-11-29",
      "made": 3,
      "att": 8
     },
     {
-     "date": "2026-11-25",
-     "made": 1,
-     "att": 8
+     "date": "2026-12-01",
+     "made": 2,
+     "att": 9
     },
     {
-     "date": "2026-11-29",
-     "made": 2,
+     "date": "2026-12-02",
+     "made": 0,
      "att": 6
     }
    ]
   },
   {
-   "player": "Toumani Camara",
-   "player_id": "4431736",
-   "team": "POR",
-   "opp": "UTA",
+   "player": "Kyrie Irving",
+   "player_id": "6442",
+   "team": "DAL",
+   "opp": "SAS",
    "home": true,
-   "game_id": "401910089",
-   "time_et": "8:00 PM",
+   "game_id": "401909451",
+   "time_et": "7:30 PM",
    "status": "active",
-   "minutes": 32.0,
-   "attempts": 6.92,
-   "p3": 0.3685,
-   "made": 2.55,
+   "minutes": 32.8,
+   "attempts": 7.16,
+   "p3": 0.3836,
+   "made": 2.75,
    "rungs": [
-    0.8954,
-    0.6794,
-    0.4439,
-    0.2501,
-    0.1209,
-    0.0603
+    0.9123,
+    0.7158,
+    0.4864,
+    0.2859,
+    0.1433,
+    0.0747
    ],
    "tipped": false,
    "line": {
-    "line": 2.5,
-    "over": -110,
-    "under": -119,
-    "model_over": 0.4439,
-    "book_over": 0.4908,
-    "edge": -0.0469,
+    "line": 3.5,
+    "over": 128,
+    "under": -169,
+    "model_over": 0.2859,
+    "book_over": 0.4111,
+    "edge": -0.1252,
     "book": "DraftKings"
    },
    "ladder": [
     {
      "n": 1,
-     "price": -1520,
-     "model": 0.8954,
-     "book": 0.8979,
-     "edge": -0.0025
+     "price": -4200,
+     "model": 0.9123,
+     "book": 0.9347,
+     "edge": -0.0224
     },
     {
      "n": 2,
-     "price": -295,
-     "model": 0.6794,
-     "book": 0.7147,
-     "edge": -0.0353
+     "price": -543,
+     "model": 0.7158,
+     "book": 0.8081,
+     "edge": -0.0924
     },
     {
      "n": 3,
-     "price": -108,
-     "model": 0.4439,
-     "book": 0.4969,
-     "edge": -0.053
+     "price": -181,
+     "model": 0.4864,
+     "book": 0.6164,
+     "edge": -0.13
     },
     {
      "n": 4,
-     "price": 214,
-     "model": 0.2501,
-     "book": 0.3048,
-     "edge": -0.0547
+     "price": 130,
+     "model": 0.2859,
+     "book": 0.4161,
+     "edge": -0.1301
     },
     {
      "n": 5,
-     "price": 470,
-     "model": 0.1209,
-     "book": 0.1679,
-     "edge": -0.047
+     "price": 277,
+     "model": 0.1433,
+     "book": 0.2538,
+     "edge": -0.1105
     },
     {
      "n": 6,
-     "price": 970,
-     "model": 0.0603,
-     "book": 0.0894,
-     "edge": -0.0291
+     "price": 552,
+     "model": 0.0747,
+     "book": 0.1468,
+     "edge": -0.072
     },
     {
      "n": 7,
+     "price": 1060,
+     "model": 0.0362,
+     "book": 0.0825,
+     "edge": -0.0462
+    },
+    {
+     "n": 8,
      "price": 1960,
-     "model": 0.028,
+     "model": 0.0164,
      "book": 0.0465,
-     "edge": -0.0185
+     "edge": -0.03
     }
    ],
    "last5": [
     {
-     "date": "2026-11-23",
-     "made": 1,
-     "att": 6
+     "date": "2026-11-21",
+     "made": 3,
+     "att": 11
     },
     {
-     "date": "2026-11-25",
-     "made": 1,
-     "att": 4
-    },
-    {
-     "date": "2026-11-27",
+     "date": "2026-11-22",
      "made": 4,
      "att": 8
     },
     {
-     "date": "2026-11-29",
-     "made": 0,
-     "att": 7
+     "date": "2026-11-24",
+     "made": 1,
+     "att": 8
     },
     {
-     "date": "2026-12-01",
-     "made": 6,
-     "att": 10
+     "date": "2026-11-30",
+     "made": 1,
+     "att": 6
+    },
+    {
+     "date": "2026-12-02",
+     "made": 0,
+     "att": 4
     }
    ]
   },
   {
-   "player": "Donovan Mitchell",
-   "player_id": "3908809",
-   "team": "CLE",
-   "opp": "CHI",
+   "player": "Julian Champagnie",
+   "player_id": "4592479",
+   "team": "SAS",
+   "opp": "DAL",
    "home": false,
-   "game_id": "401910087",
-   "time_et": "6:00 PM",
+   "game_id": "401909451",
+   "time_et": "7:30 PM",
    "status": "active",
-   "minutes": 34.6,
-   "attempts": 6.97,
-   "p3": 0.3581,
-   "made": 2.5,
+   "minutes": 28.8,
+   "attempts": 7.0,
+   "p3": 0.3802,
+   "made": 2.66,
    "rungs": [
-    0.8903,
-    0.6687,
-    0.4316,
-    0.2399,
-    0.1146,
-    0.0563
+    0.9052,
+    0.7003,
+    0.4681,
+    0.2703,
+    0.1335,
+    0.0683
    ],
    "tipped": false,
    "line": {
     "line": 2.5,
-    "over": -111,
-    "under": -119,
-    "model_over": 0.4316,
-    "book_over": 0.4919,
-    "edge": -0.0603,
+    "over": 122,
+    "under": -161,
+    "model_over": 0.4681,
+    "book_over": 0.422,
+    "edge": 0.0461,
     "book": "DraftKings"
    },
    "ladder": [
     {
      "n": 1,
-     "price": -1820,
-     "model": 0.8903,
-     "book": 0.9071,
-     "edge": -0.0168
+     "price": -1160,
+     "model": 0.9052,
+     "book": 0.881,
+     "edge": 0.0242
     },
     {
      "n": 2,
-     "price": -325,
-     "model": 0.6687,
-     "book": 0.7318,
-     "edge": -0.0631
+     "price": -230,
+     "model": 0.7003,
+     "book": 0.667,
+     "edge": 0.0334
     },
     {
      "n": 3,
-     "price": -109,
-     "model": 0.4316,
-     "book": 0.4991,
-     "edge": -0.0674
+     "price": 123,
+     "model": 0.4681,
+     "book": 0.4291,
+     "edge": 0.039
     },
     {
      "n": 4,
-     "price": 227,
-     "model": 0.2399,
-     "book": 0.2926,
-     "edge": -0.0528
+     "price": 302,
+     "model": 0.2703,
+     "book": 0.238,
+     "edge": 0.0323
     },
     {
      "n": 5,
-     "price": 509,
-     "model": 0.1146,
-     "book": 0.1571,
-     "edge": -0.0426
+     "price": 680,
+     "model": 0.1335,
+     "book": 0.1227,
+     "edge": 0.0108
     },
     {
      "n": 6,
-     "price": 1060,
-     "model": 0.0563,
-     "book": 0.0825,
+     "price": 1500,
+     "model": 0.0683,
+     "book": 0.0598,
+     "edge": 0.0085
+    },
+    {
+     "n": 7,
+     "price": 2600,
+     "model": 0.0325,
+     "book": 0.0354,
+     "edge": -0.0029
+    }
+   ],
+   "last5": [
+    {
+     "date": "2026-11-25",
+     "made": 1,
+     "att": 7
+    },
+    {
+     "date": "2026-11-27",
+     "made": 1,
+     "att": 2
+    },
+    {
+     "date": "2026-11-29",
+     "made": 2,
+     "att": 6
+    },
+    {
+     "date": "2026-11-30",
+     "made": 7,
+     "att": 12
+    },
+    {
+     "date": "2026-12-02",
+     "made": 0,
+     "att": 5
+    }
+   ]
+  },
+  {
+   "player": "Tyrese Maxey",
+   "player_id": "4431678",
+   "team": "PHI",
+   "opp": "ATL",
+   "home": false,
+   "game_id": "401909450",
+   "time_et": "5:00 PM",
+   "status": "active",
+   "minutes": 34.3,
+   "attempts": 6.81,
+   "p3": 0.3572,
+   "made": 2.43,
+   "rungs": [
+    0.8837,
+    0.6555,
+    0.4171,
+    0.2283,
+    0.1076,
+    0.0521
+   ],
+   "tipped": false,
+   "line": {
+    "line": 2.5,
+    "over": -138,
+    "under": 105,
+    "model_over": 0.4171,
+    "book_over": 0.5431,
+    "edge": -0.126,
+    "book": "DraftKings"
+   },
+   "ladder": [
+    {
+     "n": 1,
+     "price": -2700,
+     "model": 0.8837,
+     "book": 0.9228,
+     "edge": -0.0391
+    },
+    {
+     "n": 2,
+     "price": -404,
+     "model": 0.6555,
+     "book": 0.7671,
+     "edge": -0.1116
+    },
+    {
+     "n": 3,
+     "price": -138,
+     "model": 0.4171,
+     "book": 0.5549,
+     "edge": -0.1378
+    },
+    {
+     "n": 4,
+     "price": 177,
+     "model": 0.2283,
+     "book": 0.3455,
+     "edge": -0.1172
+    },
+    {
+     "n": 5,
+     "price": 396,
+     "model": 0.1076,
+     "book": 0.1929,
+     "edge": -0.0853
+    },
+    {
+     "n": 6,
+     "price": 820,
+     "model": 0.0521,
+     "book": 0.104,
+     "edge": -0.0519
+    },
+    {
+     "n": 7,
+     "price": 1600,
+     "model": 0.0234,
+     "book": 0.0563,
+     "edge": -0.0329
+    },
+    {
+     "n": 8,
+     "price": 2700,
+     "model": 0.0098,
+     "book": 0.0342,
+     "edge": -0.0244
+    }
+   ],
+   "last5": [
+    {
+     "date": "2026-11-25",
+     "made": 3,
+     "att": 5
+    },
+    {
+     "date": "2026-11-27",
+     "made": 0,
+     "att": 5
+    },
+    {
+     "date": "2026-11-28",
+     "made": 2,
+     "att": 5
+    },
+    {
+     "date": "2026-12-01",
+     "made": 2,
+     "att": 9
+    },
+    {
+     "date": "2026-12-02",
+     "made": 1,
+     "att": 6
+    }
+   ]
+  },
+  {
+   "player": "Anfernee Simons",
+   "player_id": "4351851",
+   "team": "PHI",
+   "opp": "ATL",
+   "home": false,
+   "game_id": "401909450",
+   "time_et": "5:00 PM",
+   "status": "active",
+   "minutes": 22.1,
+   "attempts": 6.19,
+   "p3": 0.3769,
+   "made": 2.33,
+   "rungs": [
+    0.8715,
+    0.633,
+    0.3941,
+    0.2112,
+    0.098,
+    0.0466
+   ],
+   "tipped": false,
+   "line": {
+    "line": 1.5,
+    "over": -181,
+    "under": 136,
+    "model_over": 0.633,
+    "book_over": 0.6032,
+    "edge": 0.0298,
+    "book": "DraftKings"
+   },
+   "ladder": [
+    {
+     "n": 1,
+     "price": -810,
+     "model": 0.8715,
+     "book": 0.8518,
+     "edge": 0.0197
+    },
+    {
+     "n": 2,
+     "price": -182,
+     "model": 0.633,
+     "book": 0.6176,
+     "edge": 0.0154
+    },
+    {
+     "n": 3,
+     "price": 149,
+     "model": 0.3941,
+     "book": 0.3843,
+     "edge": 0.0098
+    },
+    {
+     "n": 4,
+     "price": 368,
+     "model": 0.2112,
+     "book": 0.2045,
+     "edge": 0.0067
+    },
+    {
+     "n": 5,
+     "price": 800,
+     "model": 0.098,
+     "book": 0.1063,
+     "edge": -0.0083
+    },
+    {
+     "n": 6,
+     "price": 1620,
+     "model": 0.0466,
+     "book": 0.0556,
+     "edge": -0.009
+    },
+    {
+     "n": 7,
+     "price": 2700,
+     "model": 0.0206,
+     "book": 0.0342,
+     "edge": -0.0136
+    }
+   ],
+   "last5": [
+    {
+     "date": "2026-11-25",
+     "made": 2,
+     "att": 6
+    },
+    {
+     "date": "2026-11-27",
+     "made": 5,
+     "att": 12
+    },
+    {
+     "date": "2026-11-28",
+     "made": 3,
+     "att": 6
+    },
+    {
+     "date": "2026-12-01",
+     "made": 0,
+     "att": 2
+    },
+    {
+     "date": "2026-12-02",
+     "made": 3,
+     "att": 6
+    }
+   ]
+  },
+  {
+   "player": "Aaron Wiggins",
+   "player_id": "4397183",
+   "team": "ATL",
+   "opp": "PHI",
+   "home": true,
+   "game_id": "401909450",
+   "time_et": "5:00 PM",
+   "status": "active",
+   "minutes": 24.0,
+   "attempts": 6.17,
+   "p3": 0.3758,
+   "made": 2.32,
+   "rungs": [
+    0.87,
+    0.6302,
+    0.3911,
+    0.2089,
+    0.0967,
+    0.0458
+   ],
+   "tipped": false,
+   "line": {
+    "line": 2.5,
+    "over": 126,
+    "under": -166,
+    "model_over": 0.3911,
+    "book_over": 0.4149,
+    "edge": -0.0238,
+    "book": "DraftKings"
+   },
+   "ladder": [
+    {
+     "n": 1,
+     "price": -1040,
+     "model": 0.87,
+     "book": 0.873,
+     "edge": -0.003
+    },
+    {
+     "n": 2,
+     "price": -222,
+     "model": 0.6302,
+     "book": 0.6598,
+     "edge": -0.0296
+    },
+    {
+     "n": 3,
+     "price": 126,
+     "model": 0.3911,
+     "book": 0.4234,
+     "edge": -0.0323
+    },
+    {
+     "n": 4,
+     "price": 307,
+     "model": 0.2089,
+     "book": 0.2351,
      "edge": -0.0262
     },
     {
-     "n": 7,
-     "price": 2100,
-     "model": 0.0257,
-     "book": 0.0435,
-     "edge": -0.0178
-    }
-   ],
-   "last5": [
-    {
-     "date": "2026-11-20",
-     "made": 2,
-     "att": 7
-    },
-    {
-     "date": "2026-11-23",
-     "made": 1,
-     "att": 6
-    },
-    {
-     "date": "2026-11-25",
-     "made": 1,
-     "att": 7
-    },
-    {
-     "date": "2026-11-29",
-     "made": 2,
-     "att": 5
-    },
-    {
-     "date": "2026-12-01",
-     "made": 1,
-     "att": 6
-    }
-   ]
-  },
-  {
-   "player": "Keyonte George",
-   "player_id": "4433627",
-   "team": "UTA",
-   "opp": "POR",
-   "home": false,
-   "game_id": "401910089",
-   "time_et": "8:00 PM",
-   "status": "active",
-   "minutes": 34.2,
-   "attempts": 6.86,
-   "p3": 0.3572,
-   "made": 2.45,
-   "rungs": [
-    0.8855,
-    0.6591,
-    0.4211,
-    0.2315,
-    0.1096,
-    0.0533
-   ],
-   "tipped": false,
-   "line": {
-    "line": 2.5,
-    "over": 104,
-    "under": -137,
-    "model_over": 0.4211,
-    "book_over": 0.4589,
-    "edge": -0.0378,
-    "book": "DraftKings"
-   },
-   "ladder": [
-    {
-     "n": 1,
-     "price": -1420,
-     "model": 0.8855,
-     "book": 0.894,
-     "edge": -0.0085
-    },
-    {
-     "n": 2,
-     "price": -269,
-     "model": 0.6591,
-     "book": 0.6976,
-     "edge": -0.0385
-    },
-    {
-     "n": 3,
-     "price": 106,
-     "model": 0.4211,
-     "book": 0.4645,
-     "edge": -0.0434
-    },
-    {
-     "n": 4,
-     "price": 251,
-     "model": 0.2315,
-     "book": 0.2726,
-     "edge": -0.0411
-    },
-    {
      "n": 5,
-     "price": 565,
-     "model": 0.1096,
-     "book": 0.1439,
-     "edge": -0.0343
+     "price": 700,
+     "model": 0.0967,
+     "book": 0.1196,
+     "edge": -0.0229
     },
     {
      "n": 6,
-     "price": 1200,
-     "model": 0.0533,
-     "book": 0.0736,
-     "edge": -0.0203
-    },
-    {
-     "n": 7,
-     "price": 2300,
-     "model": 0.0241,
-     "book": 0.0399,
-     "edge": -0.0158
+     "price": 1460,
+     "model": 0.0458,
+     "book": 0.0613,
+     "edge": -0.0155
     }
    ],
    "last5": [
     {
      "date": "2026-11-22",
-     "made": 2,
-     "att": 6
+     "made": 1,
+     "att": 5
     },
     {
-     "date": "2026-11-23",
-     "made": 2,
+     "date": "2026-11-27",
+     "made": 3,
      "att": 7
     },
     {
-     "date": "2026-11-27",
-     "made": 5,
-     "att": 9
-    },
-    {
      "date": "2026-11-29",
-     "made": 7,
-     "att": 12
-    },
-    {
-     "date": "2026-12-01",
-     "made": 2,
-     "att": 5
-    }
-   ]
-  },
-  {
-   "player": "Jrue Holiday",
-   "player_id": "3995",
-   "team": "POR",
-   "opp": "UTA",
-   "home": true,
-   "game_id": "401910089",
-   "time_et": "8:00 PM",
-   "status": "active",
-   "minutes": 29.7,
-   "attempts": 6.35,
-   "p3": 0.3806,
-   "made": 2.42,
-   "rungs": [
-    0.8807,
-    0.6508,
-    0.4131,
-    0.226,
-    0.1068,
-    0.0519
-   ],
-   "tipped": false,
-   "line": {
-    "line": 2.5,
-    "over": 140,
-    "under": -185,
-    "model_over": 0.4131,
-    "book_over": 0.3909,
-    "edge": 0.0222,
-    "book": "DraftKings"
-   },
-   "ladder": [
-    {
-     "n": 1,
-     "price": -1060,
-     "model": 0.8807,
-     "book": 0.8744,
-     "edge": 0.0063
-    },
-    {
-     "n": 2,
-     "price": -216,
-     "model": 0.6508,
-     "book": 0.6541,
-     "edge": -0.0033
-    },
-    {
-     "n": 3,
-     "price": 140,
-     "model": 0.4131,
-     "book": 0.3987,
-     "edge": 0.0144
-    },
-    {
-     "n": 4,
-     "price": 351,
-     "model": 0.226,
-     "book": 0.2122,
-     "edge": 0.0138
-    },
-    {
-     "n": 5,
-     "price": 810,
-     "model": 0.1068,
-     "book": 0.1052,
-     "edge": 0.0016
-    },
-    {
-     "n": 6,
-     "price": 1660,
-     "model": 0.0519,
-     "book": 0.0544,
-     "edge": -0.0025
-    },
-    {
-     "n": 7,
-     "price": 2800,
-     "model": 0.0234,
-     "book": 0.033,
-     "edge": -0.0096
-    }
-   ],
-   "last5": [
-    {
-     "date": "2026-11-23",
-     "made": 4,
-     "att": 5
-    },
-    {
-     "date": "2026-11-25",
      "made": 3,
-     "att": 9
-    },
-    {
-     "date": "2026-11-27",
-     "made": 2,
-     "att": 5
-    },
-    {
-     "date": "2026-11-29",
-     "made": 2,
-     "att": 9
+     "att": 6
     },
     {
      "date": "2026-12-01",
-     "made": 1,
+     "made": 2,
      "att": 6
+    },
+    {
+     "date": "2026-12-02",
+     "made": 3,
+     "att": 7
     }
    ]
   },
   {
-   "player": "Matas Buzelis",
-   "player_id": "4711294",
-   "team": "CHI",
-   "opp": "CLE",
-   "home": true,
-   "game_id": "401910087",
-   "time_et": "6:00 PM",
+   "player": "Devin Vassell",
+   "player_id": "4395630",
+   "team": "SAS",
+   "opp": "DAL",
+   "home": false,
+   "game_id": "401909451",
+   "time_et": "7:30 PM",
    "status": "active",
    "minutes": 31.2,
-   "attempts": 6.72,
-   "p3": 0.3543,
-   "made": 2.38,
+   "attempts": 5.76,
+   "p3": 0.3727,
+   "made": 2.15,
    "rungs": [
-    0.8781,
-    0.6448,
-    0.4056,
-    0.2194,
-    0.1024,
-    0.049
+    0.8472,
+    0.5896,
+    0.3504,
+    0.1789,
+    0.0799,
+    0.0362
    ],
    "tipped": false,
    "line": {
-    "line": 2.5,
-    "over": 113,
-    "under": -148,
-    "model_over": 0.4056,
-    "book_over": 0.4403,
-    "edge": -0.0347,
+    "line": 1.5,
+    "over": -151,
+    "under": 114,
+    "model_over": 0.5896,
+    "book_over": 0.5628,
+    "edge": 0.0268,
     "book": "DraftKings"
    },
    "ladder": [
     {
      "n": 1,
-     "price": -1320,
-     "model": 0.8781,
-     "book": 0.8895,
-     "edge": -0.0114
+     "price": -720,
+     "model": 0.8472,
+     "book": 0.8402,
+     "edge": 0.007
     },
     {
      "n": 2,
-     "price": -262,
-     "model": 0.6448,
-     "book": 0.6926,
-     "edge": -0.0478
+     "price": -150,
+     "model": 0.5896,
+     "book": 0.5742,
+     "edge": 0.0154
     },
     {
      "n": 3,
-     "price": 111,
-     "model": 0.4056,
-     "book": 0.4535,
-     "edge": -0.0479
+     "price": 196,
+     "model": 0.3504,
+     "book": 0.3233,
+     "edge": 0.0271
     },
     {
      "n": 4,
-     "price": 272,
-     "model": 0.2194,
-     "book": 0.2572,
-     "edge": -0.0379
+     "price": 506,
+     "model": 0.1789,
+     "book": 0.1579,
+     "edge": 0.021
     },
     {
      "n": 5,
-     "price": 610,
-     "model": 0.1024,
-     "book": 0.1348,
-     "edge": -0.0324
+     "price": 1240,
+     "model": 0.0799,
+     "book": 0.0714,
+     "edge": 0.0085
     },
     {
      "n": 6,
-     "price": 1300,
-     "model": 0.049,
-     "book": 0.0684,
-     "edge": -0.0193
-    },
-    {
-     "n": 7,
-     "price": 2400,
-     "model": 0.0217,
-     "book": 0.0383,
-     "edge": -0.0165
+     "price": 2500,
+     "model": 0.0362,
+     "book": 0.0368,
+     "edge": -0.0006
     }
    ],
    "last5": [
-    {
-     "date": "2026-11-22",
-     "made": 4,
-     "att": 12
-    },
-    {
-     "date": "2026-11-23",
-     "made": 4,
-     "att": 6
-    },
     {
      "date": "2026-11-25",
-     "made": 0,
-     "att": 5
-    },
-    {
-     "date": "2026-11-28",
-     "made": 2,
-     "att": 7
-    },
-    {
-     "date": "2026-12-01",
      "made": 3,
-     "att": 5
-    }
-   ]
-  },
-  {
-   "player": "Trae Young",
-   "player_id": "4277905",
-   "team": "WAS",
-   "opp": "MIA",
-   "home": false,
-   "game_id": "401910086",
-   "time_et": "5:30 PM",
-   "status": "active",
-   "minutes": 32.0,
-   "attempts": 6.59,
-   "p3": 0.3565,
-   "made": 2.35,
-   "rungs": [
-    0.8745,
-    0.6379,
-    0.3985,
-    0.214,
-    0.0994,
-    0.0472
-   ],
-   "tipped": true,
-   "line": {
-    "line": 2.5,
-    "over": 135,
-    "under": -179,
-    "model_over": 0.3985,
-    "book_over": 0.3988,
-    "edge": -0.0002,
-    "book": "DraftKings"
-   },
-   "ladder": [
-    {
-     "n": 1,
-     "price": -960,
-     "model": 0.8745,
-     "book": 0.8667,
-     "edge": 0.0078
-    },
-    {
-     "n": 2,
-     "price": -209,
-     "model": 0.6379,
-     "book": 0.6472,
-     "edge": -0.0093
-    },
-    {
-     "n": 3,
-     "price": 135,
-     "model": 0.3985,
-     "book": 0.4072,
-     "edge": -0.0087
-    },
-    {
-     "n": 4,
-     "price": 329,
-     "model": 0.214,
-     "book": 0.2231,
-     "edge": -0.0091
-    },
-    {
-     "n": 5,
-     "price": 740,
-     "model": 0.0994,
-     "book": 0.1139,
-     "edge": -0.0146
-    },
-    {
-     "n": 6,
-     "price": 1480,
-     "model": 0.0472,
-     "book": 0.0606,
-     "edge": -0.0133
-    },
-    {
-     "n": 7,
-     "price": 2600,
-     "model": 0.0208,
-     "book": 0.0354,
-     "edge": -0.0146
-    }
-   ],
-   "last5": [
-    {
-     "date": "2026-11-20",
-     "made": 4,
-     "att": 8
-    },
-    {
-     "date": "2026-11-22",
-     "made": 3,
-     "att": 7
-    },
-    {
-     "date": "2026-11-24",
-     "made": 1,
-     "att": 2
-    },
-    {
-     "date": "2026-11-28",
-     "made": 4,
      "att": 6
+    },
+    {
+     "date": "2026-11-27",
+     "made": 1,
+     "att": 5
+    },
+    {
+     "date": "2026-11-29",
+     "made": 2,
+     "att": 5
     },
     {
      "date": "2026-11-30",
      "made": 5,
      "att": 9
+    },
+    {
+     "date": "2026-12-02",
+     "made": 2,
+     "att": 5
     }
    ]
   },
   {
-   "player": "Kyshawn George",
-   "player_id": "5174563",
-   "team": "WAS",
-   "opp": "MIA",
+   "player": "Victor Wembanyama",
+   "player_id": "5104157",
+   "team": "SAS",
+   "opp": "DAL",
    "home": false,
-   "game_id": "401910086",
-   "time_et": "5:30 PM",
+   "game_id": "401909451",
+   "time_et": "7:30 PM",
    "status": "active",
-   "minutes": 32.2,
-   "attempts": 6.4,
-   "p3": 0.3637,
-   "made": 2.33,
+   "minutes": 32.7,
+   "attempts": 6.12,
+   "p3": 0.3494,
+   "made": 2.14,
    "rungs": [
-    0.8713,
-    0.6323,
-    0.3929,
-    0.21,
-    0.0972,
-    0.046
+    0.8477,
+    0.5895,
+    0.3492,
+    0.1774,
+    0.0787,
+    0.0353
    ],
-   "tipped": true,
+   "tipped": false,
    "line": {
-    "line": 2.5,
-    "over": 113,
-    "under": -149,
-    "model_over": 0.3929,
-    "book_over": 0.4396,
-    "edge": -0.0467,
+    "line": 1.5,
+    "over": -174,
+    "under": 132,
+    "model_over": 0.5895,
+    "book_over": 0.5957,
+    "edge": -0.0062,
     "book": "DraftKings"
    },
    "ladder": [
     {
      "n": 1,
-     "price": -1240,
-     "model": 0.8713,
-     "book": 0.8855,
-     "edge": -0.0142
+     "price": -880,
+     "model": 0.8477,
+     "book": 0.8593,
+     "edge": -0.0116
     },
     {
      "n": 2,
-     "price": -247,
-     "model": 0.6323,
-     "book": 0.6812,
-     "edge": -0.0489
+     "price": -176,
+     "model": 0.5895,
+     "book": 0.6102,
+     "edge": -0.0208
     },
     {
      "n": 3,
-     "price": 114,
-     "model": 0.3929,
-     "book": 0.4472,
-     "edge": -0.0542
+     "price": 167,
+     "model": 0.3492,
+     "book": 0.3584,
+     "edge": -0.0092
     },
     {
      "n": 4,
-     "price": 277,
-     "model": 0.21,
-     "book": 0.2538,
-     "edge": -0.0438
+     "price": 424,
+     "model": 0.1774,
+     "book": 0.1826,
+     "edge": -0.0052
     },
     {
      "n": 5,
-     "price": 610,
-     "model": 0.0972,
-     "book": 0.1348,
-     "edge": -0.0376
+     "price": 1020,
+     "model": 0.0787,
+     "book": 0.0854,
+     "edge": -0.0068
     },
     {
      "n": 6,
-     "price": 1280,
-     "model": 0.046,
-     "book": 0.0693,
-     "edge": -0.0233
-    },
-    {
-     "n": 7,
-     "price": 2400,
-     "model": 0.0202,
-     "book": 0.0383,
-     "edge": -0.0181
+     "price": 2000,
+     "model": 0.0353,
+     "book": 0.0456,
+     "edge": -0.0102
     }
    ],
    "last5": [
     {
-     "date": "2026-11-20",
-     "made": 1,
-     "att": 8
-    },
-    {
-     "date": "2026-11-22",
-     "made": 6,
+     "date": "2026-11-21",
+     "made": 5,
      "att": 11
     },
     {
-     "date": "2026-11-24",
-     "made": 4,
-     "att": 12
+     "date": "2026-11-25",
+     "made": 3,
+     "att": 9
     },
     {
-     "date": "2026-11-28",
-     "made": 0,
-     "att": 3
+     "date": "2026-11-27",
+     "made": 2,
+     "att": 5
+    },
+    {
+     "date": "2026-11-29",
+     "made": 1,
+     "att": 5
+    },
+    {
+     "date": "2026-12-02",
+     "made": 3,
+     "att": 5
+    }
+   ]
+  },
+  {
+   "player": "Stephon Castle",
+   "player_id": "4845367",
+   "team": "SAS",
+   "opp": "DAL",
+   "home": false,
+   "game_id": "401909451",
+   "time_et": "7:30 PM",
+   "status": "active",
+   "minutes": 32.5,
+   "attempts": 6.04,
+   "p3": 0.3461,
+   "made": 2.09,
+   "rungs": [
+    0.841,
+    0.5778,
+    0.3379,
+    0.1693,
+    0.0743,
+    0.0329
+   ],
+   "tipped": false,
+   "line": {
+    "line": 1.5,
+    "over": -187,
+    "under": 141,
+    "model_over": 0.5778,
+    "book_over": 0.6109,
+    "edge": -0.0331,
+    "book": "DraftKings"
+   },
+   "ladder": [
+    {
+     "n": 1,
+     "price": -880,
+     "model": 0.841,
+     "book": 0.8593,
+     "edge": -0.0183
+    },
+    {
+     "n": 2,
+     "price": -187,
+     "model": 0.5778,
+     "book": 0.6235,
+     "edge": -0.0457
+    },
+    {
+     "n": 3,
+     "price": 155,
+     "model": 0.3379,
+     "book": 0.3753,
+     "edge": -0.0373
+    },
+    {
+     "n": 4,
+     "price": 396,
+     "model": 0.1693,
+     "book": 0.1929,
+     "edge": -0.0236
+    },
+    {
+     "n": 5,
+     "price": 930,
+     "model": 0.0743,
+     "book": 0.0929,
+     "edge": -0.0186
+    },
+    {
+     "n": 6,
+     "price": 1920,
+     "model": 0.0329,
+     "book": 0.0474,
+     "edge": -0.0145
+    }
+   ],
+   "last5": [
+    {
+     "date": "2026-11-23",
+     "made": 4,
+     "att": 8
+    },
+    {
+     "date": "2026-11-25",
+     "made": 2,
+     "att": 7
+    },
+    {
+     "date": "2026-11-27",
+     "made": 4,
+     "att": 7
+    },
+    {
+     "date": "2026-11-29",
+     "made": 3,
+     "att": 6
     },
     {
      "date": "2026-11-30",
+     "made": 5,
+     "att": 13
+    }
+   ]
+  },
+  {
+   "player": "Onyeka Okongwu",
+   "player_id": "4431680",
+   "team": "ATL",
+   "opp": "PHI",
+   "home": true,
+   "game_id": "401909450",
+   "time_et": "5:00 PM",
+   "status": "active",
+   "minutes": 31.1,
+   "attempts": 5.38,
+   "p3": 0.3559,
+   "made": 1.91,
+   "rungs": [
+    0.8119,
+    0.5318,
+    0.296,
+    0.1411,
+    0.0596,
+    0.0252
+   ],
+   "tipped": false,
+   "line": {
+    "line": 1.5,
+    "over": -146,
+    "under": 111,
+    "model_over": 0.5318,
+    "book_over": 0.556,
+    "edge": -0.0242,
+    "book": "DraftKings"
+   },
+   "ladder": [
+    {
+     "n": 1,
+     "price": -690,
+     "model": 0.8119,
+     "book": 0.8358,
+     "edge": -0.0239
+    },
+    {
+     "n": 2,
+     "price": -148,
+     "model": 0.5318,
+     "book": 0.5711,
+     "edge": -0.0393
+    },
+    {
+     "n": 3,
+     "price": 198,
+     "model": 0.296,
+     "book": 0.3211,
+     "edge": -0.0251
+    },
+    {
+     "n": 4,
+     "price": 506,
+     "model": 0.1411,
+     "book": 0.1579,
+     "edge": -0.0168
+    },
+    {
+     "n": 5,
+     "price": 1160,
+     "model": 0.0596,
+     "book": 0.0759,
+     "edge": -0.0163
+    },
+    {
+     "n": 6,
+     "price": 2400,
+     "model": 0.0252,
+     "book": 0.0383,
+     "edge": -0.0131
+    }
+   ],
+   "last5": [
+    {
+     "date": "2026-11-22",
+     "made": 1,
+     "att": 4
+    },
+    {
+     "date": "2026-11-27",
+     "made": 0,
+     "att": 7
+    },
+    {
+     "date": "2026-11-29",
+     "made": 2,
+     "att": 4
+    },
+    {
+     "date": "2026-12-01",
+     "made": 1,
+     "att": 6
+    },
+    {
+     "date": "2026-12-02",
      "made": 1,
      "att": 4
     }
    ]
   },
   {
-   "player": "Buddy Hield",
-   "player_id": "2990984",
-   "team": "CHI",
-   "opp": "CLE",
+   "player": "P.J. Washington",
+   "player_id": "4278078",
+   "team": "DAL",
+   "opp": "SAS",
    "home": true,
-   "game_id": "401910087",
-   "time_et": "6:00 PM",
+   "game_id": "401909451",
+   "time_et": "7:30 PM",
    "status": "active",
-   "minutes": 23.8,
-   "attempts": 5.99,
-   "p3": 0.3802,
-   "made": 2.28,
+   "minutes": 29.6,
+   "attempts": 5.53,
+   "p3": 0.3466,
+   "made": 1.91,
    "rungs": [
-    0.8643,
-    0.6201,
-    0.3811,
-    0.2016,
-    0.0927,
-    0.0436
+    0.8125,
+    0.5322,
+    0.296,
+    0.1409,
+    0.0594,
+    0.025
    ],
    "tipped": false,
    "line": {
-    "line": 2.5,
-    "over": -133,
-    "under": 101,
-    "model_over": 0.3811,
-    "book_over": 0.5343,
-    "edge": -0.1532,
+    "line": 1.5,
+    "over": -159,
+    "under": 121,
+    "model_over": 0.5322,
+    "book_over": 0.5757,
+    "edge": -0.0435,
     "book": "DraftKings"
    },
    "ladder": [
     {
      "n": 1,
-     "price": -1880,
-     "model": 0.8643,
-     "book": 0.9086,
-     "edge": -0.0443
+     "price": -760,
+     "model": 0.8125,
+     "book": 0.8457,
+     "edge": -0.0332
     },
     {
      "n": 2,
-     "price": -374,
-     "model": 0.6201,
-     "book": 0.7551,
-     "edge": -0.1349
+     "price": -158,
+     "model": 0.5322,
+     "book": 0.586,
+     "edge": -0.0538
     },
     {
      "n": 3,
-     "price": -133,
-     "model": 0.3811,
-     "book": 0.5462,
-     "edge": -0.1651
+     "price": 185,
+     "model": 0.296,
+     "book": 0.3358,
+     "edge": -0.0398
     },
     {
      "n": 4,
-     "price": 169,
-     "model": 0.2016,
-     "book": 0.3557,
-     "edge": -0.1541
+     "price": 461,
+     "model": 0.1409,
+     "book": 0.1706,
+     "edge": -0.0297
     },
     {
      "n": 5,
-     "price": 353,
-     "model": 0.0927,
-     "book": 0.2112,
-     "edge": -0.1185
+     "price": 1080,
+     "model": 0.0594,
+     "book": 0.0811,
+     "edge": -0.0217
     },
     {
      "n": 6,
-     "price": 710,
-     "model": 0.0436,
-     "book": 0.1181,
-     "edge": -0.0746
-    },
-    {
-     "n": 7,
-     "price": 1320,
-     "model": 0.019,
-     "book": 0.0674,
-     "edge": -0.0484
-    },
-    {
-     "n": 8,
      "price": 2200,
-     "model": 0.0078,
+     "model": 0.025,
      "book": 0.0416,
-     "edge": -0.0338
-    }
-   ],
-   "last5": [
-    {
-     "date": "2026-11-22",
-     "made": 7,
-     "att": 13
-    },
-    {
-     "date": "2026-11-23",
-     "made": 4,
-     "att": 11
-    },
-    {
-     "date": "2026-11-25",
-     "made": 3,
-     "att": 6
-    },
-    {
-     "date": "2026-11-28",
-     "made": 5,
-     "att": 11
-    },
-    {
-     "date": "2026-12-01",
-     "made": 2,
-     "att": 3
-    }
-   ]
-  },
-  {
-   "player": "Jalen Smith",
-   "player_id": "4397189",
-   "team": "CHI",
-   "opp": "CLE",
-   "home": true,
-   "game_id": "401910087",
-   "time_et": "6:00 PM",
-   "status": "active",
-   "minutes": 28.5,
-   "attempts": 5.73,
-   "p3": 0.3659,
-   "made": 2.1,
-   "rungs": [
-    0.8403,
-    0.5777,
-    0.3388,
-    0.1706,
-    0.0753,
-    0.0336
-   ],
-   "tipped": false,
-   "line": {
-    "line": 2.5,
-    "over": 123,
-    "under": -162,
-    "model_over": 0.3388,
-    "book_over": 0.4204,
-    "edge": -0.0816,
-    "book": "DraftKings"
-   },
-   "ladder": [
-    {
-     "n": 1,
-     "price": -1120,
-     "model": 0.8403,
-     "book": 0.8785,
-     "edge": -0.0382
-    },
-    {
-     "n": 2,
-     "price": -227,
-     "model": 0.5777,
-     "book": 0.6643,
-     "edge": -0.0866
-    },
-    {
-     "n": 3,
-     "price": 121,
-     "model": 0.3388,
-     "book": 0.433,
-     "edge": -0.0942
-    },
-    {
-     "n": 4,
-     "price": 285,
-     "model": 0.1706,
-     "book": 0.2486,
-     "edge": -0.078
-    },
-    {
-     "n": 5,
-     "price": 640,
-     "model": 0.0753,
-     "book": 0.1293,
-     "edge": -0.054
-    },
-    {
-     "n": 6,
-     "price": 1340,
-     "model": 0.0336,
-     "book": 0.0665,
-     "edge": -0.0328
-    },
-    {
-     "n": 7,
-     "price": 2400,
-     "model": 0.0139,
-     "book": 0.0383,
-     "edge": -0.0243
+     "edge": -0.0166
     }
    ],
    "last5": [
     {
      "date": "2026-11-18",
-     "made": 2,
-     "att": 5
-    },
-    {
-     "date": "2026-11-22",
-     "made": 6,
+     "made": 5,
      "att": 7
     },
     {
-     "date": "2026-11-23",
+     "date": "2026-11-24",
      "made": 1,
-     "att": 4
-    },
-    {
-     "date": "2026-11-28",
-     "made": 2,
-     "att": 7
-    },
-    {
-     "date": "2026-12-01",
-     "made": 6,
-     "att": 10
-    }
-   ]
-  },
-  {
-   "player": "Brice Sensabaugh",
-   "player_id": "5105839",
-   "team": "UTA",
-   "opp": "POR",
-   "home": false,
-   "game_id": "401910089",
-   "time_et": "8:00 PM",
-   "status": "active",
-   "minutes": 25.4,
-   "attempts": 5.39,
-   "p3": 0.3828,
-   "made": 2.07,
-   "rungs": [
-    0.8346,
-    0.5691,
-    0.3314,
-    0.1659,
-    0.073,
-    0.0326
-   ],
-   "tipped": false,
-   "line": {
-    "line": 2.5,
-    "over": 110,
-    "under": -145,
-    "model_over": 0.3314,
-    "book_over": 0.4459,
-    "edge": -0.1145,
-    "book": "DraftKings"
-   },
-   "ladder": [
-    {
-     "n": 1,
-     "price": -1300,
-     "model": 0.8346,
-     "book": 0.8886,
-     "edge": -0.054
-    },
-    {
-     "n": 2,
-     "price": -253,
-     "model": 0.5691,
-     "book": 0.6859,
-     "edge": -0.1167
-    },
-    {
-     "n": 3,
-     "price": 111,
-     "model": 0.3314,
-     "book": 0.4535,
-     "edge": -0.1221
-    },
-    {
-     "n": 4,
-     "price": 266,
-     "model": 0.1659,
-     "book": 0.2615,
-     "edge": -0.0956
-    },
-    {
-     "n": 5,
-     "price": 594,
-     "model": 0.073,
-     "book": 0.1379,
-     "edge": -0.0649
-    },
-    {
-     "n": 6,
-     "price": 1240,
-     "model": 0.0326,
-     "book": 0.0714,
-     "edge": -0.0389
-    },
-    {
-     "n": 7,
-     "price": 2300,
-     "model": 0.0135,
-     "book": 0.0399,
-     "edge": -0.0264
-    }
-   ],
-   "last5": [
-    {
-     "date": "2026-11-22",
-     "made": 2,
      "att": 3
     },
     {
-     "date": "2026-11-23",
-     "made": 0,
-     "att": 2
-    },
-    {
      "date": "2026-11-27",
-     "made": 2,
+     "made": 1,
      "att": 6
     },
     {
-     "date": "2026-11-29",
-     "made": 2,
-     "att": 5
+     "date": "2026-11-30",
+     "made": 1,
+     "att": 6
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "made": 4,
      "att": 10
     }
    ]
   },
   {
-   "player": "Sam Merrill",
-   "player_id": "4066757",
-   "team": "CLE",
-   "opp": "CHI",
-   "home": false,
-   "game_id": "401910087",
-   "time_et": "6:00 PM",
+   "player": "Luguentz Dort",
+   "player_id": "4397020",
+   "team": "ATL",
+   "opp": "PHI",
+   "home": true,
+   "game_id": "401909450",
+   "time_et": "5:00 PM",
    "status": "active",
-   "minutes": 22.7,
-   "attempts": 5.33,
-   "p3": 0.3856,
-   "made": 2.06,
+   "minutes": 25.5,
+   "attempts": 5.05,
+   "p3": 0.3649,
+   "made": 1.84,
    "rungs": [
-    0.8332,
-    0.5669,
-    0.3294,
-    0.1646,
-    0.0724,
-    0.0322
+    0.7983,
+    0.5119,
+    0.2789,
+    0.1303,
+    0.0543,
+    0.0225
    ],
    "tipped": false,
    "line": {
     "line": 1.5,
-    "over": -118,
-    "under": -111,
-    "model_over": 0.5669,
-    "book_over": 0.5071,
-    "edge": 0.0598,
-    "book": "DraftKings"
-   },
-   "ladder": [
-    {
-     "n": 1,
-     "price": -525,
-     "model": 0.8332,
-     "book": 0.8038,
-     "edge": 0.0294
-    },
-    {
-     "n": 2,
-     "price": -119,
-     "model": 0.5669,
-     "book": 0.52,
-     "edge": 0.0469
-    },
-    {
-     "n": 3,
-     "price": 235,
-     "model": 0.3294,
-     "book": 0.2857,
-     "edge": 0.0438
-    },
-    {
-     "n": 4,
-     "price": 598,
-     "model": 0.1646,
-     "book": 0.1371,
-     "edge": 0.0275
-    },
-    {
-     "n": 5,
-     "price": 1360,
-     "model": 0.0724,
-     "book": 0.0655,
-     "edge": 0.0068
-    },
-    {
-     "n": 6,
-     "price": 2600,
-     "model": 0.0322,
-     "book": 0.0354,
-     "edge": -0.0032
-    }
-   ],
-   "last5": [
-    {
-     "date": "2026-11-20",
-     "made": 2,
-     "att": 7
-    },
-    {
-     "date": "2026-11-23",
-     "made": 2,
-     "att": 4
-    },
-    {
-     "date": "2026-11-25",
-     "made": 1,
-     "att": 7
-    },
-    {
-     "date": "2026-11-29",
-     "made": 1,
-     "att": 1
-    },
-    {
-     "date": "2026-12-01",
-     "made": 6,
-     "att": 10
-    }
-   ]
-  },
-  {
-   "player": "Ace Bailey",
-   "player_id": "4873138",
-   "team": "UTA",
-   "opp": "POR",
-   "home": false,
-   "game_id": "401910089",
-   "time_et": "8:00 PM",
-   "status": "active",
-   "minutes": 31.2,
-   "attempts": 5.94,
-   "p3": 0.3442,
-   "made": 2.05,
-   "rungs": [
-    0.8339,
-    0.5661,
-    0.3269,
-    0.1617,
-    0.0702,
-    0.0307
-   ],
-   "tipped": false,
-   "line": {
-    "line": 1.5,
-    "over": -144,
-    "under": 109,
-    "model_over": 0.5661,
-    "book_over": 0.5523,
+    "over": -114,
+    "under": -116,
+    "model_over": 0.5119,
+    "book_over": 0.498,
     "edge": 0.0139,
     "book": "DraftKings"
    },
    "ladder": [
     {
      "n": 1,
-     "price": -670,
-     "model": 0.8339,
-     "book": 0.8327,
-     "edge": 0.0012
+     "price": -495,
+     "model": 0.7983,
+     "book": 0.7961,
+     "edge": 0.0022
     },
     {
      "n": 2,
-     "price": -143,
-     "model": 0.5661,
-     "book": 0.5631,
-     "edge": 0.003
+     "price": -114,
+     "model": 0.5119,
+     "book": 0.5098,
+     "edge": 0.0021
     },
     {
      "n": 3,
-     "price": 205,
-     "model": 0.3269,
-     "book": 0.3138,
-     "edge": 0.0132
+     "price": 261,
+     "model": 0.2789,
+     "book": 0.2651,
+     "edge": 0.0139
     },
     {
      "n": 4,
-     "price": 532,
-     "model": 0.1617,
-     "book": 0.1514,
-     "edge": 0.0103
+     "price": 680,
+     "model": 0.1303,
+     "book": 0.1227,
+     "edge": 0.0076
     },
     {
      "n": 5,
-     "price": 1260,
-     "model": 0.0702,
-     "book": 0.0704,
-     "edge": -0.0002
-    },
-    {
-     "n": 6,
-     "price": 2400,
-     "model": 0.0307,
-     "book": 0.0383,
-     "edge": -0.0076
-    }
-   ],
-   "last5": [
-    {
-     "date": "2026-11-22",
-     "made": 3,
-     "att": 6
-    },
-    {
-     "date": "2026-11-23",
-     "made": 1,
-     "att": 3
-    },
-    {
-     "date": "2026-11-27",
-     "made": 1,
-     "att": 5
-    },
-    {
-     "date": "2026-11-29",
-     "made": 4,
-     "att": 6
-    },
-    {
-     "date": "2026-12-01",
-     "made": 3,
-     "att": 8
-    }
-   ]
-  },
-  {
-   "player": "Scoot Henderson",
-   "player_id": "4683678",
-   "team": "POR",
-   "opp": "UTA",
-   "home": true,
-   "game_id": "401910089",
-   "time_et": "8:00 PM",
-   "status": "active",
-   "minutes": 27.0,
-   "attempts": 5.69,
-   "p3": 0.3478,
-   "made": 1.98,
-   "rungs": [
-    0.8229,
-    0.5486,
-    0.3109,
-    0.1509,
-    0.0646,
-    0.0278
-   ],
-   "tipped": false,
-   "line": {
-    "line": 1.5,
-    "over": -125,
-    "under": -106,
-    "model_over": 0.5486,
-    "book_over": 0.5192,
-    "edge": 0.0295,
-    "book": "DraftKings"
-   },
-   "ladder": [
-    {
-     "n": 1,
-     "price": -505,
-     "model": 0.8229,
-     "book": 0.7988,
-     "edge": 0.0241
-    },
-    {
-     "n": 2,
-     "price": -125,
-     "model": 0.5486,
-     "book": 0.5316,
-     "edge": 0.017
-    },
-    {
-     "n": 3,
-     "price": 220,
-     "model": 0.3109,
-     "book": 0.299,
-     "edge": 0.0119
-    },
-    {
-     "n": 4,
-     "price": 547,
-     "model": 0.1509,
-     "book": 0.1479,
-     "edge": 0.003
-    },
-    {
-     "n": 5,
-     "price": 1220,
-     "model": 0.0646,
-     "book": 0.0725,
-     "edge": -0.0079
-    },
-    {
-     "n": 6,
-     "price": 2300,
-     "model": 0.0278,
-     "book": 0.0399,
-     "edge": -0.0121
-    }
-   ],
-   "last5": [
-    {
-     "date": "2026-11-23",
-     "made": 3,
-     "att": 5
-    },
-    {
-     "date": "2026-11-25",
-     "made": 1,
-     "att": 5
-    },
-    {
-     "date": "2026-11-27",
-     "made": 2,
-     "att": 9
-    },
-    {
-     "date": "2026-11-29",
-     "made": 2,
-     "att": 8
-    },
-    {
-     "date": "2026-12-01",
-     "made": 0,
-     "att": 3
-    }
-   ]
-  },
-  {
-   "player": "Deni Avdija",
-   "player_id": "4683021",
-   "team": "POR",
-   "opp": "UTA",
-   "home": true,
-   "game_id": "401910089",
-   "time_et": "8:00 PM",
-   "status": "active",
-   "minutes": 32.1,
-   "attempts": 5.48,
-   "p3": 0.3486,
-   "made": 1.91,
-   "rungs": [
-    0.8115,
-    0.531,
-    0.2951,
-    0.1404,
-    0.0592,
-    0.025
-   ],
-   "tipped": false,
-   "line": {
-    "line": 1.5,
-    "over": -147,
-    "under": 112,
-    "model_over": 0.531,
-    "book_over": 0.5579,
-    "edge": -0.0268,
-    "book": "DraftKings"
-   },
-   "ladder": [
-    {
-     "n": 1,
-     "price": -700,
-     "model": 0.8115,
-     "book": 0.8373,
-     "edge": -0.0258
-    },
-    {
-     "n": 2,
-     "price": -148,
-     "model": 0.531,
-     "book": 0.5711,
-     "edge": -0.0401
-    },
-    {
-     "n": 3,
-     "price": 198,
-     "model": 0.2951,
-     "book": 0.3211,
-     "edge": -0.026
-    },
-    {
-     "n": 4,
-     "price": 537,
-     "model": 0.1404,
-     "book": 0.1502,
-     "edge": -0.0098
-    },
-    {
-     "n": 5,
-     "price": 1260,
-     "model": 0.0592,
-     "book": 0.0704,
-     "edge": -0.0112
-    },
-    {
-     "n": 6,
-     "price": 2500,
-     "model": 0.025,
-     "book": 0.0368,
-     "edge": -0.0118
-    }
-   ],
-   "last5": [
-    {
-     "date": "2026-11-23",
-     "made": 5,
-     "att": 9
-    },
-    {
-     "date": "2026-11-25",
-     "made": 5,
-     "att": 8
-    },
-    {
-     "date": "2026-11-27",
-     "made": 0,
-     "att": 6
-    },
-    {
-     "date": "2026-11-29",
-     "made": 0,
-     "att": 3
-    },
-    {
-     "date": "2026-12-01",
-     "made": 0,
-     "att": 5
-    }
-   ]
-  },
-  {
-   "player": "Jordan Hawkins",
-   "player_id": "4683750",
-   "team": "CHI",
-   "opp": "CLE",
-   "home": true,
-   "game_id": "401910087",
-   "time_et": "6:00 PM",
-   "status": "active",
-   "minutes": 18.9,
-   "attempts": 5.34,
-   "p3": 0.3548,
-   "made": 1.89,
-   "rungs": [
-    0.808,
-    0.526,
-    0.2909,
-    0.1379,
-    0.058,
-    0.0244
-   ],
-   "tipped": false,
-   "last5": [
-    {
-     "date": "2026-11-22",
-     "made": 2,
-     "att": 4
-    },
-    {
-     "date": "2026-11-23",
-     "made": 4,
-     "att": 10
-    },
-    {
-     "date": "2026-11-25",
-     "made": 3,
-     "att": 5
-    },
-    {
-     "date": "2026-11-28",
-     "made": 1,
-     "att": 5
-    },
-    {
-     "date": "2026-12-01",
-     "made": 5,
-     "att": 11
-    }
-   ]
-  },
-  {
-   "player": "Darryn Peterson",
-   "player_id": "5041955",
-   "team": "UTA",
-   "opp": "POR",
-   "home": false,
-   "game_id": "401910089",
-   "time_et": "8:00 PM",
-   "status": "active",
-   "minutes": 32.5,
-   "attempts": 5.29,
-   "p3": 0.3519,
-   "made": 1.86,
-   "rungs": [
-    0.8023,
-    0.5172,
-    0.2832,
-    0.1328,
-    0.0554,
-    0.023
-   ],
-   "tipped": false,
-   "line": {
-    "line": 1.5,
-    "over": -193,
-    "under": 145,
-    "model_over": 0.5172,
-    "book_over": 0.6174,
-    "edge": -0.1002,
-    "book": "DraftKings"
-   },
-   "ladder": [
-    {
-     "n": 1,
-     "price": -930,
-     "model": 0.8023,
-     "book": 0.864,
-     "edge": -0.0617
-    },
-    {
-     "n": 2,
-     "price": -192,
-     "model": 0.5172,
-     "book": 0.6292,
-     "edge": -0.112
-    },
-    {
-     "n": 3,
-     "price": 148,
-     "model": 0.2832,
-     "book": 0.3859,
-     "edge": -0.1027
-    },
-    {
-     "n": 4,
-     "price": 361,
-     "model": 0.1328,
-     "book": 0.2076,
-     "edge": -0.0748
-    },
-    {
-     "n": 5,
-     "price": 820,
-     "model": 0.0554,
-     "book": 0.104,
-     "edge": -0.0487
-    },
-    {
-     "n": 6,
-     "price": 1760,
-     "model": 0.023,
-     "book": 0.0514,
-     "edge": -0.0284
-    },
-    {
-     "n": 7,
-     "price": 2900,
-     "model": 0.0089,
-     "book": 0.0319,
-     "edge": -0.023
-    }
-   ],
-   "last5": [
-    {
-     "date": "2026-11-22",
-     "made": 0,
-     "att": 5
-    },
-    {
-     "date": "2026-11-23",
-     "made": 0,
-     "att": 4
-    },
-    {
-     "date": "2026-11-27",
-     "made": 1,
-     "att": 6
-    },
-    {
-     "date": "2026-11-29",
-     "made": 2,
-     "att": 3
-    },
-    {
-     "date": "2026-12-01",
-     "made": 2,
-     "att": 4
-    }
-   ]
-  },
-  {
-   "player": "Meleek Thomas",
-   "player_id": "5041951",
-   "team": "CLE",
-   "opp": "CHI",
-   "home": false,
-   "game_id": "401910087",
-   "time_et": "6:00 PM",
-   "status": "active",
-   "minutes": 22.5,
-   "attempts": 4.8,
-   "p3": 0.3868,
-   "made": 1.86,
-   "rungs": [
-    0.7992,
-    0.5144,
-    0.2822,
-    0.133,
-    0.056,
-    0.0236
-   ],
-   "tipped": false,
-   "line": {
-    "line": 1.5,
-    "over": -116,
-    "under": -113,
-    "model_over": 0.5144,
-    "book_over": 0.5031,
-    "edge": 0.0113,
-    "book": "DraftKings"
-   },
-   "ladder": [
-    {
-     "n": 1,
-     "price": -500,
-     "model": 0.7992,
-     "book": 0.7974,
-     "edge": 0.0017
-    },
-    {
-     "n": 2,
-     "price": -116,
-     "model": 0.5144,
-     "book": 0.5139,
-     "edge": 0.0005
-    },
-    {
-     "n": 3,
-     "price": 249,
-     "model": 0.2822,
-     "book": 0.2742,
-     "edge": 0.008
-    },
-    {
-     "n": 4,
-     "price": 650,
-     "model": 0.133,
-     "book": 0.1276,
-     "edge": 0.0054
-    },
-    {
-     "n": 5,
-     "price": 1480,
-     "model": 0.056,
-     "book": 0.0606,
-     "edge": -0.0046
+     "price": 1540,
+     "model": 0.0543,
+     "book": 0.0583,
+     "edge": -0.0041
     },
     {
      "n": 6,
      "price": 2800,
-     "model": 0.0236,
+     "model": 0.0225,
      "book": 0.033,
-     "edge": -0.0094
+     "edge": -0.0105
     }
    ],
    "last5": [
     {
-     "date": "2026-11-20",
-     "made": 0,
-     "att": 4
-    },
-    {
-     "date": "2026-11-23",
-     "made": 1,
-     "att": 5
-    },
-    {
-     "date": "2026-11-25",
+     "date": "2026-11-22",
      "made": 2,
-     "att": 3
+     "att": 7
+    },
+    {
+     "date": "2026-11-27",
+     "made": 2,
+     "att": 6
     },
     {
      "date": "2026-11-29",
@@ -2003,492 +1281,578 @@
     },
     {
      "date": "2026-12-01",
-     "made": 3,
-     "att": 5
+     "made": 2,
+     "att": 4
+    },
+    {
+     "date": "2026-12-02",
+     "made": 1,
+     "att": 7
     }
    ]
   },
   {
-   "player": "Davion Mitchell",
-   "player_id": "4278053",
-   "team": "MIA",
-   "opp": "WAS",
-   "home": true,
-   "game_id": "401910086",
-   "time_et": "5:30 PM",
+   "player": "VJ Edgecombe",
+   "player_id": "5124612",
+   "team": "PHI",
+   "opp": "ATL",
+   "home": false,
+   "game_id": "401909450",
+   "time_et": "5:00 PM",
    "status": "active",
-   "minutes": 33.4,
-   "attempts": 4.71,
-   "p3": 0.3854,
-   "made": 1.82,
+   "minutes": 33.8,
+   "attempts": 5.1,
+   "p3": 0.3487,
+   "made": 1.78,
    "rungs": [
-    0.792,
-    0.5038,
-    0.273,
-    0.1272,
-    0.053,
-    0.022
+    0.787,
+    0.4947,
+    0.2636,
+    0.1202,
+    0.0491,
+    0.0198
    ],
-   "tipped": true,
+   "tipped": false,
    "line": {
     "line": 1.5,
-    "over": -159,
-    "under": 120,
-    "model_over": 0.5038,
-    "book_over": 0.5746,
-    "edge": -0.0707,
+    "over": -127,
+    "under": -103,
+    "model_over": 0.4947,
+    "book_over": 0.5244,
+    "edge": -0.0297,
     "book": "DraftKings"
    },
    "ladder": [
     {
      "n": 1,
-     "price": -710,
-     "model": 0.792,
-     "book": 0.8388,
-     "edge": -0.0468
+     "price": -576,
+     "model": 0.787,
+     "book": 0.8154,
+     "edge": -0.0284
     },
     {
      "n": 2,
-     "price": -156,
-     "model": 0.5038,
-     "book": 0.5831,
-     "edge": -0.0793
+     "price": -129,
+     "model": 0.4947,
+     "book": 0.5391,
+     "edge": -0.0444
     },
     {
      "n": 3,
-     "price": 187,
-     "model": 0.273,
-     "book": 0.3334,
-     "edge": -0.0604
+     "price": 229,
+     "model": 0.2636,
+     "book": 0.2909,
+     "edge": -0.0272
     },
     {
      "n": 4,
-     "price": 479,
-     "model": 0.1272,
-     "book": 0.1653,
-     "edge": -0.0381
+     "price": 610,
+     "model": 0.1202,
+     "book": 0.1348,
+     "edge": -0.0145
     },
     {
      "n": 5,
-     "price": 1100,
-     "model": 0.053,
-     "book": 0.0797,
-     "edge": -0.0268
+     "price": 1480,
+     "model": 0.0491,
+     "book": 0.0606,
+     "edge": -0.0115
     },
     {
      "n": 6,
-     "price": 2100,
-     "model": 0.022,
-     "book": 0.0435,
-     "edge": -0.0215
+     "price": 2700,
+     "model": 0.0198,
+     "book": 0.0342,
+     "edge": -0.0143
     }
    ],
    "last5": [
     {
-     "date": "2026-11-22",
-     "made": 1,
-     "att": 3
-    },
-    {
      "date": "2026-11-25",
-     "made": 3,
-     "att": 5
+     "made": 2,
+     "att": 7
     },
     {
      "date": "2026-11-27",
-     "made": 1,
-     "att": 5
-    },
-    {
-     "date": "2026-11-29",
      "made": 1,
      "att": 1
     },
     {
-     "date": "2026-12-01",
-     "made": 3,
-     "att": 5
-    }
-   ]
-  },
-  {
-   "player": "Ryan Conwell",
-   "player_id": "5107157",
-   "team": "MIA",
-   "opp": "WAS",
-   "home": true,
-   "game_id": "401910086",
-   "time_et": "5:30 PM",
-   "status": "active",
-   "minutes": 20.7,
-   "attempts": 4.91,
-   "p3": 0.3612,
-   "made": 1.77,
-   "rungs": [
-    0.7849,
-    0.4925,
-    0.2625,
-    0.1199,
-    0.0491,
-    0.0199
-   ],
-   "tipped": true,
-   "line": {
-    "line": 1.5,
-    "over": -111,
-    "under": -119,
-    "model_over": 0.4925,
-    "book_over": 0.4919,
-    "edge": 0.0006,
-    "book": "DraftKings"
-   },
-   "ladder": [
-    {
-     "n": 1,
-     "price": -484,
-     "model": 0.7849,
-     "book": 0.7931,
-     "edge": -0.0082
-    },
-    {
-     "n": 2,
-     "price": -111,
-     "model": 0.4925,
-     "book": 0.5034,
-     "edge": -0.0109
-    },
-    {
-     "n": 3,
-     "price": 268,
-     "model": 0.2625,
-     "book": 0.26,
-     "edge": 0.0024
-    },
-    {
-     "n": 4,
-     "price": 690,
-     "model": 0.1199,
-     "book": 0.1211,
-     "edge": -0.0012
-    },
-    {
-     "n": 5,
-     "price": 1600,
-     "model": 0.0491,
-     "book": 0.0563,
-     "edge": -0.0072
-    },
-    {
-     "n": 6,
-     "price": 2900,
-     "model": 0.0199,
-     "book": 0.0319,
-     "edge": -0.012
-    }
-   ],
-   "last5": [
-    {
-     "date": "2026-11-22",
-     "made": 2,
-     "att": 4
-    },
-    {
-     "date": "2026-11-25",
+     "date": "2026-11-28",
      "made": 1,
-     "att": 4
-    },
-    {
-     "date": "2026-11-27",
-     "made": 2,
-     "att": 8
-    },
-    {
-     "date": "2026-11-29",
-     "made": 2,
-     "att": 4
+     "att": 2
     },
     {
      "date": "2026-12-01",
-     "made": 0,
-     "att": 6
+     "made": 1,
+     "att": 5
+    },
+    {
+     "date": "2026-12-02",
+     "made": 5,
+     "att": 8
     }
    ]
   },
   {
-   "player": "Ja Morant",
-   "player_id": "4279888",
-   "team": "POR",
-   "opp": "UTA",
-   "home": true,
-   "game_id": "401910089",
-   "time_et": "8:00 PM",
+   "player": "LeBron James",
+   "player_id": "1966",
+   "team": "PHI",
+   "opp": "ATL",
+   "home": false,
+   "game_id": "401909450",
+   "time_et": "5:00 PM",
    "status": "active",
-   "minutes": 28.6,
-   "attempts": 4.83,
-   "p3": 0.3265,
+   "minutes": 33.8,
+   "attempts": 4.41,
+   "p3": 0.3582,
    "made": 1.58,
    "rungs": [
-    0.7448,
-    0.4367,
-    0.2164,
-    0.0915,
-    0.0352,
-    0.0132
+    0.7433,
+    0.4364,
+    0.2173,
+    0.0927,
+    0.036,
+    0.0137
    ],
    "tipped": false,
    "line": {
     "line": 1.5,
-    "over": 120,
-    "under": -159,
-    "model_over": 0.4367,
-    "book_over": 0.4254,
-    "edge": 0.0113,
+    "over": 111,
+    "under": -147,
+    "model_over": 0.4364,
+    "book_over": 0.4433,
+    "edge": -0.007,
     "book": "DraftKings"
    },
    "ladder": [
     {
      "n": 1,
-     "price": -365,
-     "model": 0.7448,
-     "book": 0.7511,
-     "edge": -0.0064
+     "price": -400,
+     "model": 0.7433,
+     "book": 0.7656,
+     "edge": -0.0223
     },
     {
      "n": 2,
-     "price": 119,
-     "model": 0.4367,
-     "book": 0.437,
-     "edge": -0.0003
+     "price": 110,
+     "model": 0.4364,
+     "book": 0.4557,
+     "edge": -0.0193
     },
     {
      "n": 3,
-     "price": 363,
-     "model": 0.2164,
-     "book": 0.2067,
-     "edge": 0.0097
+     "price": 329,
+     "model": 0.2173,
+     "book": 0.2231,
+     "edge": -0.0058
     },
     {
      "n": 4,
-     "price": 1020,
-     "model": 0.0915,
-     "book": 0.0854,
-     "edge": 0.0061
+     "price": 880,
+     "model": 0.0927,
+     "book": 0.0976,
+     "edge": -0.0049
     },
     {
      "n": 5,
-     "price": 2300,
-     "model": 0.0352,
-     "book": 0.0399,
-     "edge": -0.0047
+     "price": 1960,
+     "model": 0.036,
+     "book": 0.0465,
+     "edge": -0.0104
     }
    ],
    "last5": [
     {
-     "date": "2026-10-23",
-     "made": 1,
-     "att": 5
-    },
-    {
-     "date": "2026-10-27",
-     "made": 1,
+     "date": "2026-11-21",
+     "made": 0,
      "att": 1
     },
     {
-     "date": "2026-10-29",
-     "made": 2,
+     "date": "2026-11-23",
+     "made": 4,
      "att": 5
     },
     {
-     "date": "2026-11-29",
-     "made": 2,
+     "date": "2026-11-25",
+     "made": 4,
+     "att": 6
+    },
+    {
+     "date": "2026-11-27",
+     "made": 3,
      "att": 6
     },
     {
      "date": "2026-12-01",
+     "made": 2,
+     "att": 3
+    }
+   ]
+  },
+  {
+   "player": "Corey Kispert",
+   "player_id": "4280151",
+   "team": "ATL",
+   "opp": "PHI",
+   "home": true,
+   "game_id": "401909450",
+   "time_et": "5:00 PM",
+   "status": "active",
+   "minutes": 16.0,
+   "attempts": 4.17,
+   "p3": 0.373,
+   "made": 1.55,
+   "rungs": [
+    0.7365,
+    0.4287,
+    0.212,
+    0.09,
+    0.0349,
+    0.0133
+   ],
+   "tipped": false,
+   "last5": [
+    {
+     "date": "2026-11-22",
+     "made": 4,
+     "att": 10
+    },
+    {
+     "date": "2026-11-27",
+     "made": 0,
+     "att": 3
+    },
+    {
+     "date": "2026-11-29",
+     "made": 2,
+     "att": 5
+    },
+    {
+     "date": "2026-12-01",
+     "made": 1,
+     "att": 7
+    },
+    {
+     "date": "2026-12-02",
+     "made": 4,
+     "att": 4
+    }
+   ]
+  },
+  {
+   "player": "Cooper Flagg",
+   "player_id": "5041939",
+   "team": "DAL",
+   "opp": "SAS",
+   "home": true,
+   "game_id": "401909451",
+   "time_et": "7:30 PM",
+   "status": "active",
+   "minutes": 34.8,
+   "attempts": 4.64,
+   "p3": 0.3316,
+   "made": 1.54,
+   "rungs": [
+    0.736,
+    0.4258,
+    0.2082,
+    0.0869,
+    0.0331,
+    0.0123
+   ],
+   "tipped": false,
+   "line": {
+    "line": 1.5,
+    "over": -120,
+    "under": -110,
+    "model_over": 0.4258,
+    "book_over": 0.5101,
+    "edge": -0.0843,
+    "book": "DraftKings"
+   },
+   "ladder": [
+    {
+     "n": 1,
+     "price": -528,
+     "model": 0.736,
+     "book": 0.8046,
+     "edge": -0.0685
+    },
+    {
+     "n": 2,
+     "price": -119,
+     "model": 0.4258,
+     "book": 0.52,
+     "edge": -0.0942
+    },
+    {
+     "n": 3,
+     "price": 254,
+     "model": 0.2082,
+     "book": 0.2703,
+     "edge": -0.0621
+    },
+    {
+     "n": 4,
+     "price": 670,
+     "model": 0.0869,
+     "book": 0.1243,
+     "edge": -0.0373
+    },
+    {
+     "n": 5,
+     "price": 1540,
+     "model": 0.0331,
+     "book": 0.0583,
+     "edge": -0.0252
+    }
+   ],
+   "last5": [
+    {
+     "date": "2026-11-22",
+     "made": 3,
+     "att": 7
+    },
+    {
+     "date": "2026-11-24",
+     "made": 1,
+     "att": 4
+    },
+    {
+     "date": "2026-11-27",
+     "made": 1,
+     "att": 4
+    },
+    {
+     "date": "2026-11-30",
+     "made": 2,
+     "att": 6
+    },
+    {
+     "date": "2026-12-02",
      "made": 1,
      "att": 4
     }
    ]
   },
   {
-   "player": "Josh Giddey",
-   "player_id": "4871145",
-   "team": "CHI",
-   "opp": "CLE",
+   "player": "Jalen Johnson",
+   "player_id": "4701230",
+   "team": "ATL",
+   "opp": "PHI",
    "home": true,
-   "game_id": "401910087",
-   "time_et": "6:00 PM",
+   "game_id": "401909450",
+   "time_et": "5:00 PM",
    "status": "active",
-   "minutes": 29.8,
-   "attempts": 4.4,
-   "p3": 0.3547,
-   "made": 1.56,
+   "minutes": 34.4,
+   "attempts": 4.39,
+   "p3": 0.3385,
+   "made": 1.49,
    "rungs": [
-    0.7394,
-    0.4314,
-    0.2135,
-    0.0905,
-    0.035,
-    0.0132
-   ],
-   "tipped": false,
-   "line": {
-    "line": 1.5,
-    "over": 124,
-    "under": -163,
-    "model_over": 0.4314,
-    "book_over": 0.4187,
-    "edge": 0.0127,
-    "book": "DraftKings"
-   },
-   "ladder": [
-    {
-     "n": 1,
-     "price": -352,
-     "model": 0.7394,
-     "book": 0.7452,
-     "edge": -0.0059
-    },
-    {
-     "n": 2,
-     "price": 125,
-     "model": 0.4314,
-     "book": 0.4253,
-     "edge": 0.0061
-    },
-    {
-     "n": 3,
-     "price": 377,
-     "model": 0.2135,
-     "book": 0.2006,
-     "edge": 0.0128
-    },
-    {
-     "n": 4,
-     "price": 980,
-     "model": 0.0905,
-     "book": 0.0886,
-     "edge": 0.0019
-    },
-    {
-     "n": 5,
-     "price": 2200,
-     "model": 0.035,
-     "book": 0.0416,
-     "edge": -0.0066
-    }
-   ],
-   "last5": [
-    {
-     "date": "2026-11-20",
-     "made": 0,
-     "att": 1
-    },
-    {
-     "date": "2026-11-22",
-     "made": 2,
-     "att": 5
-    },
-    {
-     "date": "2026-11-23",
-     "made": 0,
-     "att": 3
-    },
-    {
-     "date": "2026-11-25",
-     "made": 0,
-     "att": 4
-    },
-    {
-     "date": "2026-12-01",
-     "made": 0,
-     "att": 3
-    }
-   ]
-  },
-  {
-   "player": "Jaylon Tyson",
-   "player_id": "4683747",
-   "team": "CLE",
-   "opp": "CHI",
-   "home": false,
-   "game_id": "401910087",
-   "time_et": "6:00 PM",
-   "status": "active",
-   "minutes": 22.2,
-   "attempts": 3.85,
-   "p3": 0.3795,
-   "made": 1.46,
-   "rungs": [
-    0.7127,
-    0.4004,
-    0.1914,
-    0.0787,
-    0.0299,
+    0.722,
+    0.409,
+    0.196,
+    0.0803,
+    0.0302,
     0.011
    ],
    "tipped": false,
    "line": {
     "line": 1.5,
-    "over": -113,
-    "under": -116,
-    "model_over": 0.4004,
-    "book_over": 0.4969,
-    "edge": -0.0966,
+    "over": 137,
+    "under": -182,
+    "model_over": 0.409,
+    "book_over": 0.3953,
+    "edge": 0.0136,
     "book": "DraftKings"
    },
    "ladder": [
     {
      "n": 1,
-     "price": -505,
-     "model": 0.7127,
-     "book": 0.7988,
-     "edge": -0.086
+     "price": -327,
+     "model": 0.722,
+     "book": 0.7328,
+     "edge": -0.0108
     },
     {
      "n": 2,
-     "price": -113,
-     "model": 0.4004,
-     "book": 0.5077,
-     "edge": -0.1073
+     "price": 136,
+     "model": 0.409,
+     "book": 0.4055,
+     "edge": 0.0035
     },
     {
      "n": 3,
-     "price": 268,
-     "model": 0.1914,
-     "book": 0.26,
-     "edge": -0.0686
+     "price": 435,
+     "model": 0.196,
+     "book": 0.1789,
+     "edge": 0.0171
     },
     {
      "n": 4,
-     "price": 720,
-     "model": 0.0787,
-     "book": 0.1167,
-     "edge": -0.038
+     "price": 1140,
+     "model": 0.0803,
+     "book": 0.0772,
+     "edge": 0.0031
     },
     {
      "n": 5,
-     "price": 1720,
-     "model": 0.0299,
-     "book": 0.0526,
-     "edge": -0.0227
+     "price": 2500,
+     "model": 0.0302,
+     "book": 0.0368,
+     "edge": -0.0066
     }
    ],
    "last5": [
     {
-     "date": "2026-11-14",
-     "made": 3,
-     "att": 7
-    },
-    {
-     "date": "2026-11-23",
+     "date": "2026-11-22",
      "made": 0,
      "att": 3
     },
     {
-     "date": "2026-11-25",
+     "date": "2026-11-27",
      "made": 2,
      "att": 6
+    },
+    {
+     "date": "2026-11-29",
+     "made": 1,
+     "att": 3
+    },
+    {
+     "date": "2026-12-01",
+     "made": 2,
+     "att": 4
+    },
+    {
+     "date": "2026-12-02",
+     "made": 1,
+     "att": 4
+    }
+   ]
+  },
+  {
+   "player": "Carter Bryant",
+   "player_id": "5061568",
+   "team": "SAS",
+   "opp": "DAL",
+   "home": false,
+   "game_id": "401909451",
+   "time_et": "7:30 PM",
+   "status": "active",
+   "minutes": 16.7,
+   "attempts": 3.9,
+   "p3": 0.3593,
+   "made": 1.4,
+   "rungs": [
+    0.6979,
+    0.3819,
+    0.1774,
+    0.0707,
+    0.0261,
+    0.0093
+   ],
+   "tipped": false,
+   "last5": [
+    {
+     "date": "2026-11-25",
+     "made": 0,
+     "att": 2
+    },
+    {
+     "date": "2026-11-27",
+     "made": 1,
+     "att": 2
+    },
+    {
+     "date": "2026-11-29",
+     "made": 3,
+     "att": 7
+    },
+    {
+     "date": "2026-11-30",
+     "made": 3,
+     "att": 6
+    },
+    {
+     "date": "2026-12-02",
+     "made": 1,
+     "att": 4
+    }
+   ]
+  },
+  {
+   "player": "De'Aaron Fox",
+   "player_id": "4066259",
+   "team": "SAS",
+   "opp": "DAL",
+   "home": false,
+   "game_id": "401909451",
+   "time_et": "7:30 PM",
+   "status": "active",
+   "minutes": 29.3,
+   "attempts": 4.18,
+   "p3": 0.334,
+   "made": 1.4,
+   "rungs": [
+    0.6987,
+    0.3814,
+    0.176,
+    0.0695,
+    0.0254,
+    0.0089
+   ],
+   "tipped": false,
+   "line": {
+    "line": 0.5,
+    "over": -208,
+    "under": 156,
+    "model_over": 0.6987,
+    "book_over": 0.6335,
+    "edge": 0.0651,
+    "book": "DraftKings"
+   },
+   "ladder": [
+    {
+     "n": 1,
+     "price": -206,
+     "model": 0.6987,
+     "book": 0.6442,
+     "edge": 0.0545
+    },
+    {
+     "n": 2,
+     "price": 221,
+     "model": 0.3814,
+     "book": 0.2981,
+     "edge": 0.0832
+    },
+    {
+     "n": 3,
+     "price": 730,
+     "model": 0.176,
+     "book": 0.1153,
+     "edge": 0.0607
+    },
+    {
+     "n": 4,
+     "price": 1920,
+     "model": 0.0695,
+     "book": 0.0474,
+     "edge": 0.0221
+    }
+   ],
+   "last5": [
+    {
+     "date": "2026-11-21",
+     "made": 0,
+     "att": 3
+    },
+    {
+     "date": "2026-11-27",
+     "made": 0,
+     "att": 2
     },
     {
      "date": "2026-11-29",
@@ -2496,822 +1860,518 @@
      "att": 2
     },
     {
+     "date": "2026-11-30",
+     "made": 1,
+     "att": 9
+    },
+    {
+     "date": "2026-12-02",
+     "made": 2,
+     "att": 4
+    }
+   ]
+  },
+  {
+   "player": "Kentavious Caldwell-Pope",
+   "player_id": "2581018",
+   "team": "PHI",
+   "opp": "ATL",
+   "home": false,
+   "game_id": "401909450",
+   "time_et": "5:00 PM",
+   "status": "active",
+   "minutes": 27.5,
+   "attempts": 3.84,
+   "p3": 0.3592,
+   "made": 1.38,
+   "rungs": [
+    0.6926,
+    0.3759,
+    0.1732,
+    0.0685,
+    0.0252,
+    0.0089
+   ],
+   "tipped": false,
+   "line": {
+    "line": 0.5,
+    "over": -230,
+    "under": 172,
+    "model_over": 0.6926,
+    "book_over": 0.6547,
+    "edge": 0.0379,
+    "book": "DraftKings"
+   },
+   "ladder": [
+    {
+     "n": 1,
+     "price": -234,
+     "model": 0.6926,
+     "book": 0.6704,
+     "edge": 0.0221
+    },
+    {
+     "n": 2,
+     "price": 178,
+     "model": 0.3759,
+     "book": 0.3442,
+     "edge": 0.0317
+    },
+    {
+     "n": 3,
+     "price": 550,
+     "model": 0.1732,
+     "book": 0.1472,
+     "edge": 0.026
+    },
+    {
+     "n": 4,
+     "price": 1440,
+     "model": 0.0685,
+     "book": 0.0621,
+     "edge": 0.0063
+    },
+    {
+     "n": 5,
+     "price": 2700,
+     "model": 0.0252,
+     "book": 0.0342,
+     "edge": -0.009
+    }
+   ],
+   "last5": [
+    {
+     "date": "2026-11-25",
+     "made": 1,
+     "att": 4
+    },
+    {
+     "date": "2026-11-27",
+     "made": 2,
+     "att": 2
+    },
+    {
+     "date": "2026-11-28",
+     "made": 2,
+     "att": 2
+    },
+    {
      "date": "2026-12-01",
+     "made": 1,
+     "att": 3
+    },
+    {
+     "date": "2026-12-02",
      "made": 2,
      "att": 5
     }
    ]
   },
   {
-   "player": "Sidy Cissoko",
-   "player_id": "5081727",
-   "team": "POR",
-   "opp": "UTA",
+   "player": "Max Christie",
+   "player_id": "4432582",
+   "team": "DAL",
+   "opp": "SAS",
    "home": true,
-   "game_id": "401910089",
-   "time_et": "8:00 PM",
+   "game_id": "401909451",
+   "time_et": "7:30 PM",
    "status": "active",
-   "minutes": 27.8,
-   "attempts": 4.34,
-   "p3": 0.3338,
-   "made": 1.45,
+   "minutes": 14.2,
+   "attempts": 3.5,
+   "p3": 0.3777,
+   "made": 1.32,
    "rungs": [
-    0.7126,
-    0.3976,
-    0.1877,
-    0.0757,
-    0.0282,
-    0.0101
+    0.6742,
+    0.3568,
+    0.1608,
+    0.0624,
+    0.0227,
+    0.0079
    ],
    "tipped": false,
    "line": {
     "line": 1.5,
-    "over": 134,
-    "under": -177,
-    "model_over": 0.3976,
-    "book_over": 0.4008,
-    "edge": -0.0031,
+    "over": 117,
+    "under": -154,
+    "model_over": 0.3568,
+    "book_over": 0.4318,
+    "edge": -0.0751,
     "book": "DraftKings"
    },
    "ladder": [
     {
      "n": 1,
-     "price": -330,
-     "model": 0.7126,
-     "book": 0.7344,
-     "edge": -0.0218
+     "price": -363,
+     "model": 0.6742,
+     "book": 0.7503,
+     "edge": -0.076
     },
     {
      "n": 2,
-     "price": 132,
-     "model": 0.3976,
-     "book": 0.4125,
-     "edge": -0.0148
+     "price": 118,
+     "model": 0.3568,
+     "book": 0.439,
+     "edge": -0.0822
     },
     {
      "n": 3,
-     "price": 421,
-     "model": 0.1877,
-     "book": 0.1837,
-     "edge": 0.004
+     "price": 332,
+     "model": 0.1608,
+     "book": 0.2215,
+     "edge": -0.0607
     },
     {
      "n": 4,
-     "price": 1180,
-     "model": 0.0757,
-     "book": 0.0748,
-     "edge": 0.001
+     "price": 870,
+     "model": 0.0624,
+     "book": 0.0987,
+     "edge": -0.0362
     },
     {
      "n": 5,
-     "price": 2500,
-     "model": 0.0282,
-     "book": 0.0368,
+     "price": 1900,
+     "model": 0.0227,
+     "book": 0.0478,
+     "edge": -0.0251
+    }
+   ],
+   "last5": [
+    {
+     "date": "2026-11-22",
+     "made": 1,
+     "att": 5
+    },
+    {
+     "date": "2026-11-24",
+     "made": 0,
+     "att": 0
+    },
+    {
+     "date": "2026-11-27",
+     "made": 2,
+     "att": 4
+    },
+    {
+     "date": "2026-11-30",
+     "made": 5,
+     "att": 7
+    },
+    {
+     "date": "2026-12-02",
+     "made": 1,
+     "att": 3
+    }
+   ]
+  },
+  {
+   "player": "Dylan Harper",
+   "player_id": "5037871",
+   "team": "SAS",
+   "opp": "DAL",
+   "home": false,
+   "game_id": "401909451",
+   "time_et": "7:30 PM",
+   "status": "active",
+   "minutes": 29.3,
+   "attempts": 3.68,
+   "p3": 0.3513,
+   "made": 1.29,
+   "rungs": [
+    0.668,
+    0.3486,
+    0.1544,
+    0.0587,
+    0.021,
+    0.0071
+   ],
+   "tipped": false,
+   "line": {
+    "line": 0.5,
+    "over": -243,
+    "under": 181,
+    "model_over": 0.668,
+    "book_over": 0.6656,
+    "edge": 0.0024,
+    "book": "DraftKings"
+   },
+   "ladder": [
+    {
+     "n": 1,
+     "price": -247,
+     "model": 0.668,
+     "book": 0.6812,
+     "edge": -0.0132
+    },
+    {
+     "n": 2,
+     "price": 183,
+     "model": 0.3486,
+     "book": 0.3381,
+     "edge": 0.0105
+    },
+    {
+     "n": 3,
+     "price": 599,
+     "model": 0.1544,
+     "book": 0.1369,
+     "edge": 0.0175
+    },
+    {
+     "n": 4,
+     "price": 1640,
+     "model": 0.0587,
+     "book": 0.055,
+     "edge": 0.0037
+    }
+   ],
+   "last5": [
+    {
+     "date": "2026-11-15",
+     "made": 2,
+     "att": 7
+    },
+    {
+     "date": "2026-11-17",
+     "made": 0,
+     "att": 4
+    },
+    {
+     "date": "2026-11-27",
+     "made": 0,
+     "att": 0
+    },
+    {
+     "date": "2026-11-29",
+     "made": 3,
+     "att": 5
+    },
+    {
+     "date": "2026-12-02",
+     "made": 0,
+     "att": 4
+    }
+   ]
+  },
+  {
+   "player": "Justin Edwards",
+   "player_id": "4711297",
+   "team": "PHI",
+   "opp": "ATL",
+   "home": false,
+   "game_id": "401909450",
+   "time_et": "5:00 PM",
+   "status": "active",
+   "minutes": 14.4,
+   "attempts": 3.41,
+   "p3": 0.362,
+   "made": 1.23,
+   "rungs": [
+    0.6486,
+    0.3291,
+    0.1421,
+    0.0528,
+    0.0186,
+    0.0062
+   ],
+   "tipped": false,
+   "last5": [
+    {
+     "date": "2026-11-18",
+     "made": 0,
+     "att": 2
+    },
+    {
+     "date": "2026-11-23",
+     "made": 1,
+     "att": 1
+    },
+    {
+     "date": "2026-11-27",
+     "made": 1,
+     "att": 3
+    },
+    {
+     "date": "2026-11-28",
+     "made": 0,
+     "att": 2
+    },
+    {
+     "date": "2026-12-02",
+     "made": 3,
+     "att": 9
+    }
+   ]
+  },
+  {
+   "player": "Zaccharie Risacher",
+   "player_id": "5211175",
+   "team": "DAL",
+   "opp": "SAS",
+   "home": true,
+   "game_id": "401909451",
+   "time_et": "7:30 PM",
+   "status": "active",
+   "minutes": 22.4,
+   "attempts": 3.22,
+   "p3": 0.3572,
+   "made": 1.15,
+   "rungs": [
+    0.6215,
+    0.3021,
+    0.125,
+    0.0446,
+    0.0152,
+    0.0049
+   ],
+   "tipped": false,
+   "line": {
+    "line": 0.5,
+    "over": -228,
+    "under": 170,
+    "model_over": 0.6215,
+    "book_over": 0.6524,
+    "edge": -0.0309,
+    "book": "DraftKings"
+   },
+   "ladder": [
+    {
+     "n": 1,
+     "price": -231,
+     "model": 0.6215,
+     "book": 0.6678,
+     "edge": -0.0464
+    },
+    {
+     "n": 2,
+     "price": 197,
+     "model": 0.3021,
+     "book": 0.3222,
+     "edge": -0.0201
+    },
+    {
+     "n": 3,
+     "price": 640,
+     "model": 0.125,
+     "book": 0.1293,
+     "edge": -0.0043
+    },
+    {
+     "n": 4,
+     "price": 1700,
+     "model": 0.0446,
+     "book": 0.0532,
      "edge": -0.0086
     }
    ],
    "last5": [
     {
-     "date": "2026-11-23",
-     "made": 1,
-     "att": 3
-    },
-    {
-     "date": "2026-11-25",
-     "made": 4,
-     "att": 10
-    },
-    {
-     "date": "2026-11-27",
-     "made": 0,
-     "att": 5
-    },
-    {
-     "date": "2026-11-29",
-     "made": 2,
-     "att": 5
-    },
-    {
-     "date": "2026-12-01",
-     "made": 0,
-     "att": 4
-    }
-   ]
-  },
-  {
-   "player": "Isaac Okoro",
-   "player_id": "4432822",
-   "team": "CHI",
-   "opp": "CLE",
-   "home": true,
-   "game_id": "401910087",
-   "time_et": "6:00 PM",
-   "status": "active",
-   "minutes": 27.5,
-   "attempts": 3.92,
-   "p3": 0.3559,
-   "made": 1.39,
-   "rungs": [
-    0.6962,
-    0.38,
-    0.176,
-    0.07,
-    0.0258,
-    0.0092
-   ],
-   "tipped": false,
-   "line": {
-    "line": 1.5,
-    "over": 154,
-    "under": -205,
-    "model_over": 0.38,
-    "book_over": 0.3694,
-    "edge": 0.0106,
-    "book": "DraftKings"
-   },
-   "ladder": [
-    {
-     "n": 1,
-     "price": -281,
-     "model": 0.6962,
-     "book": 0.7058,
-     "edge": -0.0095
-    },
-    {
-     "n": 2,
-     "price": 156,
-     "model": 0.38,
-     "book": 0.3738,
-     "edge": 0.0062
-    },
-    {
-     "n": 3,
-     "price": 503,
-     "model": 0.176,
-     "book": 0.1587,
-     "edge": 0.0173
-    },
-    {
-     "n": 4,
-     "price": 1320,
-     "model": 0.07,
-     "book": 0.0674,
-     "edge": 0.0026
-    },
-    {
-     "n": 5,
-     "price": 2600,
-     "model": 0.0258,
-     "book": 0.0354,
-     "edge": -0.0096
-    }
-   ],
-   "last5": [
-    {
-     "date": "2026-11-22",
-     "made": 2,
-     "att": 8
-    },
-    {
-     "date": "2026-11-23",
-     "made": 3,
-     "att": 5
-    },
-    {
-     "date": "2026-11-25",
-     "made": 1,
-     "att": 3
-    },
-    {
-     "date": "2026-11-28",
-     "made": 0,
-     "att": 1
-    },
-    {
-     "date": "2026-12-01",
-     "made": 0,
-     "att": 3
-    }
-   ]
-  },
-  {
-   "player": "Peyton Watson",
-   "player_id": "4576087",
-   "team": "CLE",
-   "opp": "CHI",
-   "home": false,
-   "game_id": "401910087",
-   "time_et": "6:00 PM",
-   "status": "active",
-   "minutes": 26.8,
-   "attempts": 3.83,
-   "p3": 0.3584,
-   "made": 1.37,
-   "rungs": [
-    0.6903,
-    0.3734,
-    0.1716,
-    0.0677,
-    0.0249,
-    0.0088
-   ],
-   "tipped": false,
-   "line": {
-    "line": 1.5,
-    "over": 129,
-    "under": -170,
-    "model_over": 0.3734,
-    "book_over": 0.4095,
-    "edge": -0.0361,
-    "book": "DraftKings"
-   },
-   "ladder": [
-    {
-     "n": 1,
-     "price": -343,
-     "model": 0.6903,
-     "book": 0.7409,
-     "edge": -0.0507
-    },
-    {
-     "n": 2,
-     "price": 129,
-     "model": 0.3734,
-     "book": 0.4179,
-     "edge": -0.0445
-    },
-    {
-     "n": 3,
-     "price": 401,
-     "model": 0.1716,
-     "book": 0.191,
-     "edge": -0.0195
-    },
-    {
-     "n": 4,
-     "price": 1120,
-     "model": 0.0677,
-     "book": 0.0784,
-     "edge": -0.0108
-    },
-    {
-     "n": 5,
-     "price": 2400,
-     "model": 0.0249,
-     "book": 0.0383,
-     "edge": -0.0134
-    }
-   ],
-   "last5": [
-    {
-     "date": "2026-11-20",
-     "made": 3,
-     "att": 6
-    },
-    {
-     "date": "2026-11-23",
-     "made": 1,
-     "att": 1
-    },
-    {
-     "date": "2026-11-25",
-     "made": 2,
-     "att": 3
-    },
-    {
-     "date": "2026-11-29",
-     "made": 2,
-     "att": 5
-    },
-    {
-     "date": "2026-12-01",
-     "made": 1,
-     "att": 3
-    }
-   ]
-  },
-  {
-   "player": "Andrew Wiggins",
-   "player_id": "3059319",
-   "team": "MIA",
-   "opp": "WAS",
-   "home": true,
-   "game_id": "401910086",
-   "time_et": "5:30 PM",
-   "status": "active",
-   "minutes": 22.5,
-   "attempts": 3.63,
-   "p3": 0.3748,
-   "made": 1.36,
-   "rungs": [
-    0.6851,
-    0.3687,
-    0.1689,
-    0.0666,
-    0.0245,
-    0.0087
-   ],
-   "tipped": true,
-   "line": {
-    "line": 1.5,
-    "over": 172,
-    "under": -230,
-    "model_over": 0.3687,
-    "book_over": 0.3453,
-    "edge": 0.0234,
-    "book": "DraftKings"
-   },
-   "ladder": [
-    {
-     "n": 1,
-     "price": -251,
-     "model": 0.6851,
-     "book": 0.6843,
-     "edge": 0.0008
-    },
-    {
-     "n": 2,
-     "price": 173,
-     "model": 0.3687,
-     "book": 0.3505,
-     "edge": 0.0182
-    },
-    {
-     "n": 3,
-     "price": 551,
-     "model": 0.1689,
-     "book": 0.147,
-     "edge": 0.0219
-    },
-    {
-     "n": 4,
-     "price": 1520,
-     "model": 0.0666,
-     "book": 0.0591,
-     "edge": 0.0075
-    }
-   ],
-   "last5": [
-    {
-     "date": "2026-11-22",
-     "made": 1,
-     "att": 2
-    },
-    {
-     "date": "2026-11-25",
-     "made": 0,
-     "att": 2
-    },
-    {
-     "date": "2026-11-27",
-     "made": 1,
-     "att": 5
-    },
-    {
-     "date": "2026-11-29",
-     "made": 1,
-     "att": 3
-    },
-    {
-     "date": "2026-12-01",
-     "made": 1,
-     "att": 3
-    }
-   ]
-  },
-  {
-   "player": "AJ Dybantsa",
-   "player_id": "5142718",
-   "team": "WAS",
-   "opp": "MIA",
-   "home": false,
-   "game_id": "401910086",
-   "time_et": "5:30 PM",
-   "status": "active",
-   "minutes": 33.2,
-   "attempts": 4.05,
-   "p3": 0.3303,
-   "made": 1.34,
-   "rungs": [
-    0.6818,
-    0.3625,
-    0.163,
-    0.0627,
-    0.0225,
-    0.0077
-   ],
-   "tipped": true,
-   "line": {
-    "line": 1.5,
-    "over": 122,
-    "under": -161,
-    "model_over": 0.3625,
-    "book_over": 0.422,
-    "edge": -0.0596,
-    "book": "DraftKings"
-   },
-   "ladder": [
-    {
-     "n": 1,
-     "price": -357,
-     "model": 0.6818,
-     "book": 0.7475,
-     "edge": -0.0657
-    },
-    {
-     "n": 2,
-     "price": 125,
-     "model": 0.3625,
-     "book": 0.4253,
-     "edge": -0.0628
-    },
-    {
-     "n": 3,
-     "price": 394,
-     "model": 0.163,
-     "book": 0.1937,
-     "edge": -0.0307
-    },
-    {
-     "n": 4,
-     "price": 1020,
-     "model": 0.0627,
-     "book": 0.0854,
-     "edge": -0.0227
-    },
-    {
-     "n": 5,
-     "price": 2300,
-     "model": 0.0225,
-     "book": 0.0399,
-     "edge": -0.0174
-    }
-   ],
-   "last5": [
-    {
-     "date": "2026-11-20",
-     "made": 2,
-     "att": 4
-    },
-    {
      "date": "2026-11-22",
      "made": 0,
-     "att": 0
-    },
-    {
-     "date": "2026-11-24",
-     "made": 2,
-     "att": 6
-    },
-    {
-     "date": "2026-11-28",
-     "made": 2,
-     "att": 3
-    },
-    {
-     "date": "2026-11-30",
-     "made": 2,
-     "att": 4
-    }
-   ]
-  },
-  {
-   "player": "Bobby Portis",
-   "player_id": "3064482",
-   "team": "MIA",
-   "opp": "WAS",
-   "home": true,
-   "game_id": "401910086",
-   "time_et": "5:30 PM",
-   "status": "active",
-   "minutes": 16.8,
-   "attempts": 3.43,
-   "p3": 0.3855,
-   "made": 1.32,
-   "rungs": [
-    0.6738,
-    0.3569,
-    0.1613,
-    0.0629,
-    0.023,
-    0.0081
-   ],
-   "tipped": true,
-   "ladder": [
-    {
-     "n": 1,
-     "price": -229,
-     "model": 0.6738,
-     "book": 0.6661,
-     "edge": 0.0077
-    },
-    {
-     "n": 2,
-     "price": 180,
-     "model": 0.3569,
-     "book": 0.3418,
-     "edge": 0.0152
-    },
-    {
-     "n": 3,
-     "price": 539,
-     "model": 0.1613,
-     "book": 0.1498,
-     "edge": 0.0115
-    },
-    {
-     "n": 4,
-     "price": 1440,
-     "model": 0.0629,
-     "book": 0.0621,
-     "edge": 0.0007
-    },
-    {
-     "n": 5,
-     "price": 2800,
-     "model": 0.023,
-     "book": 0.033,
-     "edge": -0.01
-    }
-   ],
-   "last5": [
-    {
-     "date": "2026-11-22",
-     "made": 1,
-     "att": 3
-    },
-    {
-     "date": "2026-11-25",
-     "made": 1,
-     "att": 3
-    },
-    {
-     "date": "2026-11-27",
-     "made": 1,
      "att": 5
-    },
-    {
-     "date": "2026-11-29",
-     "made": 2,
-     "att": 4
-    },
-    {
-     "date": "2026-12-01",
-     "made": 0,
-     "att": 2
-    }
-   ]
-  },
-  {
-   "player": "Alex Sarr",
-   "player_id": "5160992",
-   "team": "WAS",
-   "opp": "MIA",
-   "home": false,
-   "game_id": "401910086",
-   "time_et": "5:30 PM",
-   "status": "active",
-   "minutes": 24.9,
-   "attempts": 3.68,
-   "p3": 0.3369,
-   "made": 1.24,
-   "rungs": [
-    0.6522,
-    0.3315,
-    0.1428,
-    0.0528,
-    0.0184,
-    0.0061
-   ],
-   "tipped": true,
-   "ladder": [
-    {
-     "n": 1,
-     "price": -278,
-     "model": 0.6522,
-     "book": 0.7038,
-     "edge": -0.0516
-    },
-    {
-     "n": 2,
-     "price": 161,
-     "model": 0.3315,
-     "book": 0.3666,
-     "edge": -0.0352
-    },
-    {
-     "n": 3,
-     "price": 507,
-     "model": 0.1428,
-     "book": 0.1577,
-     "edge": -0.0149
-    },
-    {
-     "n": 4,
-     "price": 1440,
-     "model": 0.0528,
-     "book": 0.0621,
-     "edge": -0.0094
-    }
-   ],
-   "last5": [
-    {
-     "date": "2026-11-20",
-     "made": 1,
-     "att": 2
-    },
-    {
-     "date": "2026-11-22",
-     "made": 2,
-     "att": 3
     },
     {
      "date": "2026-11-24",
      "made": 1,
-     "att": 3
-    },
-    {
-     "date": "2026-11-28",
-     "made": 1,
-     "att": 5
-    },
-    {
-     "date": "2026-11-30",
-     "made": 1,
      "att": 2
-    }
-   ]
-  },
-  {
-   "player": "Pelle Larsson",
-   "player_id": "4601025",
-   "team": "MIA",
-   "opp": "WAS",
-   "home": true,
-   "game_id": "401910086",
-   "time_et": "5:30 PM",
-   "status": "active",
-   "minutes": 26.7,
-   "attempts": 3.6,
-   "p3": 0.3406,
-   "made": 1.23,
-   "rungs": [
-    0.6481,
-    0.3275,
-    0.1404,
-    0.0516,
-    0.018,
-    0.0059
-   ],
-   "tipped": true,
-   "line": {
-    "line": 1.5,
-    "over": 163,
-    "under": -217,
-    "model_over": 0.3275,
-    "book_over": 0.3571,
-    "edge": -0.0296,
-    "book": "DraftKings"
-   },
-   "ladder": [
-    {
-     "n": 1,
-     "price": -261,
-     "model": 0.6481,
-     "book": 0.6919,
-     "edge": -0.0438
-    },
-    {
-     "n": 2,
-     "price": 168,
-     "model": 0.3275,
-     "book": 0.3571,
-     "edge": -0.0296
-    },
-    {
-     "n": 3,
-     "price": 541,
-     "model": 0.1404,
-     "book": 0.1493,
-     "edge": -0.0089
-    },
-    {
-     "n": 4,
-     "price": 1440,
-     "model": 0.0516,
-     "book": 0.0621,
-     "edge": -0.0105
-    }
-   ],
-   "last5": [
-    {
-     "date": "2026-11-22",
-     "made": 3,
-     "att": 7
-    },
-    {
-     "date": "2026-11-25",
-     "made": 1,
-     "att": 4
     },
     {
      "date": "2026-11-27",
      "made": 1,
-     "att": 3
+     "att": 2
     },
     {
-     "date": "2026-11-29",
-     "made": 2,
-     "att": 5
-    },
-    {
-     "date": "2026-12-01",
+     "date": "2026-11-30",
      "made": 1,
      "att": 3
+    },
+    {
+     "date": "2026-12-02",
+     "made": 0,
+     "att": 4
     }
    ]
   },
   {
-   "player": "Bam Adebayo",
-   "player_id": "4066261",
-   "team": "MIA",
-   "opp": "WAS",
-   "home": true,
-   "game_id": "401910086",
-   "time_et": "5:30 PM",
+   "player": "Joel Embiid",
+   "player_id": "3059318",
+   "team": "PHI",
+   "opp": "ATL",
+   "home": false,
+   "game_id": "401909450",
+   "time_et": "5:00 PM",
    "status": "active",
    "minutes": 32.8,
-   "attempts": 3.68,
-   "p3": 0.3298,
-   "made": 1.21,
+   "attempts": 3.13,
+   "p3": 0.3304,
+   "made": 1.03,
    "rungs": [
-    0.6445,
-    0.3232,
-    0.1373,
-    0.05,
-    0.0172,
-    0.0056
+    0.5817,
+    0.2641,
+    0.1019,
+    0.0338,
+    0.011,
+    0.0033
    ],
-   "tipped": true,
+   "tipped": false,
    "line": {
-    "line": 1.5,
-    "over": 178,
-    "under": -239,
-    "model_over": 0.3232,
-    "book_over": 0.3378,
-    "edge": -0.0146,
+    "line": 0.5,
+    "over": -216,
+    "under": 162,
+    "model_over": 0.5817,
+    "book_over": 0.6417,
+    "edge": -0.06,
     "book": "DraftKings"
    },
    "ladder": [
     {
      "n": 1,
-     "price": -248,
-     "model": 0.6445,
-     "book": 0.682,
-     "edge": -0.0375
+     "price": -218,
+     "model": 0.5817,
+     "book": 0.656,
+     "edge": -0.0743
     },
     {
      "n": 2,
-     "price": 179,
-     "model": 0.3232,
-     "book": 0.343,
-     "edge": -0.0198
+     "price": 202,
+     "model": 0.2641,
+     "book": 0.3169,
+     "edge": -0.0528
     },
     {
      "n": 3,
-     "price": 595,
-     "model": 0.1373,
-     "book": 0.1377,
-     "edge": -0.0004
+     "price": 640,
+     "model": 0.1019,
+     "book": 0.1293,
+     "edge": -0.0275
     },
     {
      "n": 4,
-     "price": 1660,
-     "model": 0.05,
-     "book": 0.0544,
-     "edge": -0.0044
+     "price": 1800,
+     "model": 0.0338,
+     "book": 0.0504,
+     "edge": -0.0165
     }
    ],
    "last5": [
     {
-     "date": "2026-11-22",
-     "made": 0,
-     "att": 0
+     "date": "2026-11-16",
+     "made": 2,
+     "att": 4
     },
     {
-     "date": "2026-11-25",
-     "made": 1,
-     "att": 3
+     "date": "2026-11-18",
+     "made": 0,
+     "att": 1
+    },
+    {
+     "date": "2026-11-21",
+     "made": 0,
+     "att": 1
     },
     {
      "date": "2026-11-27",
      "made": 1,
-     "att": 4
-    },
-    {
-     "date": "2026-11-29",
-     "made": 2,
-     "att": 4
+     "att": 3
     },
     {
      "date": "2026-12-01",
@@ -3321,1337 +2381,547 @@
    ]
   },
   {
-   "player": "Patrick Williams",
-   "player_id": "4431687",
-   "team": "CHI",
-   "opp": "CLE",
+   "player": "Naji Marshall",
+   "player_id": "4278594",
+   "team": "DAL",
+   "opp": "SAS",
    "home": true,
-   "game_id": "401910087",
-   "time_et": "6:00 PM",
+   "game_id": "401909451",
+   "time_et": "7:30 PM",
    "status": "active",
-   "minutes": 18.8,
-   "attempts": 3.34,
-   "p3": 0.3565,
-   "made": 1.19,
+   "minutes": 22.0,
+   "attempts": 2.82,
+   "p3": 0.3172,
+   "made": 0.9,
    "rungs": [
-    0.6351,
-    0.3154,
-    0.1333,
-    0.0485,
-    0.0168,
-    0.0055
-   ],
-   "tipped": false,
-   "line": {
-    "line": 1.5,
-    "over": 168,
-    "under": -224,
-    "model_over": 0.3154,
-    "book_over": 0.3505,
-    "edge": -0.0351,
-    "book": "DraftKings"
-   },
-   "ladder": [
-    {
-     "n": 1,
-     "price": -251,
-     "model": 0.6351,
-     "book": 0.6843,
-     "edge": -0.0492
-    },
-    {
-     "n": 2,
-     "price": 169,
-     "model": 0.3154,
-     "book": 0.3557,
-     "edge": -0.0403
-    },
-    {
-     "n": 3,
-     "price": 511,
-     "model": 0.1333,
-     "book": 0.1566,
-     "edge": -0.0233
-    },
-    {
-     "n": 4,
-     "price": 1300,
-     "model": 0.0485,
-     "book": 0.0684,
-     "edge": -0.0198
-    },
-    {
-     "n": 5,
-     "price": 2600,
-     "model": 0.0168,
-     "book": 0.0354,
-     "edge": -0.0186
-    }
-   ],
-   "last5": [
-    {
-     "date": "2026-11-22",
-     "made": 0,
-     "att": 1
-    },
-    {
-     "date": "2026-11-23",
-     "made": 1,
-     "att": 2
-    },
-    {
-     "date": "2026-11-25",
-     "made": 3,
-     "att": 4
-    },
-    {
-     "date": "2026-11-28",
-     "made": 1,
-     "att": 2
-    },
-    {
-     "date": "2026-12-01",
-     "made": 2,
-     "att": 7
-    }
-   ]
-  },
-  {
-   "player": "Bilal Coulibaly",
-   "player_id": "5104155",
-   "team": "WAS",
-   "opp": "MIA",
-   "home": false,
-   "game_id": "401910086",
-   "time_et": "5:30 PM",
-   "status": "active",
-   "minutes": 22.3,
-   "attempts": 3.56,
-   "p3": 0.3272,
-   "made": 1.16,
-   "rungs": [
-    0.6282,
-    0.307,
-    0.1271,
-    0.0451,
-    0.0153,
-    0.0049
-   ],
-   "tipped": true,
-   "ladder": [
-    {
-     "n": 1,
-     "price": -195,
-     "model": 0.6282,
-     "book": 0.6326,
-     "edge": -0.0043
-    },
-    {
-     "n": 2,
-     "price": 228,
-     "model": 0.307,
-     "book": 0.2917,
-     "edge": 0.0152
-    },
-    {
-     "n": 3,
-     "price": 710,
-     "model": 0.1271,
-     "book": 0.1181,
-     "edge": 0.0089
-    },
-    {
-     "n": 4,
-     "price": 1900,
-     "model": 0.0451,
-     "book": 0.0478,
-     "edge": -0.0027
-    }
-   ],
-   "last5": [
-    {
-     "date": "2026-11-20",
-     "made": 0,
-     "att": 0
-    },
-    {
-     "date": "2026-11-22",
-     "made": 4,
-     "att": 6
-    },
-    {
-     "date": "2026-11-24",
-     "made": 2,
-     "att": 5
-    },
-    {
-     "date": "2026-11-28",
-     "made": 4,
-     "att": 10
-    },
-    {
-     "date": "2026-11-30",
-     "made": 0,
-     "att": 1
-    }
-   ]
-  },
-  {
-   "player": "Tre Johnson",
-   "player_id": "5238230",
-   "team": "WAS",
-   "opp": "MIA",
-   "home": false,
-   "game_id": "401910086",
-   "time_et": "5:30 PM",
-   "status": "active",
-   "minutes": 12.7,
-   "attempts": 3.28,
-   "p3": 0.3509,
-   "made": 1.15,
-   "rungs": [
-    0.6216,
-    0.302,
-    0.1248,
-    0.0444,
-    0.0152,
-    0.0049
-   ],
-   "tipped": true,
-   "line": {
-    "line": 1.5,
-    "over": 165,
-    "under": -220,
-    "model_over": 0.302,
-    "book_over": 0.3544,
-    "edge": -0.0524,
-    "book": "DraftKings"
-   },
-   "ladder": [
-    {
-     "n": 1,
-     "price": -257,
-     "model": 0.6216,
-     "book": 0.6889,
-     "edge": -0.0673
-    },
-    {
-     "n": 2,
-     "price": 166,
-     "model": 0.302,
-     "book": 0.3598,
-     "edge": -0.0578
-    },
-    {
-     "n": 3,
-     "price": 505,
-     "model": 0.1248,
-     "book": 0.1582,
-     "edge": -0.0333
-    },
-    {
-     "n": 4,
-     "price": 1300,
-     "model": 0.0444,
-     "book": 0.0684,
-     "edge": -0.0239
-    },
-    {
-     "n": 5,
-     "price": 2600,
-     "model": 0.0152,
-     "book": 0.0354,
-     "edge": -0.0203
-    }
-   ],
-   "last5": [
-    {
-     "date": "2026-11-20",
-     "made": 0,
-     "att": 1
-    },
-    {
-     "date": "2026-11-22",
-     "made": 3,
-     "att": 3
-    },
-    {
-     "date": "2026-11-24",
-     "made": 0,
-     "att": 2
-    },
-    {
-     "date": "2026-11-28",
-     "made": 1,
-     "att": 3
-    },
-    {
-     "date": "2026-11-30",
-     "made": 1,
-     "att": 5
-    }
-   ]
-  },
-  {
-   "player": "Tyrese Proctor",
-   "player_id": "5023693",
-   "team": "CLE",
-   "opp": "CHI",
-   "home": false,
-   "game_id": "401910087",
-   "time_et": "6:00 PM",
-   "status": "active",
-   "minutes": 18.4,
-   "attempts": 2.94,
-   "p3": 0.3697,
-   "made": 1.09,
-   "rungs": [
-    0.5982,
-    0.2813,
-    0.1131,
-    0.0394,
-    0.0133,
-    0.0042
-   ],
-   "tipped": false,
-   "last5": [
-    {
-     "date": "2026-11-20",
-     "made": 1,
-     "att": 3
-    },
-    {
-     "date": "2026-11-23",
-     "made": 0,
-     "att": 2
-    },
-    {
-     "date": "2026-11-25",
-     "made": 0,
-     "att": 2
-    },
-    {
-     "date": "2026-11-29",
-     "made": 1,
-     "att": 1
-    },
-    {
-     "date": "2026-12-01",
-     "made": 0,
-     "att": 2
-    }
-   ]
-  },
-  {
-   "player": "Donovan Clingan",
-   "player_id": "5105565",
-   "team": "POR",
-   "opp": "UTA",
-   "home": true,
-   "game_id": "401910089",
-   "time_et": "8:00 PM",
-   "status": "active",
-   "minutes": 30.1,
-   "attempts": 3.0,
-   "p3": 0.3378,
-   "made": 1.01,
-   "rungs": [
-    0.573,
-    0.2571,
-    0.0983,
-    0.0324,
-    0.0105,
-    0.0031
-   ],
-   "tipped": false,
-   "ladder": [
-    {
-     "n": 1,
-     "price": -195,
-     "model": 0.573,
-     "book": 0.6326,
-     "edge": -0.0595
-    },
-    {
-     "n": 2,
-     "price": 232,
-     "model": 0.2571,
-     "book": 0.2882,
-     "edge": -0.0311
-    },
-    {
-     "n": 3,
-     "price": 780,
-     "model": 0.0983,
-     "book": 0.1087,
-     "edge": -0.0105
-    },
-    {
-     "n": 4,
-     "price": 2100,
-     "model": 0.0324,
-     "book": 0.0435,
-     "edge": -0.0111
-    }
-   ],
-   "last5": [
-    {
-     "date": "2026-11-23",
-     "made": 1,
-     "att": 1
-    },
-    {
-     "date": "2026-11-25",
-     "made": 0,
-     "att": 0
-    },
-    {
-     "date": "2026-11-27",
-     "made": 1,
-     "att": 5
-    },
-    {
-     "date": "2026-11-29",
-     "made": 2,
-     "att": 3
-    },
-    {
-     "date": "2026-12-01",
-     "made": 0,
-     "att": 3
-    }
-   ]
-  },
-  {
-   "player": "Micah Potter",
-   "player_id": "4066399",
-   "team": "POR",
-   "opp": "UTA",
-   "home": true,
-   "game_id": "401910089",
-   "time_et": "8:00 PM",
-   "status": "active",
-   "minutes": 12.3,
-   "attempts": 2.62,
-   "p3": 0.3692,
-   "made": 0.97,
-   "rungs": [
-    0.5532,
-    0.2422,
-    0.0911,
-    0.0298,
-    0.0096,
-    0.0029
-   ],
-   "tipped": false,
-   "last5": [
-    {
-     "date": "2026-11-17",
-     "made": 0,
-     "att": 0
-    },
-    {
-     "date": "2026-11-23",
-     "made": 0,
-     "att": 0
-    },
-    {
-     "date": "2026-11-27",
-     "made": 2,
-     "att": 5
-    },
-    {
-     "date": "2026-11-29",
-     "made": 2,
-     "att": 3
-    },
-    {
-     "date": "2026-12-01",
-     "made": 0,
-     "att": 2
-    }
-   ]
-  },
-  {
-   "player": "Cam Thomas",
-   "player_id": "4432174",
-   "team": "UTA",
-   "opp": "POR",
-   "home": false,
-   "game_id": "401910089",
-   "time_et": "8:00 PM",
-   "status": "active",
-   "minutes": 16.0,
-   "attempts": 2.69,
-   "p3": 0.3529,
-   "made": 0.95,
-   "rungs": [
-    0.547,
-    0.2362,
-    0.0874,
-    0.028,
-    0.0089,
-    0.0026
-   ],
-   "tipped": false,
-   "last5": [
-    {
-     "date": "2026-03-12",
-     "made": 0,
-     "att": 1
-    },
-    {
-     "date": "2026-03-14",
-     "made": 0,
-     "att": 1
-    },
-    {
-     "date": "2026-03-19",
-     "made": 1,
-     "att": 3
-    },
-    {
-     "date": "2026-03-21",
-     "made": 0,
-     "att": 1
-    },
-    {
-     "date": "2026-12-01",
-     "made": 1,
-     "att": 3
-    }
-   ]
-  },
-  {
-   "player": "Jaylin Sellers",
-   "player_id": "4898010",
-   "team": "CHI",
-   "opp": "CLE",
-   "home": true,
-   "game_id": "401910087",
-   "time_et": "6:00 PM",
-   "status": "active",
-   "minutes": 13.0,
-   "attempts": 2.5,
-   "p3": 0.3739,
-   "made": 0.93,
-   "rungs": [
-    0.5401,
-    0.2318,
-    0.0856,
-    0.0276,
-    0.0089,
-    0.0026
-   ],
-   "tipped": false,
-   "last5": [
-    {
-     "date": "2026-10-30",
-     "made": 1,
-     "att": 2
-    },
-    {
-     "date": "2026-11-02",
-     "made": 0,
-     "att": 0
-    },
-    {
-     "date": "2026-11-04",
-     "made": 4,
-     "att": 7
-    },
-    {
-     "date": "2026-11-11",
-     "made": 1,
-     "att": 1
-    },
-    {
-     "date": "2026-11-23",
-     "made": 1,
-     "att": 2
-    }
-   ]
-  },
-  {
-   "player": "Chris Youngblood",
-   "player_id": "4706557",
-   "team": "POR",
-   "opp": "UTA",
-   "home": true,
-   "game_id": "401910089",
-   "time_et": "8:00 PM",
-   "status": "active",
-   "minutes": 11.8,
-   "attempts": 2.35,
-   "p3": 0.3679,
-   "made": 0.87,
-   "rungs": [
-    0.5116,
-    0.2093,
-    0.0739,
-    0.0228,
-    0.0071,
-    0.002
-   ],
-   "tipped": false,
-   "last5": [
-    {
-     "date": "2026-11-02",
-     "made": 1,
-     "att": 5
-    },
-    {
-     "date": "2026-11-04",
-     "made": 0,
-     "att": 0
-    },
-    {
-     "date": "2026-11-06",
-     "made": 2,
-     "att": 4
-    },
-    {
-     "date": "2026-11-07",
-     "made": 2,
-     "att": 6
-    },
-    {
-     "date": "2026-11-10",
-     "made": 2,
-     "att": 4
-    }
-   ]
-  },
-  {
-   "player": "Mario Hezonja",
-   "player_id": "2995706",
-   "team": "CLE",
-   "opp": "CHI",
-   "home": false,
-   "game_id": "401910087",
-   "time_et": "6:00 PM",
-   "status": "active",
-   "minutes": 14.3,
-   "attempts": 2.43,
-   "p3": 0.3594,
-   "made": 0.87,
-   "rungs": [
-    0.5154,
-    0.2117,
-    0.0749,
-    0.0231,
+    0.5283,
+    0.2191,
+    0.0773,
+    0.0236,
     0.0072,
     0.002
    ],
    "tipped": false,
    "last5": [
     {
-     "date": "2026-11-20",
-     "made": 2,
+     "date": "2026-11-22",
+     "made": 1,
      "att": 4
     },
     {
-     "date": "2026-11-23",
-     "made": 0,
-     "att": 1
+     "date": "2026-11-24",
+     "made": 1,
+     "att": 5
     },
     {
-     "date": "2026-11-25",
+     "date": "2026-11-27",
+     "made": 2,
+     "att": 5
+    },
+    {
+     "date": "2026-11-30",
+     "made": 0,
+     "att": 2
+    },
+    {
+     "date": "2026-12-02",
      "made": 0,
      "att": 0
-    },
-    {
-     "date": "2026-11-29",
-     "made": 1,
-     "att": 3
-    },
-    {
-     "date": "2026-12-01",
-     "made": 1,
-     "att": 3
     }
    ]
   },
   {
-   "player": "Thomas Bryant",
-   "player_id": "3934723",
-   "team": "CLE",
-   "opp": "CHI",
-   "home": false,
-   "game_id": "401910087",
-   "time_et": "6:00 PM",
+   "player": "Walter Clayton Jr.",
+   "player_id": "4896372",
+   "team": "DAL",
+   "opp": "SAS",
+   "home": true,
+   "game_id": "401909451",
+   "time_et": "7:30 PM",
    "status": "active",
-   "minutes": 13.9,
-   "attempts": 2.49,
-   "p3": 0.3467,
-   "made": 0.86,
+   "minutes": 15.4,
+   "attempts": 2.58,
+   "p3": 0.3469,
+   "made": 0.89,
    "rungs": [
-    0.5117,
-    0.2082,
-    0.0727,
-    0.0221,
-    0.0068,
-    0.0019
+    0.5255,
+    0.2186,
+    0.0779,
+    0.0241,
+    0.0075,
+    0.0021
    ],
    "tipped": false,
    "last5": [
     {
-     "date": "2026-11-20",
+     "date": "2026-11-22",
      "made": 2,
-     "att": 2
+     "att": 4
     },
     {
-     "date": "2026-11-23",
+     "date": "2026-11-24",
+     "made": 1,
+     "att": 3
+    },
+    {
+     "date": "2026-11-27",
+     "made": 1,
+     "att": 3
+    },
+    {
+     "date": "2026-11-30",
      "made": 0,
      "att": 1
     },
     {
-     "date": "2026-11-25",
-     "made": 1,
-     "att": 2
-    },
-    {
-     "date": "2026-11-29",
+     "date": "2026-12-02",
      "made": 0,
+     "att": 2
+    }
+   ]
+  },
+  {
+   "player": "Caleb Martin",
+   "player_id": "3138160",
+   "team": "DAL",
+   "opp": "SAS",
+   "home": true,
+   "game_id": "401909451",
+   "time_et": "7:30 PM",
+   "status": "day-to-day",
+   "minutes": 20.6,
+   "attempts": 2.37,
+   "p3": 0.3579,
+   "made": 0.85,
+   "rungs": [
+    0.5049,
+    0.2036,
+    0.0707,
+    0.0214,
+    0.0066,
+    0.0018
+   ],
+   "tipped": false,
+   "last5": [
+    {
+     "date": "2026-11-18",
+     "made": 2,
      "att": 4
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-11-21",
      "made": 0,
+     "att": 1
+    },
+    {
+     "date": "2026-11-22",
+     "made": 3,
+     "att": 5
+    },
+    {
+     "date": "2026-11-24",
+     "made": 3,
+     "att": 6
+    },
+    {
+     "date": "2026-11-27",
+     "made": 1,
      "att": 5
     }
    ]
   },
   {
-   "player": "Bub Carrington",
-   "player_id": "4845374",
-   "team": "WAS",
-   "opp": "MIA",
+   "player": "Keldon Johnson",
+   "player_id": "4395723",
+   "team": "SAS",
+   "opp": "DAL",
    "home": false,
-   "game_id": "401910086",
-   "time_et": "5:30 PM",
+   "game_id": "401909451",
+   "time_et": "7:30 PM",
    "status": "active",
-   "minutes": 11.0,
-   "attempts": 2.14,
-   "p3": 0.3784,
-   "made": 0.81,
+   "minutes": 20.8,
+   "attempts": 2.44,
+   "p3": 0.3446,
+   "made": 0.84,
    "rungs": [
-    0.4868,
-    0.1917,
-    0.0655,
-    0.0197,
-    0.0061,
+    0.5032,
+    0.2016,
+    0.0693,
+    0.0208,
+    0.0063,
     0.0017
    ],
-   "tipped": true,
+   "tipped": false,
    "last5": [
     {
-     "date": "2026-11-16",
+     "date": "2026-11-25",
      "made": 0,
-     "att": 0
+     "att": 2
     },
     {
-     "date": "2026-11-20",
+     "date": "2026-11-27",
+     "made": 1,
+     "att": 6
+    },
+    {
+     "date": "2026-11-29",
      "made": 1,
      "att": 2
     },
     {
-     "date": "2026-11-22",
+     "date": "2026-11-30",
+     "made": 2,
+     "att": 3
+    },
+    {
+     "date": "2026-12-02",
      "made": 0,
      "att": 0
-    },
-    {
-     "date": "2026-11-24",
-     "made": 0,
-     "att": 1
-    },
-    {
-     "date": "2026-11-28",
-     "made": 0,
-     "att": 2
     }
    ]
   },
   {
-   "player": "Jayson Kent",
-   "player_id": "4703889",
-   "team": "POR",
-   "opp": "UTA",
-   "home": true,
-   "game_id": "401910089",
-   "time_et": "8:00 PM",
+   "player": "Caleb Love",
+   "player_id": "4433144",
+   "team": "PHI",
+   "opp": "ATL",
+   "home": false,
+   "game_id": "401909450",
+   "time_et": "5:00 PM",
    "status": "active",
-   "minutes": 12.0,
-   "attempts": 2.14,
-   "p3": 0.3632,
+   "minutes": 8.3,
+   "attempts": 2.25,
+   "p3": 0.3459,
    "made": 0.78,
    "rungs": [
-    0.4737,
-    0.1816,
-    0.0603,
-    0.0176,
-    0.0053,
+    0.4745,
+    0.1811,
+    0.0596,
+    0.0172,
+    0.0051,
     0.0014
    ],
    "tipped": false,
    "last5": [
     {
-     "date": "2026-11-19",
-     "made": 0,
-     "att": 2
-    },
-    {
-     "date": "2026-11-21",
+     "date": "2026-10-24",
      "made": 0,
      "att": 0
     },
     {
-     "date": "2026-11-23",
-     "made": 3,
-     "att": 5
+     "date": "2026-11-12",
+     "made": 0,
+     "att": 0
     },
     {
-     "date": "2026-11-25",
-     "made": 0,
+     "date": "2026-11-18",
+     "made": 1,
      "att": 2
     },
     {
-     "date": "2026-11-27",
-     "made": 1,
+     "date": "2026-11-28",
+     "made": 0,
      "att": 5
+    },
+    {
+     "date": "2026-12-02",
+     "made": 0,
+     "att": 2
     }
    ]
   },
   {
-   "player": "Tim Hardaway Jr.",
-   "player_id": "2528210",
-   "team": "MIA",
-   "opp": "WAS",
-   "home": true,
-   "game_id": "401910086",
-   "time_et": "5:30 PM",
+   "player": "Harrison Barnes",
+   "player_id": "6578",
+   "team": "SAS",
+   "opp": "DAL",
+   "home": false,
+   "game_id": "401909451",
+   "time_et": "7:30 PM",
    "status": "active",
-   "minutes": 9.4,
-   "attempts": 2.1,
-   "p3": 0.3721,
+   "minutes": 11.8,
+   "attempts": 2.05,
+   "p3": 0.3832,
    "made": 0.78,
    "rungs": [
-    0.474,
-    0.1824,
-    0.0609,
-    0.0179,
-    0.0054,
+    0.4751,
+    0.1835,
+    0.0616,
+    0.0182,
+    0.0056,
     0.0015
    ],
-   "tipped": true,
+   "tipped": false,
    "last5": [
     {
-     "date": "2026-11-05",
-     "made": 0,
-     "att": 3
-    },
-    {
-     "date": "2026-11-08",
-     "made": 0,
+     "date": "2026-11-25",
+     "made": 1,
      "att": 1
     },
     {
-     "date": "2026-11-13",
-     "made": 0,
-     "att": 2
-    },
-    {
      "date": "2026-11-27",
-     "made": 1,
-     "att": 3
+     "made": 0,
+     "att": 0
     },
     {
      "date": "2026-11-29",
-     "made": 0,
+     "made": 2,
      "att": 2
+    },
+    {
+     "date": "2026-11-30",
+     "made": 1,
+     "att": 1
+    },
+    {
+     "date": "2026-12-02",
+     "made": 0,
+     "att": 1
     }
    ]
   },
   {
-   "player": "Noa Essengue",
-   "player_id": "5242496",
-   "team": "CHI",
-   "opp": "CLE",
-   "home": true,
-   "game_id": "401910087",
-   "time_et": "6:00 PM",
+   "player": "Jabari Walker",
+   "player_id": "4432446",
+   "team": "PHI",
+   "opp": "ATL",
+   "home": false,
+   "game_id": "401909450",
+   "time_et": "5:00 PM",
    "status": "active",
-   "minutes": 14.7,
-   "attempts": 2.18,
-   "p3": 0.353,
+   "minutes": 19.5,
+   "attempts": 2.31,
+   "p3": 0.3331,
    "made": 0.77,
    "rungs": [
-    0.4705,
-    0.1789,
-    0.0588,
-    0.017,
-    0.0051,
+    0.4716,
+    0.1784,
+    0.058,
+    0.0165,
+    0.0048,
     0.0013
    ],
    "tipped": false,
    "last5": [
     {
-     "date": "2026-11-22",
-     "made": 1,
-     "att": 2
-    },
-    {
-     "date": "2026-11-23",
-     "made": 1,
-     "att": 1
-    },
-    {
      "date": "2026-11-25",
      "made": 1,
      "att": 1
     },
     {
-     "date": "2026-11-28",
-     "made": 0,
-     "att": 2
-    },
-    {
-     "date": "2026-12-01",
-     "made": 2,
-     "att": 3
-    }
-   ]
-  },
-  {
-   "player": "Josh Okogie",
-   "player_id": "4065663",
-   "team": "UTA",
-   "opp": "POR",
-   "home": false,
-   "game_id": "401910089",
-   "time_et": "8:00 PM",
-   "status": "active",
-   "minutes": 15.7,
-   "attempts": 2.11,
-   "p3": 0.3532,
-   "made": 0.74,
-   "rungs": [
-    0.458,
-    0.1704,
-    0.0549,
-    0.0156,
-    0.0046,
-    0.0012
-   ],
-   "tipped": false,
-   "ladder": [
-    {
-     "n": 1,
-     "price": -190,
-     "model": 0.458,
-     "book": 0.627,
-     "edge": -0.1689
-    },
-    {
-     "n": 2,
-     "price": 232,
-     "model": 0.1704,
-     "book": 0.2882,
-     "edge": -0.1179
-    },
-    {
-     "n": 3,
-     "price": 740,
-     "model": 0.0549,
-     "book": 0.1139,
-     "edge": -0.059
-    },
-    {
-     "n": 4,
-     "price": 2000,
-     "model": 0.0156,
-     "book": 0.0456,
-     "edge": -0.03
-    }
-   ],
-   "last5": [
-    {
-     "date": "2026-11-22",
-     "made": 0,
-     "att": 2
-    },
-    {
-     "date": "2026-11-23",
-     "made": 0,
-     "att": 3
-    },
-    {
      "date": "2026-11-27",
-     "made": 0,
-     "att": 2
-    },
-    {
-     "date": "2026-11-29",
      "made": 1,
-     "att": 2
-    },
-    {
-     "date": "2026-12-01",
-     "made": 1,
-     "att": 2
-    }
-   ]
-  },
-  {
-   "player": "Khris Middleton",
-   "player_id": "6609",
-   "team": "WAS",
-   "opp": "MIA",
-   "home": false,
-   "game_id": "401910086",
-   "time_et": "5:30 PM",
-   "status": "active",
-   "minutes": 13.9,
-   "attempts": 2.01,
-   "p3": 0.3653,
-   "made": 0.74,
-   "rungs": [
-    0.4532,
-    0.1678,
-    0.054,
-    0.0154,
-    0.0045,
-    0.0012
-   ],
-   "tipped": true,
-   "last5": [
-    {
-     "date": "2026-11-20",
-     "made": 0,
-     "att": 1
-    },
-    {
-     "date": "2026-11-22",
-     "made": 2,
      "att": 3
-    },
-    {
-     "date": "2026-11-24",
-     "made": 0,
-     "att": 1
     },
     {
      "date": "2026-11-28",
      "made": 0,
+     "att": 3
+    },
+    {
+     "date": "2026-12-01",
+     "made": 0,
      "att": 1
     },
     {
-     "date": "2026-11-30",
-     "made": 2,
-     "att": 2
+     "date": "2026-12-02",
+     "made": 0,
+     "att": 4
     }
    ]
   },
   {
-   "player": "Simone Fontecchio",
-   "player_id": "3899664",
-   "team": "MIA",
-   "opp": "WAS",
+   "player": "Jalen Wilson",
+   "player_id": "4431714",
+   "team": "ATL",
+   "opp": "PHI",
    "home": true,
-   "game_id": "401910086",
-   "time_et": "5:30 PM",
+   "game_id": "401909450",
+   "time_et": "5:00 PM",
    "status": "active",
-   "minutes": 9.6,
-   "attempts": 1.92,
-   "p3": 0.3724,
-   "made": 0.72,
+   "minutes": 22.6,
+   "attempts": 2.17,
+   "p3": 0.3538,
+   "made": 0.77,
    "rungs": [
-    0.4433,
-    0.1617,
-    0.0515,
-    0.0145,
-    0.0043,
-    0.0011
-   ],
-   "tipped": true,
-   "last5": [
-    {
-     "date": "2026-11-14",
-     "made": 1,
-     "att": 2
-    },
-    {
-     "date": "2026-11-16",
-     "made": 2,
-     "att": 8
-    },
-    {
-     "date": "2026-11-18",
-     "made": 2,
-     "att": 2
-    },
-    {
-     "date": "2026-11-22",
-     "made": 1,
-     "att": 3
-    },
-    {
-     "date": "2026-11-25",
-     "made": 0,
-     "att": 2
-    }
-   ]
-  },
-  {
-   "player": "Anthony Davis",
-   "player_id": "6583",
-   "team": "WAS",
-   "opp": "MIA",
-   "home": false,
-   "game_id": "401910086",
-   "time_et": "5:30 PM",
-   "status": "active",
-   "minutes": 33.1,
-   "attempts": 2.25,
-   "p3": 0.3145,
-   "made": 0.71,
-   "rungs": [
-    0.4427,
-    0.1581,
-    0.0486,
-    0.0131,
-    0.0037,
-    0.0009
-   ],
-   "tipped": true,
-   "ladder": [
-    {
-     "n": 1,
-     "price": -130,
-     "model": 0.4427,
-     "book": 0.5409,
-     "edge": -0.0982
-    },
-    {
-     "n": 2,
-     "price": 370,
-     "model": 0.1581,
-     "book": 0.2036,
-     "edge": -0.0455
-    },
-    {
-     "n": 3,
-     "price": 1280,
-     "model": 0.0486,
-     "book": 0.0693,
-     "edge": -0.0207
-    }
-   ],
-   "last5": [
-    {
-     "date": "2026-11-18",
-     "made": 2,
-     "att": 3
-    },
-    {
-     "date": "2026-11-20",
-     "made": 0,
-     "att": 0
-    },
-    {
-     "date": "2026-11-22",
-     "made": 2,
-     "att": 5
-    },
-    {
-     "date": "2026-11-24",
-     "made": 1,
-     "att": 3
-    },
-    {
-     "date": "2026-11-30",
-     "made": 0,
-     "att": 2
-    }
-   ]
-  },
-  {
-   "player": "Jusuf Nurkic",
-   "player_id": "3102530",
-   "team": "UTA",
-   "opp": "POR",
-   "home": false,
-   "game_id": "401910089",
-   "time_et": "8:00 PM",
-   "status": "active",
-   "minutes": 24.6,
-   "attempts": 2.02,
-   "p3": 0.3326,
-   "made": 0.67,
-   "rungs": [
-    0.4243,
-    0.1475,
-    0.0445,
-    0.0118,
-    0.0033,
-    0.0008
+    0.4693,
+    0.1779,
+    0.0583,
+    0.0168,
+    0.005,
+    0.0013
    ],
    "tipped": false,
-   "ladder": [
-    {
-     "n": 1,
-     "price": -199,
-     "model": 0.4243,
-     "book": 0.6369,
-     "edge": -0.2126
-    },
-    {
-     "n": 2,
-     "price": 190,
-     "model": 0.1475,
-     "book": 0.33,
-     "edge": -0.1825
-    },
-    {
-     "n": 3,
-     "price": 522,
-     "model": 0.0445,
-     "book": 0.1538,
-     "edge": -0.1094
-    },
-    {
-     "n": 4,
-     "price": 1180,
-     "model": 0.0118,
-     "book": 0.0748,
-     "edge": -0.0629
-    },
-    {
-     "n": 5,
-     "price": 2300,
-     "model": 0.0033,
-     "book": 0.0399,
-     "edge": -0.0365
-    }
-   ],
    "last5": [
     {
-     "date": "2026-02-09",
-     "made": 1,
-     "att": 2
-    },
-    {
-     "date": "2026-02-11",
-     "made": 0,
-     "att": 1
-    },
-    {
-     "date": "2026-11-27",
-     "made": 1,
-     "att": 1
-    },
-    {
-     "date": "2026-11-29",
+     "date": "2026-04-05",
      "made": 2,
      "att": 4
     },
     {
-     "date": "2026-12-01",
-     "made": 1,
+     "date": "2026-04-07",
+     "made": 0,
      "att": 2
+    },
+    {
+     "date": "2026-04-09",
+     "made": 2,
+     "att": 7
+    },
+    {
+     "date": "2026-04-10",
+     "made": 1,
+     "att": 1
+    },
+    {
+     "date": "2026-04-12",
+     "made": 0,
+     "att": 0
     }
    ]
   },
   {
-   "player": "Tre Jones",
-   "player_id": "4395626",
-   "team": "CHI",
-   "opp": "CLE",
+   "player": "Dyson Daniels",
+   "player_id": "4869342",
+   "team": "ATL",
+   "opp": "PHI",
    "home": true,
-   "game_id": "401910087",
-   "time_et": "6:00 PM",
+   "game_id": "401909450",
+   "time_et": "5:00 PM",
    "status": "active",
-   "minutes": 22.4,
-   "attempts": 1.91,
-   "p3": 0.3343,
-   "made": 0.64,
+   "minutes": 33.1,
+   "attempts": 2.15,
+   "p3": 0.3106,
+   "made": 0.67,
    "rungs": [
-    0.4079,
-    0.1376,
-    0.0404,
-    0.0105,
-    0.0029,
+    0.4241,
+    0.1461,
+    0.0433,
+    0.0113,
+    0.0031,
     0.0007
    ],
    "tipped": false,
+   "line": {
+    "line": 0.5,
+    "over": 137,
+    "under": -182,
+    "model_over": 0.4241,
+    "book_over": 0.3953,
+    "edge": 0.0288,
+    "book": "DraftKings"
+   },
    "ladder": [
     {
      "n": 1,
-     "price": 146,
-     "model": 0.4079,
-     "book": 0.389,
-     "edge": 0.0189
+     "price": 138,
+     "model": 0.4241,
+     "book": 0.4021,
+     "edge": 0.0221
     },
     {
      "n": 2,
-     "price": 750,
-     "model": 0.1376,
-     "book": 0.1126,
-     "edge": 0.025
-    },
-    {
-     "n": 3,
-     "price": 2500,
-     "model": 0.0404,
-     "book": 0.0368,
-     "edge": 0.0036
+     "price": 770,
+     "model": 0.1461,
+     "book": 0.11,
+     "edge": 0.0361
     }
    ],
    "last5": [
     {
      "date": "2026-11-22",
      "made": 0,
-     "att": 0
+     "att": 3
     },
     {
-     "date": "2026-11-23",
+     "date": "2026-11-27",
      "made": 1,
-     "att": 5
+     "att": 2
     },
     {
-     "date": "2026-11-25",
-     "made": 0,
-     "att": 0
+     "date": "2026-11-29",
+     "made": 4,
+     "att": 4
     },
     {
-     "date": "2026-11-28",
+     "date": "2026-12-01",
      "made": 0,
      "att": 1
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "made": 0,
      "att": 3
     }
    ]
   },
   {
-   "player": "Kyle Filipowski",
-   "player_id": "4684793",
-   "team": "UTA",
-   "opp": "POR",
-   "home": false,
-   "game_id": "401910089",
-   "time_et": "8:00 PM",
+   "player": "Jock Landale",
+   "player_id": "3146557",
+   "team": "ATL",
+   "opp": "PHI",
+   "home": true,
+   "game_id": "401909450",
+   "time_et": "5:00 PM",
    "status": "active",
-   "minutes": 13.1,
-   "attempts": 1.81,
-   "p3": 0.3402,
+   "minutes": 16.1,
+   "attempts": 1.88,
+   "p3": 0.3469,
+   "made": 0.65,
+   "rungs": [
+    0.4144,
+    0.142,
+    0.0424,
+    0.0112,
+    0.0032,
+    0.0008
+   ],
+   "tipped": false,
+   "last5": [
+    {
+     "date": "2026-10-28",
+     "made": 0,
+     "att": 2
+    },
+    {
+     "date": "2026-10-29",
+     "made": 2,
+     "att": 4
+    },
+    {
+     "date": "2026-10-31",
+     "made": 0,
+     "att": 0
+    },
+    {
+     "date": "2026-11-09",
+     "made": 1,
+     "att": 1
+    },
+    {
+     "date": "2026-11-13",
+     "made": 1,
+     "att": 4
+    }
+   ]
+  },
+  {
+   "player": "Santi Aldama",
+   "player_id": "4593125",
+   "team": "DAL",
+   "opp": "SAS",
+   "home": true,
+   "game_id": "401909451",
+   "time_et": "7:30 PM",
+   "status": "active",
+   "minutes": 9.0,
+   "attempts": 1.69,
+   "p3": 0.3596,
    "made": 0.61,
    "rungs": [
-    0.3948,
-    0.1302,
-    0.0376,
+    0.3898,
+    0.1282,
+    0.0371,
     0.0096,
     0.0027,
     0.0006
@@ -4660,351 +2930,210 @@
    "last5": [
     {
      "date": "2026-11-22",
-     "made": 0,
-     "att": 3
-    },
-    {
-     "date": "2026-11-23",
      "made": 1,
      "att": 3
-    },
-    {
-     "date": "2026-11-27",
-     "made": 0,
-     "att": 2
-    },
-    {
-     "date": "2026-11-29",
-     "made": 0,
-     "att": 2
-    },
-    {
-     "date": "2026-12-01",
-     "made": 1,
-     "att": 4
-    }
-   ]
-  },
-  {
-   "player": "Branden Carlson",
-   "player_id": "4592435",
-   "team": "POR",
-   "opp": "UTA",
-   "home": true,
-   "game_id": "401910089",
-   "time_et": "8:00 PM",
-   "status": "active",
-   "minutes": 10.5,
-   "attempts": 1.63,
-   "p3": 0.3536,
-   "made": 0.58,
-   "rungs": [
-    0.374,
-    0.1192,
-    0.0335,
-    0.0084,
-    0.0023,
-    0.0006
-   ],
-   "tipped": false,
-   "last5": [
-    {
-     "date": "2026-11-21",
-     "made": 0,
-     "att": 0
-    },
-    {
-     "date": "2026-11-23",
-     "made": 0,
-     "att": 2
-    },
-    {
-     "date": "2026-11-27",
-     "made": 0,
-     "att": 1
-    },
-    {
-     "date": "2026-11-29",
-     "made": 0,
-     "att": 1
-    },
-    {
-     "date": "2026-12-01",
-     "made": 0,
-     "att": 1
-    }
-   ]
-  },
-  {
-   "player": "Myron Gardner",
-   "player_id": "4431772",
-   "team": "MIA",
-   "opp": "WAS",
-   "home": true,
-   "game_id": "401910086",
-   "time_et": "5:30 PM",
-   "status": "active",
-   "minutes": 8.5,
-   "attempts": 1.61,
-   "p3": 0.3612,
-   "made": 0.58,
-   "rungs": [
-    0.3758,
-    0.1206,
-    0.0342,
-    0.0087,
-    0.0024,
-    0.0006
-   ],
-   "tipped": true,
-   "last5": [
-    {
-     "date": "2026-11-22",
-     "made": 0,
-     "att": 3
-    },
-    {
-     "date": "2026-11-25",
-     "made": 0,
-     "att": 0
-    },
-    {
-     "date": "2026-11-27",
-     "made": 1,
-     "att": 1
-    },
-    {
-     "date": "2026-11-29",
-     "made": 1,
-     "att": 1
-    },
-    {
-     "date": "2026-12-01",
-     "made": 0,
-     "att": 2
-    }
-   ]
-  },
-  {
-   "player": "Nikola Jovic",
-   "player_id": "4997528",
-   "team": "MIA",
-   "opp": "WAS",
-   "home": true,
-   "game_id": "401910086",
-   "time_et": "5:30 PM",
-   "status": "active",
-   "minutes": 10.0,
-   "attempts": 1.66,
-   "p3": 0.3477,
-   "made": 0.58,
-   "rungs": [
-    0.3755,
-    0.1197,
-    0.0336,
-    0.0084,
-    0.0023,
-    0.0005
-   ],
-   "tipped": true,
-   "last5": [
-    {
-     "date": "2026-11-05",
-     "made": 0,
-     "att": 2
-    },
-    {
-     "date": "2026-11-14",
-     "made": 0,
-     "att": 1
-    },
-    {
-     "date": "2026-11-18",
-     "made": 1,
-     "att": 3
-    },
-    {
-     "date": "2026-11-22",
-     "made": 3,
-     "att": 6
-    },
-    {
-     "date": "2026-12-01",
-     "made": 0,
-     "att": 0
-    }
-   ]
-  },
-  {
-   "player": "Riley Minix",
-   "player_id": "5177362",
-   "team": "CLE",
-   "opp": "CHI",
-   "home": false,
-   "game_id": "401910087",
-   "time_et": "6:00 PM",
-   "status": "active",
-   "minutes": 12.1,
-   "attempts": 1.62,
-   "p3": 0.3575,
-   "made": 0.58,
-   "rungs": [
-    0.3754,
-    0.1202,
-    0.0339,
-    0.0086,
-    0.0024,
-    0.0006
-   ],
-   "tipped": false,
-   "last5": [
-    {
-     "date": "2026-04-12",
-     "made": 1,
-     "att": 5
-    },
-    {
-     "date": "2026-10-31",
-     "made": 0,
-     "att": 2
-    },
-    {
-     "date": "2026-11-07",
-     "made": 2,
-     "att": 3
-    },
-    {
-     "date": "2026-11-09",
-     "made": 0,
-     "att": 3
-    },
-    {
-     "date": "2026-11-14",
-     "made": 0,
-     "att": 3
-    }
-   ]
-  },
-  {
-   "player": "Will Riley",
-   "player_id": "5144126",
-   "team": "WAS",
-   "opp": "MIA",
-   "home": false,
-   "game_id": "401910086",
-   "time_et": "5:30 PM",
-   "status": "active",
-   "minutes": 11.3,
-   "attempts": 1.6,
-   "p3": 0.3372,
-   "made": 0.54,
-   "rungs": [
-    0.3539,
-    0.1075,
-    0.0288,
-    0.0069,
-    0.0018,
-    0.0004
-   ],
-   "tipped": true,
-   "last5": [
-    {
-     "date": "2026-11-20",
-     "made": 0,
-     "att": 0
-    },
-    {
-     "date": "2026-11-22",
-     "made": 0,
-     "att": 1
     },
     {
      "date": "2026-11-24",
      "made": 1,
-     "att": 1
-    },
-    {
-     "date": "2026-11-28",
-     "made": 0,
      "att": 2
-    },
-    {
-     "date": "2026-11-30",
-     "made": 0,
-     "att": 1
-    }
-   ]
-  },
-  {
-   "player": "Giannis Antetokounmpo",
-   "player_id": "3032977",
-   "team": "MIA",
-   "opp": "WAS",
-   "home": true,
-   "game_id": "401910086",
-   "time_et": "5:30 PM",
-   "status": "active",
-   "minutes": 30.7,
-   "attempts": 1.73,
-   "p3": 0.2843,
-   "made": 0.49,
-   "rungs": [
-    0.331,
-    0.0934,
-    0.023,
-    0.0051,
-    0.0012,
-    0.0003
-   ],
-   "tipped": true,
-   "ladder": [
-    {
-     "n": 1,
-     "price": 117,
-     "model": 0.331,
-     "book": 0.441,
-     "edge": -0.1099
-    },
-    {
-     "n": 2,
-     "price": 597,
-     "model": 0.0934,
-     "book": 0.1373,
-     "edge": -0.0439
-    },
-    {
-     "n": 3,
-     "price": 2000,
-     "model": 0.023,
-     "book": 0.0456,
-     "edge": -0.0226
-    }
-   ],
-   "last5": [
-    {
-     "date": "2026-11-18",
-     "made": 0,
-     "att": 1
-    },
-    {
-     "date": "2026-11-25",
-     "made": 0,
-     "att": 1
     },
     {
      "date": "2026-11-27",
      "made": 0,
+     "att": 0
+    },
+    {
+     "date": "2026-11-30",
+     "made": 1,
      "att": 4
     },
     {
-     "date": "2026-11-29",
+     "date": "2026-12-02",
+     "made": 0,
+     "att": 0
+    }
+   ]
+  },
+  {
+   "player": "Labaron Philon Jr.",
+   "player_id": "4873090",
+   "team": "PHI",
+   "opp": "ATL",
+   "home": false,
+   "game_id": "401909450",
+   "time_et": "5:00 PM",
+   "status": "active",
+   "minutes": 12.5,
+   "attempts": 1.64,
+   "p3": 0.3524,
+   "made": 0.58,
+   "rungs": [
+    0.3754,
+    0.1197,
+    0.0336,
+    0.0085,
+    0.0023,
+    0.0005
+   ],
+   "tipped": false,
+   "last5": [
+    {
+     "date": "2026-11-23",
      "made": 0,
      "att": 0
     },
     {
-     "date": "2026-12-01",
-     "made": 2,
+     "date": "2026-11-27",
+     "made": 1,
      "att": 2
+    },
+    {
+     "date": "2026-11-28",
+     "made": 0,
+     "att": 4
+    },
+    {
+     "date": "2026-12-01",
+     "made": 0,
+     "att": 1
+    },
+    {
+     "date": "2026-12-02",
+     "made": 0,
+     "att": 0
+    }
+   ]
+  },
+  {
+   "player": "Kingston Flemings",
+   "player_id": "5149077",
+   "team": "ATL",
+   "opp": "PHI",
+   "home": true,
+   "game_id": "401909450",
+   "time_et": "5:00 PM",
+   "status": "active",
+   "minutes": 24.4,
+   "attempts": 1.67,
+   "p3": 0.3392,
+   "made": 0.57,
+   "rungs": [
+    0.3691,
+    0.1156,
+    0.0318,
+    0.0078,
+    0.0021,
+    0.0005
+   ],
+   "tipped": false,
+   "line": {
+    "line": 0.5,
+    "over": -101,
+    "under": -131,
+    "model_over": 0.3691,
+    "book_over": 0.4698,
+    "edge": -0.1007,
+    "book": "DraftKings"
+   },
+   "ladder": [
+    {
+     "n": 1,
+     "price": -101,
+     "model": 0.3691,
+     "book": 0.4808,
+     "edge": -0.1117
+    },
+    {
+     "n": 2,
+     "price": 509,
+     "model": 0.1156,
+     "book": 0.1571,
+     "edge": -0.0415
+    },
+    {
+     "n": 3,
+     "price": 1640,
+     "model": 0.0318,
+     "book": 0.055,
+     "edge": -0.0232
+    }
+   ],
+   "last5": [
+    {
+     "date": "2026-11-22",
+     "made": 1,
+     "att": 4
+    },
+    {
+     "date": "2026-11-27",
+     "made": 0,
+     "att": 0
+    },
+    {
+     "date": "2026-11-29",
+     "made": 0,
+     "att": 2
+    },
+    {
+     "date": "2026-12-01",
+     "made": 0,
+     "att": 2
+    },
+    {
+     "date": "2026-12-02",
+     "made": 0,
+     "att": 0
+    }
+   ]
+  },
+  {
+   "player": "Zuby Ejiofor",
+   "player_id": "5106262",
+   "team": "ATL",
+   "opp": "PHI",
+   "home": true,
+   "game_id": "401909450",
+   "time_et": "5:00 PM",
+   "status": "active",
+   "minutes": 15.3,
+   "attempts": 1.6,
+   "p3": 0.3413,
+   "made": 0.55,
+   "rungs": [
+    0.3583,
+    0.1099,
+    0.0297,
+    0.0072,
+    0.0019,
+    0.0004
+   ],
+   "tipped": false,
+   "last5": [
+    {
+     "date": "2026-11-22",
+     "made": 0,
+     "att": 4
+    },
+    {
+     "date": "2026-11-27",
+     "made": 1,
+     "att": 3
+    },
+    {
+     "date": "2026-11-29",
+     "made": 1,
+     "att": 2
+    },
+    {
+     "date": "2026-12-01",
+     "made": 0,
+     "att": 1
+    },
+    {
+     "date": "2026-12-02",
+     "made": 0,
+     "att": 0
     }
    ]
   }
