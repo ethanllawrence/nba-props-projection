@@ -5728,11 +5728,130 @@
       ],
       "checked_at": "2026-12-04T00:45:33Z",
       "result": "win"
+    },
+    {
+      "date": "2026-12-04",
+      "method": "night",
+      "picked_at": "2026-12-04T03:44:37Z",
+      "missing_games": [],
+      "candidates": 5,
+      "legs": [
+        {
+          "player": "LeBron James",
+          "player_id": "1966",
+          "game_id": "401909450",
+          "team": "PHI",
+          "opp": "ATL",
+          "home": false,
+          "time_et": "5:00 PM",
+          "stat": "pra",
+          "side": "over",
+          "line": 32.5,
+          "line_type": "main",
+          "book_line": 32.5,
+          "proj": 33.5,
+          "prob": 0.501,
+          "book_prob": 0.528,
+          "gap": -0.027,
+          "odds": -123,
+          "book": "DraftKings",
+          "blowout_risk": "low",
+          "minutes_confidence": "high",
+          "green": 0.0306,
+          "tier": 2,
+          "reasoning": "Model projects 33.5 PRA, 3% over the book's 32.5 line; this leg is 32.5 at -123 (book 53%, model 50%). Projected for 34.1 minutes; PHI -1.5 spread.",
+          "actual": 36,
+          "hit": true
+        },
+        {
+          "player": "Victor Wembanyama",
+          "player_id": "5104157",
+          "game_id": "401909451",
+          "team": "SAS",
+          "opp": "DAL",
+          "home": false,
+          "time_et": "7:30 PM",
+          "stat": "pra",
+          "side": "over",
+          "line": 39.5,
+          "line_type": "alt",
+          "book_line": 46.5,
+          "proj": 47.6,
+          "prob": 0.722,
+          "book_prob": 0.74,
+          "gap": -0.018,
+          "odds": -341,
+          "book": "DraftKings",
+          "blowout_risk": "medium",
+          "minutes_confidence": "high",
+          "green": 0.0231,
+          "tier": 2,
+          "reasoning": "Model projects 47.6 PRA, 2% over the book's 46.5 line; this leg is 39.5 at -341 (book 74%, model 72%). Projected for 33.1 minutes; SAS -8.5 spread.",
+          "actual": 48,
+          "hit": true
+        }
+      ],
+      "combined_odds": 134,
+      "status": "win",
+      "checked_at": "2026-12-04T22:56:41Z",
+      "morning_repick": true,
+      "night": {
+        "combined_odds": 130,
+        "picked_at": "2026-12-04T03:44:37Z",
+        "legs": [
+          {
+            "player": "Victor Wembanyama",
+            "stat": "pra",
+            "line": 44.5,
+            "odds": -155
+          },
+          {
+            "player": "LeBron James",
+            "stat": "pra",
+            "line": 29.5,
+            "odds": -250
+          }
+        ]
+      },
+      "morning_checked": "2026-12-04T21:22:46Z",
+      "changes": [
+        {
+          "out": {
+            "player": "Victor Wembanyama",
+            "stat": "pra",
+            "line": 44.5,
+            "odds": -155
+          },
+          "why": "re-picked from the morning board",
+          "in": {
+            "player": "LeBron James",
+            "stat": "pra",
+            "line": 32.5,
+            "odds": -123
+          }
+        },
+        {
+          "out": {
+            "player": "LeBron James",
+            "stat": "pra",
+            "line": 29.5,
+            "odds": -250
+          },
+          "why": "re-picked from the morning board",
+          "in": {
+            "player": "Victor Wembanyama",
+            "stat": "pra",
+            "line": 39.5,
+            "odds": -341
+          }
+        }
+      ],
+      "result": "win"
     }
   ],
   "early": {},
   "note": "3 PRA overs (2 if no 3-leg parlay fits) from the greenest stars on the board (book PRA line 30.5+, our projection furthest over it), one per game, at about +100 to +300 real odds. First picked the evening before, refreshed by each run, then re-picked from the full morning board and locked. Graded the next morning. It's for fun: expect the book's cut over time.",
-  "generated_at": "2026-12-05T03:15:51Z",
+  "generated_at": "2026-12-05T11:21:25Z",
   "early_history": [
     {
       "date": "2026-10-20",
@@ -5969,123 +6088,9 @@
     }
   ],
   "today": {
-    "date": "2026-12-04",
-    "method": "night",
-    "picked_at": "2026-12-04T03:44:37Z",
-    "missing_games": [],
-    "candidates": 5,
-    "legs": [
-      {
-        "player": "LeBron James",
-        "player_id": "1966",
-        "game_id": "401909450",
-        "team": "PHI",
-        "opp": "ATL",
-        "home": false,
-        "time_et": "5:00 PM",
-        "stat": "pra",
-        "side": "over",
-        "line": 32.5,
-        "line_type": "main",
-        "book_line": 32.5,
-        "proj": 33.5,
-        "prob": 0.501,
-        "book_prob": 0.528,
-        "gap": -0.027,
-        "odds": -123,
-        "book": "DraftKings",
-        "blowout_risk": "low",
-        "minutes_confidence": "high",
-        "green": 0.0306,
-        "tier": 2,
-        "reasoning": "Model projects 33.5 PRA, 3% over the book's 32.5 line; this leg is 32.5 at -123 (book 53%, model 50%). Projected for 34.1 minutes; PHI -1.5 spread."
-      },
-      {
-        "player": "Victor Wembanyama",
-        "player_id": "5104157",
-        "game_id": "401909451",
-        "team": "SAS",
-        "opp": "DAL",
-        "home": false,
-        "time_et": "7:30 PM",
-        "stat": "pra",
-        "side": "over",
-        "line": 39.5,
-        "line_type": "alt",
-        "book_line": 46.5,
-        "proj": 47.6,
-        "prob": 0.722,
-        "book_prob": 0.74,
-        "gap": -0.018,
-        "odds": -341,
-        "book": "DraftKings",
-        "blowout_risk": "medium",
-        "minutes_confidence": "high",
-        "green": 0.0231,
-        "tier": 2,
-        "reasoning": "Model projects 47.6 PRA, 2% over the book's 46.5 line; this leg is 39.5 at -341 (book 74%, model 72%). Projected for 33.1 minutes; SAS -8.5 spread."
-      }
-    ],
-    "combined_odds": 134,
-    "status": "pending",
-    "checked_at": "2026-12-04T22:56:41Z",
-    "morning_repick": true,
-    "night": {
-      "combined_odds": 130,
-      "picked_at": "2026-12-04T03:44:37Z",
-      "legs": [
-        {
-          "player": "Victor Wembanyama",
-          "stat": "pra",
-          "line": 44.5,
-          "odds": -155
-        },
-        {
-          "player": "LeBron James",
-          "stat": "pra",
-          "line": 29.5,
-          "odds": -250
-        }
-      ]
-    },
-    "morning_checked": "2026-12-04T21:22:46Z",
-    "changes": [
-      {
-        "out": {
-          "player": "Victor Wembanyama",
-          "stat": "pra",
-          "line": 44.5,
-          "odds": -155
-        },
-        "why": "re-picked from the morning board",
-        "in": {
-          "player": "LeBron James",
-          "stat": "pra",
-          "line": 32.5,
-          "odds": -123
-        }
-      },
-      {
-        "out": {
-          "player": "LeBron James",
-          "stat": "pra",
-          "line": 29.5,
-          "odds": -250
-        },
-        "why": "re-picked from the morning board",
-        "in": {
-          "player": "Victor Wembanyama",
-          "stat": "pra",
-          "line": 39.5,
-          "odds": -341
-        }
-      }
-    ]
-  },
-  "next": {
     "date": "2026-12-05",
     "method": "night",
-    "picked_at": "2026-12-05T03:15:51Z",
+    "picked_at": "2026-12-05T11:21:25Z",
     "missing_games": [],
     "candidates": 0,
     "legs": [],
