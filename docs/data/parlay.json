@@ -5851,7 +5851,7 @@
   ],
   "early": {},
   "note": "3 PRA overs (2 if no 3-leg parlay fits) from the greenest stars on the board (book PRA line 30.5+, our projection furthest over it), one per game, at about +100 to +300 real odds. First picked the evening before, refreshed by each run, then re-picked from the full morning board and locked. Graded the next morning. It's for fun: expect the book's cut over time.",
-  "generated_at": "2026-12-06T15:53:52Z",
+  "generated_at": "2026-12-06T21:06:12Z",
   "early_history": [
     {
       "date": "2026-10-20",
@@ -6092,32 +6092,8 @@
     "method": "night",
     "picked_at": "2026-12-06T15:53:52Z",
     "missing_games": [],
-    "candidates": 16,
+    "candidates": 11,
     "legs": [
-      {
-        "player": "Keyonte George",
-        "player_id": "4433627",
-        "game_id": "401937097",
-        "team": "UTA",
-        "opp": "MIL",
-        "home": true,
-        "time_et": "3:00 PM",
-        "stat": "pra",
-        "side": "over",
-        "line": 29.5,
-        "line_type": "alt",
-        "book_line": 30.5,
-        "proj": 31.9,
-        "prob": 0.556,
-        "book_prob": 0.562,
-        "gap": -0.005,
-        "odds": -142,
-        "book": "DraftKings",
-        "blowout_risk": "low",
-        "minutes_confidence": "high",
-        "green": 0.0469,
-        "reasoning": "Model projects 31.9 PRA, 5% over the book's 30.5 line; this leg is 29.5 at -142 (book 56%, model 56%). Projected for 35.1 minutes; UTA -2.5 spread."
-      },
       {
         "player": "Anthony Davis",
         "player_id": "6583",
@@ -6132,45 +6108,114 @@
         "line_type": "alt",
         "book_line": 33.5,
         "proj": 35.0,
-        "prob": 0.669,
-        "book_prob": 0.674,
-        "gap": -0.005,
-        "odds": -238,
+        "prob": 0.668,
+        "book_prob": 0.677,
+        "gap": -0.009,
+        "odds": -242,
         "book": "DraftKings",
         "blowout_risk": "medium",
         "minutes_confidence": "high",
-        "green": 0.0461,
-        "reasoning": "Model projects 35.0 PRA, 5% over the book's 33.5 line; this leg is 29.5 at -238 (book 67%, model 67%). Projected for 34.3 minutes; WAS +9.5 spread."
+        "green": 0.0452,
+        "reasoning": "Model projects 35.0 PRA, 5% over the book's 33.5 line; this leg is 29.5 at -242 (book 68%, model 67%). Projected for 34.3 minutes; WAS +10.5 spread.",
+        "night_odds": -238
       },
       {
-        "player": "Donovan Mitchell",
-        "player_id": "3908809",
-        "game_id": "401937098",
-        "team": "CLE",
-        "opp": "ORL",
+        "player": "Luka Doncic",
+        "player_id": "3945274",
+        "game_id": "401937101",
+        "team": "LAL",
+        "opp": "OKC",
+        "home": false,
+        "time_et": "5:00 PM",
+        "stat": "pra",
+        "side": "over",
+        "line": 44.5,
+        "line_type": "alt",
+        "book_line": 45.5,
+        "proj": 46.8,
+        "prob": 0.543,
+        "book_prob": 0.56,
+        "gap": -0.016,
+        "odds": -141,
+        "book": "DraftKings",
+        "blowout_risk": "low",
+        "minutes_confidence": "high",
+        "green": 0.0282,
+        "reasoning": "Model projects 46.8 PRA, 3% over the book's 45.5 line; this leg is 44.5 at -141 (book 56%, model 54%). Projected for 36.9 minutes; LAL +1.5 spread."
+      },
+      {
+        "player": "Keyonte George",
+        "player_id": "4433627",
+        "game_id": "401937097",
+        "team": "UTA",
+        "opp": "MIL",
         "home": true,
-        "time_et": "4:00 PM",
+        "time_et": "3:00 PM",
         "stat": "pra",
         "side": "over",
         "line": 29.5,
         "line_type": "alt",
-        "book_line": 34.5,
-        "proj": 34.7,
-        "prob": 0.656,
-        "book_prob": 0.712,
-        "gap": -0.055,
-        "odds": -290,
+        "book_line": 31.5,
+        "proj": 32.1,
+        "prob": 0.562,
+        "book_prob": 0.586,
+        "gap": -0.024,
+        "odds": -158,
         "book": "DraftKings",
         "blowout_risk": "low",
         "minutes_confidence": "high",
-        "green": 0.0046,
-        "reasoning": "Model projects 34.7 PRA, 0% over the book's 34.5 line; this leg is 29.5 at -290 (book 71%, model 66%). Projected for 34.6 minutes; CLE -1.5 spread."
+        "green": 0.0187,
+        "reasoning": "Model projects 32.1 PRA, 2% over the book's 31.5 line; this leg is 29.5 at -158 (book 59%, model 56%). Projected for 35.0 minutes; UTA -2.5 spread.",
+        "night_odds": -142
       }
     ],
-    "combined_odds": 225,
+    "combined_odds": 294,
     "status": "pending",
     "first_picked_at": "2026-12-06T11:11:40Z",
     "refreshed": 1,
-    "checked_at": "2026-12-06T15:53:52Z"
+    "checked_at": "2026-12-06T21:06:12Z",
+    "morning_repick": true,
+    "night": {
+      "combined_odds": 225,
+      "picked_at": "2026-12-06T15:53:52Z",
+      "legs": [
+        {
+          "player": "Keyonte George",
+          "stat": "pra",
+          "line": 29.5,
+          "odds": -142
+        },
+        {
+          "player": "Anthony Davis",
+          "stat": "pra",
+          "line": 29.5,
+          "odds": -238
+        },
+        {
+          "player": "Donovan Mitchell",
+          "stat": "pra",
+          "line": 29.5,
+          "odds": -290
+        }
+      ]
+    },
+    "morning_checked": "2026-12-06T21:06:12Z",
+    "changes": [
+      {
+        "out": {
+          "player": "Donovan Mitchell",
+          "stat": "pra",
+          "line": 29.5,
+          "odds": -290
+        },
+        "why": "re-picked from the morning board",
+        "in": {
+          "player": "Luka Doncic",
+          "stat": "pra",
+          "line": 44.5,
+          "odds": -141
+        }
+      }
+    ]
   }
 }
