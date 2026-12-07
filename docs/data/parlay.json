@@ -5989,7 +5989,7 @@
   ],
   "early": {},
   "note": "3 PRA overs (2 if no 3-leg parlay fits) from the greenest stars on the board (book PRA line 30.5+, our projection furthest over it), one per game, at about +100 to +300 real odds. First picked the evening before, refreshed by each run, then re-picked from the full morning board and locked. Graded the next morning. It's for fun: expect the book's cut over time.",
-  "generated_at": "2026-12-07T12:24:09Z",
+  "generated_at": "2026-12-07T16:25:16Z",
   "early_history": [
     {
       "date": "2026-10-20",
@@ -6228,9 +6228,9 @@
   "today": {
     "date": "2026-12-07",
     "method": "night",
-    "picked_at": "2026-12-07T12:24:09Z",
+    "picked_at": "2026-12-07T16:25:16Z",
     "missing_games": [],
-    "candidates": 5,
+    "candidates": 6,
     "legs": [
       {
         "player": "Scottie Barnes",
@@ -6247,15 +6247,14 @@
         "book_line": 36.5,
         "proj": 38.5,
         "prob": 0.608,
-        "book_prob": 0.587,
-        "gap": 0.02,
-        "odds": -159,
+        "book_prob": 0.594,
+        "gap": 0.013,
+        "odds": -164,
         "book": "DraftKings",
         "blowout_risk": "low",
         "minutes_confidence": "high",
         "green": 0.0544,
-        "tier": 2,
-        "reasoning": "Model projects 38.5 PRA, 5% over the book's 36.5 line; this leg is 34.5 at -159 (book 59%, model 61%). Projected for 36.0 minutes; TOR -6.5 spread."
+        "reasoning": "Model projects 38.5 PRA, 5% over the book's 36.5 line; this leg is 34.5 at -164 (book 59%, model 61%). Projected for 36.0 minutes; TOR -6.5 spread."
       },
       {
         "player": "Zion Williamson",
@@ -6267,24 +6266,49 @@
         "time_et": "6:00 PM",
         "stat": "pra",
         "side": "over",
-        "line": 24.5,
+        "line": 29.5,
         "line_type": "alt",
         "book_line": 30.5,
         "proj": 30.8,
-        "prob": 0.71,
-        "book_prob": 0.736,
-        "gap": -0.027,
-        "odds": -334,
+        "prob": 0.514,
+        "book_prob": 0.56,
+        "gap": -0.045,
+        "odds": -141,
         "book": "DraftKings",
         "blowout_risk": "low",
         "minutes_confidence": "high",
-        "green": 0.01,
-        "tier": 2,
-        "reasoning": "Model projects 30.8 PRA, 1% over the book's 30.5 line; this leg is 24.5 at -334 (book 74%, model 71%). Projected for 33.5 minutes; NOP +3.5 spread."
+        "green": 0.0114,
+        "reasoning": "Model projects 30.8 PRA, 1% over the book's 30.5 line; this leg is 29.5 at -141 (book 56%, model 51%). Projected for 33.5 minutes; NOP +2.5 spread."
+      },
+      {
+        "player": "Bam Adebayo",
+        "player_id": "4066261",
+        "game_id": "401937103",
+        "team": "MIA",
+        "opp": "IND",
+        "home": false,
+        "time_et": "5:00 PM",
+        "stat": "pra",
+        "side": "over",
+        "line": 29.5,
+        "line_type": "alt",
+        "book_line": 33.5,
+        "proj": 33.8,
+        "prob": 0.628,
+        "book_prob": 0.676,
+        "gap": -0.048,
+        "odds": -241,
+        "book": "DraftKings",
+        "blowout_risk": "low",
+        "minutes_confidence": "high",
+        "green": 0.0104,
+        "reasoning": "Model projects 33.8 PRA, 1% over the book's 33.5 line; this leg is 29.5 at -241 (book 68%, model 63%). Projected for 34.0 minutes; MIA +1.5 spread."
       }
     ],
-    "combined_odds": 112,
+    "combined_odds": 289,
     "status": "pending",
-    "checked_at": "2026-12-07T12:24:09Z"
+    "first_picked_at": "2026-12-07T12:24:09Z",
+    "refreshed": 1,
+    "checked_at": "2026-12-07T16:25:16Z"
   }
 }
