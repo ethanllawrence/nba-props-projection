@@ -1,16 +1,24 @@
 {
-  "generated_at": "2026-12-07T02:59:23Z",
+  "generated_at": "2026-12-07T12:24:08Z",
   "note": "Season summary, recent games and the model call come from Jokic's real ESPN game log. The market price is the best triple-double Yes price we have: DraftKings' from ESPN (refreshed every run, free) or FanDuel's from the morning odds pull. Prices move during the day, so check yours.",
   "season_summary": {
     "season_label": "2026-27",
-    "games_played": 20,
-    "triple_doubles": 5,
-    "hit_rate": 0.25,
-    "ppg": 24.1,
+    "games_played": 21,
+    "triple_doubles": 6,
+    "hit_rate": 0.286,
+    "ppg": 24.3,
     "rpg": 11.2,
-    "apg": 8.9
+    "apg": 9.0
   },
   "recent_games": [
+    {
+      "date": "2026-12-06",
+      "opp": "vs SAC",
+      "pts": 30,
+      "reb": 13,
+      "ast": 10,
+      "triple_double": true
+    },
     {
       "date": "2026-12-02",
       "opp": "@ PHI",
@@ -82,32 +90,17 @@
       "reb": 15,
       "ast": 7,
       "triple_double": false
-    },
-    {
-      "date": "2026-11-14",
-      "opp": "@ NOP",
-      "pts": 26,
-      "reb": 8,
-      "ast": 10,
-      "triple_double": false
     }
   ],
   "tonight": {
-    "opp": "vs SAC",
-    "time_et": "7:00 PM",
+    "opp": null,
+    "time_et": null,
     "call": "no",
     "td_projection": {
-      "model_prob": 0.359,
-      "note": "His chance blends his long-run triple-double rate (his last 80 games, pulled halfway to 50%) with this season's 5 in 20 games, the long-run number counting as 20 games. Nothing we've tested predicts a given night better than a coin flip, so this is about his level, not tonight's matchup. The best Yes price (+155 DraftKings) needs 39% to break even. The call is YES only when his chance clears that by 8+ points (how unsure the estimate is), so tonight it's NO.",
-      "margin": 0.076,
-      "break_even": 0.392
+      "model_prob": 0.375,
+      "note": "His chance blends his long-run triple-double rate (his last 80 games, pulled halfway to 50%) with this season's 6 in 21 games, the long-run number counting as 20 games. Nothing we've tested predicts a given night better than a coin flip, so this is about his level, not tonight's matchup. No Yes price today, so no call.",
+      "margin": 0.076
     },
-    "market": {
-      "side": "yes",
-      "odds": 155,
-      "book": "DraftKings",
-      "at": "2026-12-07T02:59:23Z",
-      "others": []
-    }
+    "market": null
   }
 }
