@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:55:49Z",
+  "generated_at": "2026-12-08T07:22:46Z",
   "date": "2026-12-08",
   "early_look": false,
   "model": "lightgbm",
@@ -2295,17 +2295,23 @@
         },
         "assists": {
           "proj": 1.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 1.5,
+          "book": "DraftKings",
+          "over": 146,
+          "under": -194,
+          "p_over": 0.365,
+          "call": null,
+          "edge": 0.0
         },
         "pra": {
           "proj": 16.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 14.5,
+          "book": "DraftKings",
+          "over": -114,
+          "under": -115,
+          "p_over": 0.498,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -2578,10 +2584,13 @@
         },
         "pra": {
           "proj": 17.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 15.5,
+          "book": "DraftKings",
+          "over": -124,
+          "under": -106,
+          "p_over": 0.515,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -2713,10 +2722,13 @@
         },
         "pra": {
           "proj": 14.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 13.5,
+          "book": "DraftKings",
+          "over": -127,
+          "under": -103,
+          "p_over": 0.518,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -2989,10 +3001,13 @@
         },
         "pra": {
           "proj": 14.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 12.5,
+          "book": "DraftKings",
+          "over": -123,
+          "under": -107,
+          "p_over": 0.517,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -3778,5 +3793,13 @@
         ]
       ]
     }
-  ]
+  ],
+  "injury_check": {
+    "checked_at": "2026-12-08T07:22:46Z",
+    "since": "2026-12-08T03:55:49Z",
+    "since_label": "this morning's board",
+    "status_changes": [],
+    "moves": [],
+    "games_affected": []
+  }
 }
