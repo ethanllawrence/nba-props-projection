@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T21:30:31Z",
-  "date": "2026-12-10",
+  "generated_at": "2026-12-10T03:58:50Z",
+  "date": "2026-12-11",
   "early_look": true,
   "model": "lightgbm",
   "note": "Projections come from the PRA model (LightGBM trained on three seasons: recent form, minutes, opponent, pace and spread, rest, and teammates out). Early look: projections from today's rosters and injury reports, before any sportsbook lines exist. Expect changes as injury news comes in; the Today board takes over at 8 PM Arizona time the night before.",
@@ -8,1199 +8,38 @@
   "unmatched_lines": [],
   "players": [
     {
-      "player": "Luka Doncic",
-      "player_id": "3945274",
-      "team": "LAL",
-      "opp": "UTA",
-      "home": true,
-      "time_et": "8:00 PM",
-      "status": "day-to-day",
-      "minutes": 35.4,
-      "stats": {
-        "points": {
-          "proj": 31.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 6.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 8.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 47.0,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-27",
-          "pts": 31,
-          "reb": 6,
-          "ast": 8,
-          "pra": 45
-        },
-        {
-          "date": "2026-11-29",
-          "pts": 38,
-          "reb": 7,
-          "ast": 6,
-          "pra": 51
-        },
-        {
-          "date": "2026-11-30",
-          "pts": 26,
-          "reb": 1,
-          "ast": 9,
-          "pra": 36
-        },
-        {
-          "date": "2026-12-02",
-          "pts": 45,
-          "reb": 12,
-          "ast": 11,
-          "pra": 68
-        },
-        {
-          "date": "2026-12-06",
-          "pts": 27,
-          "reb": 10,
-          "ast": 8,
-          "pra": 45
-        }
-      ],
-      "l10": [
-        [
-          43,
-          3,
-          9
-        ],
-        [
-          36,
-          7,
-          7
-        ],
-        [
-          29,
-          5,
-          7
-        ],
-        [
-          25,
-          4,
-          8
-        ],
-        [
-          28,
-          4,
-          8
-        ],
-        [
-          31,
-          6,
-          8
-        ],
-        [
-          38,
-          7,
-          6
-        ],
-        [
-          26,
-          1,
-          9
-        ],
-        [
-          45,
-          12,
-          11
-        ],
-        [
-          27,
-          10,
-          8
-        ]
-      ]
-    },
-    {
-      "player": "Shai Gilgeous-Alexander",
-      "player_id": "4278073",
-      "team": "OKC",
-      "opp": "PHX",
-      "home": false,
-      "time_et": "7:00 PM",
-      "status": null,
-      "minutes": 36.4,
-      "stats": {
-        "points": {
-          "proj": 29.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 4.0,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 6.9,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 40.0,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-25",
-          "pts": 32,
-          "reb": 3,
-          "ast": 5,
-          "pra": 40
-        },
-        {
-          "date": "2026-11-28",
-          "pts": 31,
-          "reb": 0,
-          "ast": 8,
-          "pra": 39
-        },
-        {
-          "date": "2026-11-30",
-          "pts": 31,
-          "reb": 6,
-          "ast": 6,
-          "pra": 43
-        },
-        {
-          "date": "2026-12-02",
-          "pts": 33,
-          "reb": 7,
-          "ast": 8,
-          "pra": 48
-        },
-        {
-          "date": "2026-12-06",
-          "pts": 23,
-          "reb": 5,
-          "ast": 13,
-          "pra": 41
-        }
-      ],
-      "l10": [
-        [
-          40,
-          4,
-          5
-        ],
-        [
-          37,
-          2,
-          2
-        ],
-        [
-          34,
-          5,
-          3
-        ],
-        [
-          40,
-          3,
-          8
-        ],
-        [
-          38,
-          5,
-          7
-        ],
-        [
-          32,
-          3,
-          5
-        ],
-        [
-          31,
-          0,
-          8
-        ],
-        [
-          31,
-          6,
-          6
-        ],
-        [
-          33,
-          7,
-          8
-        ],
-        [
-          23,
-          5,
-          13
-        ]
-      ]
-    },
-    {
-      "player": "Giannis Antetokounmpo",
-      "player_id": "3032977",
-      "team": "MIA",
-      "opp": "CLE",
-      "home": true,
-      "time_et": "5:30 PM",
-      "status": "day-to-day",
-      "minutes": 32.4,
-      "stats": {
-        "points": {
-          "proj": 29.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 12.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 5.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 47.9,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-25",
-          "pts": 32,
-          "reb": 14,
-          "ast": 4,
-          "pra": 50
-        },
-        {
-          "date": "2026-11-27",
-          "pts": 22,
-          "reb": 23,
-          "ast": 3,
-          "pra": 48
-        },
-        {
-          "date": "2026-11-29",
-          "pts": 36,
-          "reb": 9,
-          "ast": 4,
-          "pra": 49
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 27,
-          "reb": 9,
-          "ast": 5,
-          "pra": 41
-        },
-        {
-          "date": "2026-12-03",
-          "pts": 29,
-          "reb": 13,
-          "ast": 3,
-          "pra": 45
-        }
-      ],
-      "l10": [
-        [
-          30,
-          11,
-          4
-        ],
-        [
-          37,
-          9,
-          2
-        ],
-        [
-          34,
-          14,
-          8
-        ],
-        [
-          20,
-          13,
-          6
-        ],
-        [
-          27,
-          14,
-          9
-        ],
-        [
-          32,
-          14,
-          4
-        ],
-        [
-          22,
-          23,
-          3
-        ],
-        [
-          36,
-          9,
-          4
-        ],
-        [
-          27,
-          9,
-          5
-        ],
-        [
-          29,
-          13,
-          3
-        ]
-      ]
-    },
-    {
-      "player": "Scottie Barnes",
-      "player_id": "4433134",
-      "team": "TOR",
-      "opp": "MIL",
+      "player": "Victor Wembanyama",
+      "player_id": "5104157",
+      "team": "SAS",
+      "opp": "BOS",
       "home": false,
       "time_et": "6:00 PM",
       "status": null,
-      "minutes": 35.2,
+      "minutes": 33.7,
       "stats": {
         "points": {
-          "proj": 27.1,
+          "proj": 30.0,
           "line": null,
           "book": null,
           "over": null,
           "under": null
         },
         "rebounds": {
-          "proj": 6.2,
+          "proj": 10.7,
           "line": null,
           "book": null,
           "over": null,
           "under": null
         },
         "assists": {
-          "proj": 6.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 40.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-23",
-          "pts": 31,
-          "reb": 5,
-          "ast": 8,
-          "pra": 44
-        },
-        {
-          "date": "2026-11-27",
-          "pts": 34,
-          "reb": 1,
-          "ast": 5,
-          "pra": 40
-        },
-        {
-          "date": "2026-11-29",
-          "pts": 41,
-          "reb": 10,
-          "ast": 4,
-          "pra": 55
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 39,
-          "reb": 4,
-          "ast": 9,
-          "pra": 52
-        },
-        {
-          "date": "2026-12-07",
-          "pts": 54,
-          "reb": 7,
-          "ast": 7,
-          "pra": 68
-        }
-      ],
-      "l10": [
-        [
-          22,
-          15,
-          8
-        ],
-        [
-          17,
-          6,
-          6
-        ],
-        [
-          30,
-          9,
-          4
-        ],
-        [
-          20,
-          4,
-          2
-        ],
-        [
-          29,
-          5,
-          5
-        ],
-        [
-          31,
-          5,
-          8
-        ],
-        [
-          34,
-          1,
-          5
-        ],
-        [
-          41,
-          10,
-          4
-        ],
-        [
-          39,
-          4,
-          9
-        ],
-        [
-          54,
-          7,
-          7
-        ]
-      ]
-    },
-    {
-      "player": "Franz Wagner",
-      "player_id": "4566434",
-      "team": "ORL",
-      "opp": "CHI",
-      "home": true,
-      "time_et": "5:00 PM",
-      "status": null,
-      "minutes": 34.1,
-      "stats": {
-        "points": {
-          "proj": 25.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 6.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 6.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 38.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-24",
-          "pts": 20,
-          "reb": 9,
-          "ast": 6,
-          "pra": 35
-        },
-        {
-          "date": "2026-11-28",
-          "pts": 23,
-          "reb": 4,
-          "ast": 6,
-          "pra": 33
-        },
-        {
-          "date": "2026-11-29",
-          "pts": 31,
-          "reb": 6,
-          "ast": 7,
-          "pra": 44
-        },
-        {
-          "date": "2026-12-02",
-          "pts": 26,
-          "reb": 12,
-          "ast": 6,
-          "pra": 44
-        },
-        {
-          "date": "2026-12-06",
-          "pts": 37,
-          "reb": 7,
-          "ast": 7,
-          "pra": 51
-        }
-      ],
-      "l10": [
-        [
-          35,
-          9,
-          12
-        ],
-        [
-          21,
-          8,
-          9
-        ],
-        [
-          27,
-          8,
-          11
-        ],
-        [
-          35,
-          5,
-          7
-        ],
-        [
-          16,
-          8,
-          6
-        ],
-        [
-          20,
-          9,
-          6
-        ],
-        [
-          23,
-          4,
-          6
-        ],
-        [
-          31,
-          6,
-          7
-        ],
-        [
-          26,
-          12,
-          6
-        ],
-        [
-          37,
-          7,
-          7
-        ]
-      ]
-    },
-    {
-      "player": "Donovan Mitchell",
-      "player_id": "3908809",
-      "team": "CLE",
-      "opp": "MIA",
-      "home": false,
-      "time_et": "5:30 PM",
-      "status": null,
-      "minutes": 34.7,
-      "stats": {
-        "points": {
-          "proj": 25.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 4.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 5.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 36.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-25",
-          "pts": 30,
-          "reb": 4,
-          "ast": 4,
-          "pra": 38
-        },
-        {
-          "date": "2026-11-29",
-          "pts": 27,
-          "reb": 4,
-          "ast": 9,
-          "pra": 40
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 27,
-          "reb": 1,
-          "ast": 3,
-          "pra": 31
-        },
-        {
-          "date": "2026-12-03",
-          "pts": 22,
-          "reb": 6,
-          "ast": 4,
-          "pra": 32
-        },
-        {
-          "date": "2026-12-06",
-          "pts": 31,
-          "reb": 5,
-          "ast": 8,
-          "pra": 44
-        }
-      ],
-      "l10": [
-        [
-          25,
-          4,
-          7
-        ],
-        [
-          39,
-          4,
-          4
-        ],
-        [
-          34,
-          4,
-          3
-        ],
-        [
-          20,
-          3,
-          3
-        ],
-        [
-          28,
-          3,
-          5
-        ],
-        [
-          30,
-          4,
-          4
-        ],
-        [
-          27,
-          4,
-          9
-        ],
-        [
-          27,
-          1,
-          3
-        ],
-        [
-          22,
-          6,
-          4
-        ],
-        [
-          31,
-          5,
-          8
-        ]
-      ]
-    },
-    {
-      "player": "Stephen Curry",
-      "player_id": "3975",
-      "team": "GSW",
-      "opp": "DEN",
-      "home": true,
-      "time_et": "8:00 PM",
-      "status": null,
-      "minutes": 28.9,
-      "stats": {
-        "points": {
-          "proj": 25.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 3.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 4.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 34.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-05",
-          "pts": 29,
-          "reb": 1,
-          "ast": 4,
-          "pra": 34
-        },
-        {
-          "date": "2026-11-07",
-          "pts": 41,
-          "reb": 6,
-          "ast": 6,
-          "pra": 53
-        },
-        {
-          "date": "2026-11-09",
-          "pts": 25,
-          "reb": 5,
-          "ast": 2,
-          "pra": 32
-        },
-        {
-          "date": "2026-11-11",
-          "pts": 3,
-          "reb": 0,
-          "ast": 0,
-          "pra": 3
-        },
-        {
-          "date": "2026-12-07",
-          "pts": 47,
-          "reb": 2,
-          "ast": 3,
-          "pra": 52
-        }
-      ],
-      "l10": [
-        [
-          24,
-          2,
-          4
-        ],
-        [
-          24,
-          3,
-          3
-        ],
-        [
-          44,
-          8,
-          6
-        ],
-        [
-          31,
-          4,
-          6
-        ],
-        [
-          34,
-          6,
-          7
-        ],
-        [
-          29,
-          1,
-          4
-        ],
-        [
-          41,
-          6,
-          6
-        ],
-        [
-          25,
-          5,
-          2
-        ],
-        [
-          3,
-          0,
-          0
-        ],
-        [
-          47,
-          2,
-          3
-        ]
-      ]
-    },
-    {
-      "player": "Nikola Jokic",
-      "player_id": "3112335",
-      "team": "DEN",
-      "opp": "GSW",
-      "home": false,
-      "time_et": "8:00 PM",
-      "status": null,
-      "minutes": 36.6,
-      "stats": {
-        "points": {
-          "proj": 25.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 12.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 9.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 47.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-27",
-          "pts": 17,
-          "reb": 9,
-          "ast": 15,
-          "pra": 41
-        },
-        {
-          "date": "2026-11-29",
-          "pts": 24,
-          "reb": 8,
-          "ast": 4,
-          "pra": 36
-        },
-        {
-          "date": "2026-11-30",
-          "pts": 28,
-          "reb": 18,
-          "ast": 5,
-          "pra": 51
-        },
-        {
-          "date": "2026-12-02",
-          "pts": 18,
-          "reb": 13,
-          "ast": 11,
-          "pra": 42
-        },
-        {
-          "date": "2026-12-06",
-          "pts": 30,
-          "reb": 13,
-          "ast": 10,
-          "pra": 53
-        }
-      ],
-      "l10": [
-        [
-          28,
-          15,
-          7
-        ],
-        [
-          24,
-          8,
-          9
-        ],
-        [
-          26,
-          7,
-          11
-        ],
-        [
-          37,
-          18,
-          11
-        ],
-        [
-          18,
-          11,
-          5
-        ],
-        [
-          17,
-          9,
-          15
-        ],
-        [
-          24,
-          8,
-          4
-        ],
-        [
-          28,
-          18,
-          5
-        ],
-        [
-          18,
-          13,
-          11
-        ],
-        [
-          30,
-          13,
-          10
-        ]
-      ]
-    },
-    {
-      "player": "Cooper Flagg",
-      "player_id": "5041939",
-      "team": "DAL",
-      "opp": "POR",
-      "home": true,
-      "time_et": "6:00 PM",
-      "status": null,
-      "minutes": 35.7,
-      "stats": {
-        "points": {
-          "proj": 25.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 6.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 6.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 38.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-24",
-          "pts": 24,
-          "reb": 6,
-          "ast": 12,
-          "pra": 42
-        },
-        {
-          "date": "2026-11-27",
-          "pts": 34,
-          "reb": 7,
-          "ast": 8,
-          "pra": 49
-        },
-        {
-          "date": "2026-11-30",
-          "pts": 17,
-          "reb": 7,
-          "ast": 5,
-          "pra": 29
-        },
-        {
-          "date": "2026-12-02",
-          "pts": 28,
-          "reb": 8,
-          "ast": 10,
-          "pra": 46
-        },
-        {
-          "date": "2026-12-04",
-          "pts": 38,
-          "reb": 7,
-          "ast": 8,
-          "pra": 53
-        }
-      ],
-      "l10": [
-        [
-          18,
-          8,
-          5
-        ],
-        [
-          17,
-          3,
-          4
-        ],
-        [
-          33,
-          5,
-          9
-        ],
-        [
-          22,
-          6,
-          8
-        ],
-        [
-          28,
-          3,
-          4
-        ],
-        [
-          24,
-          6,
-          12
-        ],
-        [
-          34,
-          7,
-          8
-        ],
-        [
-          17,
-          7,
-          5
-        ],
-        [
-          28,
-          8,
-          10
-        ],
-        [
-          38,
-          7,
-          8
-        ]
-      ]
-    },
-    {
-      "player": "Jalen Brunson",
-      "player_id": "3934672",
-      "team": "NYK",
-      "opp": "CHA",
-      "home": false,
-      "time_et": "5:00 PM",
-      "status": null,
-      "minutes": 36.3,
-      "stats": {
-        "points": {
-          "proj": 25.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
           "proj": 3.2,
           "line": null,
           "book": null,
           "over": null,
           "under": null
         },
-        "assists": {
-          "proj": 6.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
         "pra": {
-          "proj": 35.3,
+          "proj": 46.7,
           "line": null,
           "book": null,
           "over": null,
@@ -1210,248 +49,119 @@
       "last5": [
         {
           "date": "2026-11-27",
-          "pts": 27,
-          "reb": 3,
-          "ast": 8,
-          "pra": 38
+          "pts": 25,
+          "reb": 16,
+          "ast": 2,
+          "pra": 43
         },
         {
           "date": "2026-11-29",
-          "pts": 20,
-          "reb": 2,
+          "pts": 40,
+          "reb": 10,
           "ast": 3,
-          "pra": 25
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 27,
-          "reb": 4,
-          "ast": 6,
-          "pra": 37
+          "pra": 53
         },
         {
           "date": "2026-12-02",
-          "pts": 13,
-          "reb": 3,
-          "ast": 9,
-          "pra": 25
+          "pts": 34,
+          "reb": 11,
+          "ast": 5,
+          "pra": 50
         },
         {
-          "date": "2026-12-06",
-          "pts": 37,
-          "reb": 3,
-          "ast": 7,
-          "pra": 47
+          "date": "2026-12-04",
+          "pts": 40,
+          "reb": 6,
+          "ast": 2,
+          "pra": 48
+        },
+        {
+          "date": "2026-12-08",
+          "pts": 35,
+          "reb": 14,
+          "ast": 1,
+          "pra": 50
         }
       ],
       "l10": [
         [
-          31,
-          5,
-          5
-        ],
-        [
-          21,
-          2,
-          7
-        ],
-        [
-          30,
-          7,
-          5
-        ],
-        [
-          22,
-          3,
-          7
-        ],
-        [
-          19,
-          3,
-          5
-        ],
-        [
-          27,
-          3,
-          8
-        ],
-        [
-          20,
-          2,
-          3
-        ],
-        [
-          27,
-          4,
+          26,
+          10,
           6
         ],
         [
-          13,
-          3,
-          9
-        ],
-        [
-          37,
-          3,
-          7
-        ]
-      ]
-    },
-    {
-      "player": "Jamal Murray",
-      "player_id": "3936299",
-      "team": "DEN",
-      "opp": "GSW",
-      "home": false,
-      "time_et": "8:00 PM",
-      "status": "day-to-day",
-      "minutes": 36.1,
-      "stats": {
-        "points": {
-          "proj": 24.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 4.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 5.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 34.9,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-24",
-          "pts": 20,
-          "reb": 2,
-          "ast": 3,
-          "pra": 25
-        },
-        {
-          "date": "2026-11-27",
-          "pts": 36,
-          "reb": 5,
-          "ast": 1,
-          "pra": 42
-        },
-        {
-          "date": "2026-11-29",
-          "pts": 18,
-          "reb": 3,
-          "ast": 4,
-          "pra": 25
-        },
-        {
-          "date": "2026-12-02",
-          "pts": 39,
-          "reb": 3,
-          "ast": 3,
-          "pra": 45
-        },
-        {
-          "date": "2026-12-06",
-          "pts": 15,
-          "reb": 3,
-          "ast": 6,
-          "pra": 24
-        }
-      ],
-      "l10": [
-        [
-          23,
-          7,
-          9
-        ],
-        [
-          28,
-          4,
+          25,
+          18,
           4
         ],
         [
-          21,
-          7,
-          2
-        ],
-        [
-          14,
-          2,
-          7
-        ],
-        [
-          45,
-          5,
-          7
-        ],
-        [
-          20,
-          2,
+          32,
+          11,
           3
         ],
         [
-          36,
-          5,
+          50,
+          18,
           1
         ],
         [
-          18,
-          3,
-          4
-        ],
-        [
-          39,
-          3,
+          44,
+          16,
           3
         ],
         [
-          15,
-          3,
-          6
+          25,
+          16,
+          2
+        ],
+        [
+          40,
+          10,
+          3
+        ],
+        [
+          34,
+          11,
+          5
+        ],
+        [
+          40,
+          6,
+          2
+        ],
+        [
+          35,
+          14,
+          1
         ]
       ]
     },
     {
-      "player": "Anthony Davis",
-      "player_id": "6583",
-      "team": "WAS",
-      "opp": "IND",
+      "player": "Jayson Tatum",
+      "player_id": "4065648",
+      "team": "BOS",
+      "opp": "SAS",
       "home": true,
-      "time_et": "5:00 PM",
+      "time_et": "6:00 PM",
       "status": null,
-      "minutes": 34.3,
+      "minutes": 35.9,
       "stats": {
         "points": {
-          "proj": 24.4,
+          "proj": 25.0,
           "line": null,
           "book": null,
           "over": null,
           "under": null
         },
         "rebounds": {
-          "proj": 11.2,
+          "proj": 7.7,
           "line": null,
           "book": null,
           "over": null,
           "under": null
         },
         "assists": {
-          "proj": 2.9,
+          "proj": 6.3,
           "line": null,
           "book": null,
           "over": null,
@@ -1467,1525 +177,106 @@
       },
       "last5": [
         {
-          "date": "2026-11-22",
-          "pts": 22,
+          "date": "2026-11-29",
+          "pts": 23,
           "reb": 7,
-          "ast": 1,
-          "pra": 30
-        },
-        {
-          "date": "2026-11-24",
-          "pts": 33,
-          "reb": 13,
-          "ast": 1,
-          "pra": 47
-        },
-        {
-          "date": "2026-11-30",
-          "pts": 20,
-          "reb": 10,
           "ast": 7,
           "pra": 37
         },
         {
-          "date": "2026-12-03",
-          "pts": 19,
-          "reb": 14,
-          "ast": 4,
-          "pra": 37
-        },
-        {
-          "date": "2026-12-06",
-          "pts": 37,
-          "reb": 16,
-          "ast": 4,
-          "pra": 57
-        }
-      ],
-      "l10": [
-        [
-          30,
-          15,
-          4
-        ],
-        [
-          14,
-          8,
-          5
-        ],
-        [
-          23,
-          4,
-          0
-        ],
-        [
-          25,
-          14,
-          2
-        ],
-        [
-          36,
-          11,
-          3
-        ],
-        [
-          22,
-          7,
-          1
-        ],
-        [
-          33,
-          13,
-          1
-        ],
-        [
-          20,
-          10,
-          7
-        ],
-        [
-          19,
-          14,
-          4
-        ],
-        [
-          37,
-          16,
-          4
-        ]
-      ]
-    },
-    {
-      "player": "Devin Booker",
-      "player_id": "3136193",
-      "team": "PHX",
-      "opp": "OKC",
-      "home": true,
-      "time_et": "7:00 PM",
-      "status": null,
-      "minutes": 35.1,
-      "stats": {
-        "points": {
-          "proj": 24.0,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 3.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 5.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 33.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-27",
-          "pts": 31,
-          "reb": 5,
-          "ast": 5,
-          "pra": 41
-        },
-        {
-          "date": "2026-11-29",
-          "pts": 23,
-          "reb": 4,
-          "ast": 2,
-          "pra": 29
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 13,
-          "reb": 2,
-          "ast": 6,
-          "pra": 21
-        },
-        {
-          "date": "2026-12-02",
-          "pts": 31,
-          "reb": 5,
-          "ast": 4,
-          "pra": 40
-        },
-        {
-          "date": "2026-12-06",
-          "pts": 31,
-          "reb": 0,
-          "ast": 5,
-          "pra": 36
-        }
-      ],
-      "l10": [
-        [
-          20,
-          4,
-          8
-        ],
-        [
-          29,
-          2,
-          6
-        ],
-        [
-          23,
-          2,
-          3
-        ],
-        [
-          22,
-          5,
-          8
-        ],
-        [
-          25,
-          0,
-          5
-        ],
-        [
-          31,
-          5,
-          5
-        ],
-        [
-          23,
-          4,
-          2
-        ],
-        [
-          13,
-          2,
-          6
-        ],
-        [
-          31,
-          5,
-          4
-        ],
-        [
-          31,
-          0,
-          5
-        ]
-      ]
-    },
-    {
-      "player": "Darius Acuff Jr.",
-      "player_id": "5142620",
-      "team": "SAC",
-      "opp": "MIN",
-      "home": true,
-      "time_et": "8:00 PM",
-      "status": null,
-      "minutes": 35.9,
-      "stats": {
-        "points": {
-          "proj": 23.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 3.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 6.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 34.0,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-25",
-          "pts": 22,
-          "reb": 4,
-          "ast": 9,
-          "pra": 35
-        },
-        {
-          "date": "2026-11-29",
-          "pts": 31,
-          "reb": 6,
-          "ast": 5,
-          "pra": 42
-        },
-        {
           "date": "2026-11-30",
-          "pts": 32,
-          "reb": 2,
-          "ast": 7,
-          "pra": 41
-        },
-        {
-          "date": "2026-12-02",
-          "pts": 23,
-          "reb": 3,
-          "ast": 4,
-          "pra": 30
-        },
-        {
-          "date": "2026-12-06",
           "pts": 22,
-          "reb": 3,
-          "ast": 5,
-          "pra": 30
-        }
-      ],
-      "l10": [
-        [
-          26,
-          0,
-          6
-        ],
-        [
-          36,
-          4,
-          6
-        ],
-        [
-          18,
-          1,
-          12
-        ],
-        [
-          21,
-          6,
-          8
-        ],
-        [
-          12,
-          1,
-          4
-        ],
-        [
-          22,
-          4,
-          9
-        ],
-        [
-          31,
-          6,
-          5
-        ],
-        [
-          32,
-          2,
-          7
-        ],
-        [
-          23,
-          3,
-          4
-        ],
-        [
-          22,
-          3,
-          5
-        ]
-      ]
-    },
-    {
-      "player": "Tyrese Maxey",
-      "player_id": "4431678",
-      "team": "PHI",
-      "opp": "DET",
-      "home": true,
-      "time_et": "5:00 PM",
-      "status": null,
-      "minutes": 35.8,
-      "stats": {
-        "points": {
-          "proj": 23.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 3.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 5.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 33.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-27",
-          "pts": 14,
-          "reb": 1,
-          "ast": 6,
-          "pra": 21
-        },
-        {
-          "date": "2026-11-28",
-          "pts": 17,
-          "reb": 2,
-          "ast": 7,
-          "pra": 26
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 29,
-          "reb": 2,
-          "ast": 4,
-          "pra": 35
-        },
-        {
-          "date": "2026-12-02",
-          "pts": 26,
-          "reb": 11,
-          "ast": 7,
-          "pra": 44
-        },
-        {
-          "date": "2026-12-04",
-          "pts": 15,
-          "reb": 4,
-          "ast": 4,
-          "pra": 23
-        }
-      ],
-      "l10": [
-        [
-          27,
-          4,
-          6
-        ],
-        [
-          24,
-          1,
-          9
-        ],
-        [
-          17,
-          4,
-          4
-        ],
-        [
-          22,
-          2,
-          5
-        ],
-        [
-          30,
-          4,
-          6
-        ],
-        [
-          14,
-          1,
-          6
-        ],
-        [
-          17,
-          2,
-          7
-        ],
-        [
-          29,
-          2,
-          4
-        ],
-        [
-          26,
-          11,
-          7
-        ],
-        [
-          15,
-          4,
-          4
-        ]
-      ]
-    },
-    {
-      "player": "Deni Avdija",
-      "player_id": "4683021",
-      "team": "POR",
-      "opp": "DAL",
-      "home": false,
-      "time_et": "6:00 PM",
-      "status": null,
-      "minutes": 34.2,
-      "stats": {
-        "points": {
-          "proj": 23.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 7.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 6.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 37.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-27",
-          "pts": 26,
           "reb": 7,
-          "ast": 7,
-          "pra": 40
-        },
-        {
-          "date": "2026-11-29",
-          "pts": 7,
-          "reb": 7,
-          "ast": 0,
-          "pra": 14
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 20,
-          "reb": 15,
-          "ast": 7,
-          "pra": 42
-        },
-        {
-          "date": "2026-12-03",
-          "pts": 27,
-          "reb": 8,
           "ast": 10,
-          "pra": 45
-        },
-        {
-          "date": "2026-12-05",
-          "pts": 23,
-          "reb": 9,
-          "ast": 5,
-          "pra": 37
-        }
-      ],
-      "l10": [
-        [
-          34,
-          6,
-          4
-        ],
-        [
-          27,
-          8,
-          4
-        ],
-        [
-          20,
-          9,
-          5
-        ],
-        [
-          31,
-          3,
-          7
-        ],
-        [
-          33,
-          12,
-          7
-        ],
-        [
-          26,
-          7,
-          7
-        ],
-        [
-          7,
-          7,
-          0
-        ],
-        [
-          20,
-          15,
-          7
-        ],
-        [
-          27,
-          8,
-          10
-        ],
-        [
-          23,
-          9,
-          5
-        ]
-      ]
-    },
-    {
-      "player": "Pascal Siakam",
-      "player_id": "3149673",
-      "team": "IND",
-      "opp": "WAS",
-      "home": false,
-      "time_et": "5:00 PM",
-      "status": null,
-      "minutes": 31.6,
-      "stats": {
-        "points": {
-          "proj": 23.0,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 5.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 3.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 32.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-27",
-          "pts": 11,
-          "reb": 2,
-          "ast": 2,
-          "pra": 15
-        },
-        {
-          "date": "2026-11-28",
-          "pts": 14,
-          "reb": 5,
-          "ast": 4,
-          "pra": 23
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 38,
-          "reb": 2,
-          "ast": 4,
-          "pra": 44
-        },
-        {
-          "date": "2026-12-02",
-          "pts": 24,
-          "reb": 8,
-          "ast": 2,
-          "pra": 34
-        },
-        {
-          "date": "2026-12-07",
-          "pts": 22,
-          "reb": 1,
-          "ast": 4,
-          "pra": 27
-        }
-      ],
-      "l10": [
-        [
-          31,
-          2,
-          2
-        ],
-        [
-          24,
-          4,
-          3
-        ],
-        [
-          21,
-          7,
-          2
-        ],
-        [
-          25,
-          6,
-          1
-        ],
-        [
-          20,
-          8,
-          5
-        ],
-        [
-          11,
-          2,
-          2
-        ],
-        [
-          14,
-          5,
-          4
-        ],
-        [
-          38,
-          2,
-          4
-        ],
-        [
-          24,
-          8,
-          2
-        ],
-        [
-          22,
-          1,
-          4
-        ]
-      ]
-    },
-    {
-      "player": "Julius Randle",
-      "player_id": "3064514",
-      "team": "BKN",
-      "opp": "NOP",
-      "home": true,
-      "time_et": "5:30 PM",
-      "status": null,
-      "minutes": 33.3,
-      "stats": {
-        "points": {
-          "proj": 22.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 6.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 4.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 33.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-27",
-          "pts": 21,
-          "reb": 5,
-          "ast": 5,
-          "pra": 31
-        },
-        {
-          "date": "2026-11-28",
-          "pts": 28,
-          "reb": 6,
-          "ast": 3,
-          "pra": 37
-        },
-        {
-          "date": "2026-11-30",
-          "pts": 20,
-          "reb": 5,
-          "ast": 4,
-          "pra": 29
-        },
-        {
-          "date": "2026-12-02",
-          "pts": 18,
-          "reb": 5,
-          "ast": 7,
-          "pra": 30
-        },
-        {
-          "date": "2026-12-07",
-          "pts": 24,
-          "reb": 8,
-          "ast": 4,
-          "pra": 36
-        }
-      ],
-      "l10": [
-        [
-          33,
-          6,
-          1
-        ],
-        [
-          17,
-          0,
-          4
-        ],
-        [
-          27,
-          9,
-          6
-        ],
-        [
-          29,
-          4,
-          4
-        ],
-        [
-          28,
-          9,
-          3
-        ],
-        [
-          21,
-          5,
-          5
-        ],
-        [
-          28,
-          6,
-          3
-        ],
-        [
-          20,
-          5,
-          4
-        ],
-        [
-          18,
-          5,
-          7
-        ],
-        [
-          24,
-          8,
-          4
-        ]
-      ]
-    },
-    {
-      "player": "Austin Reaves",
-      "player_id": "4066457",
-      "team": "LAL",
-      "opp": "UTA",
-      "home": true,
-      "time_et": "8:00 PM",
-      "status": "day-to-day",
-      "minutes": 35.0,
-      "stats": {
-        "points": {
-          "proj": 22.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 4.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 4.9,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 31.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-27",
-          "pts": 21,
-          "reb": 8,
-          "ast": 1,
-          "pra": 30
-        },
-        {
-          "date": "2026-11-29",
-          "pts": 27,
-          "reb": 8,
-          "ast": 6,
-          "pra": 41
-        },
-        {
-          "date": "2026-11-30",
-          "pts": 18,
-          "reb": 0,
-          "ast": 4,
-          "pra": 22
-        },
-        {
-          "date": "2026-12-02",
-          "pts": 19,
-          "reb": 4,
-          "ast": 4,
-          "pra": 27
-        },
-        {
-          "date": "2026-12-06",
-          "pts": 26,
-          "reb": 5,
-          "ast": 6,
-          "pra": 37
-        }
-      ],
-      "l10": [
-        [
-          27,
-          2,
-          5
-        ],
-        [
-          21,
-          3,
-          4
-        ],
-        [
-          25,
-          3,
-          2
-        ],
-        [
-          43,
-          5,
-          4
-        ],
-        [
-          18,
-          3,
-          5
-        ],
-        [
-          21,
-          8,
-          1
-        ],
-        [
-          27,
-          8,
-          6
-        ],
-        [
-          18,
-          0,
-          4
-        ],
-        [
-          19,
-          4,
-          4
-        ],
-        [
-          26,
-          5,
-          6
-        ]
-      ]
-    },
-    {
-      "player": "Alperen Sengun",
-      "player_id": "4871144",
-      "team": "HOU",
-      "opp": "LAC",
-      "home": false,
-      "time_et": "8:30 PM",
-      "status": null,
-      "minutes": 33.9,
-      "stats": {
-        "points": {
-          "proj": 22.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 9.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 6.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 37.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-25",
-          "pts": 23,
-          "reb": 11,
-          "ast": 11,
-          "pra": 45
-        },
-        {
-          "date": "2026-11-28",
-          "pts": 21,
-          "reb": 7,
-          "ast": 4,
-          "pra": 32
-        },
-        {
-          "date": "2026-11-30",
-          "pts": 27,
-          "reb": 3,
-          "ast": 8,
-          "pra": 38
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 19,
-          "reb": 10,
-          "ast": 8,
-          "pra": 37
-        },
-        {
-          "date": "2026-12-06",
-          "pts": 35,
-          "reb": 12,
-          "ast": 8,
-          "pra": 55
-        }
-      ],
-      "l10": [
-        [
-          19,
-          8,
-          8
-        ],
-        [
-          23,
-          7,
-          2
-        ],
-        [
-          7,
-          7,
-          1
-        ],
-        [
-          28,
-          11,
-          10
-        ],
-        [
-          20,
-          8,
-          7
-        ],
-        [
-          23,
-          11,
-          11
-        ],
-        [
-          21,
-          7,
-          4
-        ],
-        [
-          27,
-          3,
-          8
-        ],
-        [
-          19,
-          10,
-          8
-        ],
-        [
-          35,
-          12,
-          8
-        ]
-      ]
-    },
-    {
-      "player": "Joel Embiid",
-      "player_id": "3059318",
-      "team": "PHI",
-      "opp": "DET",
-      "home": true,
-      "time_et": "5:00 PM",
-      "status": null,
-      "minutes": 34.2,
-      "stats": {
-        "points": {
-          "proj": 22.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 8.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 4.9,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 35.9,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-18",
-          "pts": 26,
-          "reb": 6,
-          "ast": 7,
           "pra": 39
         },
         {
-          "date": "2026-11-21",
-          "pts": 26,
-          "reb": 17,
-          "ast": 9,
-          "pra": 52
-        },
-        {
-          "date": "2026-11-27",
-          "pts": 14,
-          "reb": 11,
-          "ast": 3,
-          "pra": 28
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 14,
-          "reb": 11,
-          "ast": 9,
-          "pra": 34
-        },
-        {
-          "date": "2026-12-04",
-          "pts": 24,
-          "reb": 7,
-          "ast": 9,
-          "pra": 40
-        }
-      ],
-      "l10": [
-        [
-          6,
-          7,
-          1
-        ],
-        [
-          18,
-          10,
-          5
-        ],
-        [
-          16,
-          6,
-          1
-        ],
-        [
-          20,
-          4,
-          3
-        ],
-        [
-          37,
-          5,
-          1
-        ],
-        [
-          26,
-          6,
-          7
-        ],
-        [
-          26,
-          17,
-          9
-        ],
-        [
-          14,
-          11,
-          3
-        ],
-        [
-          14,
-          11,
-          9
-        ],
-        [
-          24,
-          7,
-          9
-        ]
-      ]
-    },
-    {
-      "player": "Zion Williamson",
-      "player_id": "4395628",
-      "team": "NOP",
-      "opp": "BKN",
-      "home": false,
-      "time_et": "5:30 PM",
-      "status": null,
-      "minutes": 32.6,
-      "stats": {
-        "points": {
-          "proj": 21.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 6.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 3.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 31.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-23",
-          "pts": 25,
-          "reb": 4,
-          "ast": 0,
-          "pra": 29
-        },
-        {
-          "date": "2026-11-27",
-          "pts": 25,
-          "reb": 7,
-          "ast": 5,
-          "pra": 37
-        },
-        {
-          "date": "2026-11-30",
-          "pts": 34,
-          "reb": 12,
-          "ast": 5,
-          "pra": 51
-        },
-        {
           "date": "2026-12-02",
-          "pts": 18,
-          "reb": 5,
-          "ast": 5,
-          "pra": 28
-        },
-        {
-          "date": "2026-12-07",
-          "pts": 29,
-          "reb": 9,
-          "ast": 3,
-          "pra": 41
-        }
-      ],
-      "l10": [
-        [
-          22,
-          5,
-          4
-        ],
-        [
-          24,
-          6,
-          2
-        ],
-        [
-          16,
-          6,
-          2
-        ],
-        [
-          24,
-          7,
-          1
-        ],
-        [
-          22,
-          6,
-          7
-        ],
-        [
-          25,
-          4,
-          0
-        ],
-        [
-          25,
-          7,
-          5
-        ],
-        [
-          34,
-          12,
-          5
-        ],
-        [
-          18,
-          5,
-          5
-        ],
-        [
-          29,
-          9,
-          3
-        ]
-      ]
-    },
-    {
-      "player": "Michael Porter Jr.",
-      "player_id": "4278104",
-      "team": "BKN",
-      "opp": "NOP",
-      "home": true,
-      "time_et": "5:30 PM",
-      "status": null,
-      "minutes": 33.7,
-      "stats": {
-        "points": {
-          "proj": 21.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 6.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 2.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 30.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-27",
           "pts": 17,
-          "reb": 2,
-          "ast": 0,
-          "pra": 19
+          "reb": 11,
+          "ast": 7,
+          "pra": 35
         },
         {
-          "date": "2026-11-28",
-          "pts": 23,
-          "reb": 7,
+          "date": "2026-12-05",
+          "pts": 27,
+          "reb": 6,
+          "ast": 6,
+          "pra": 39
+        },
+        {
+          "date": "2026-12-08",
+          "pts": 33,
+          "reb": 10,
           "ast": 3,
-          "pra": 33
-        },
-        {
-          "date": "2026-11-30",
-          "pts": 24,
-          "reb": 8,
-          "ast": 5,
-          "pra": 37
-        },
-        {
-          "date": "2026-12-02",
-          "pts": 35,
-          "reb": 6,
-          "ast": 2,
-          "pra": 43
-        },
-        {
-          "date": "2026-12-07",
-          "pts": 21,
-          "reb": 6,
-          "ast": 1,
-          "pra": 28
+          "pra": 46
         }
       ],
       "l10": [
         [
-          25,
-          6,
-          2
-        ],
-        [
-          5,
-          3,
-          1
-        ],
-        [
-          16,
-          4,
-          5
-        ],
-        [
-          11,
-          6,
-          2
-        ],
-        [
+          24,
           12,
-          11,
           4
-        ],
-        [
-          17,
-          2,
-          0
-        ],
-        [
-          23,
-          7,
-          3
         ],
         [
           24,
           8,
+          3
+        ],
+        [
+          27,
+          10,
+          6
+        ],
+        [
+          41,
+          6,
+          8
+        ],
+        [
+          20,
+          9,
           5
         ],
         [
-          35,
-          6,
-          2
+          23,
+          7,
+          7
         ],
         [
-          21,
+          22,
+          7,
+          10
+        ],
+        [
+          17,
+          11,
+          7
+        ],
+        [
+          27,
           6,
-          1
+          6
+        ],
+        [
+          33,
+          10,
+          3
         ]
       ]
     },
     {
-      "player": "Kevin Durant",
-      "player_id": "3202",
-      "team": "HOU",
-      "opp": "LAC",
+      "player": "Stephon Castle",
+      "player_id": "4845367",
+      "team": "SAS",
+      "opp": "BOS",
       "home": false,
-      "time_et": "8:30 PM",
+      "time_et": "6:00 PM",
       "status": null,
-      "minutes": 33.5,
+      "minutes": 33.4,
       "stats": {
         "points": {
-          "proj": 20.4,
+          "proj": 16.7,
           "line": null,
           "book": null,
           "over": null,
@@ -2999,265 +290,7 @@
           "under": null
         },
         "assists": {
-          "proj": 4.0,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 30.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-25",
-          "pts": 20,
-          "reb": 10,
-          "ast": 2,
-          "pra": 32
-        },
-        {
-          "date": "2026-11-28",
-          "pts": 16,
-          "reb": 2,
-          "ast": 4,
-          "pra": 22
-        },
-        {
-          "date": "2026-11-30",
-          "pts": 15,
-          "reb": 4,
-          "ast": 0,
-          "pra": 19
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 23,
-          "reb": 6,
-          "ast": 9,
-          "pra": 38
-        },
-        {
-          "date": "2026-12-06",
-          "pts": 15,
-          "reb": 1,
-          "ast": 3,
-          "pra": 19
-        }
-      ],
-      "l10": [
-        [
-          25,
-          4,
-          5
-        ],
-        [
-          22,
-          2,
-          3
-        ],
-        [
-          21,
-          2,
-          3
-        ],
-        [
-          16,
-          4,
-          4
-        ],
-        [
-          32,
-          9,
-          4
-        ],
-        [
-          20,
-          10,
-          2
-        ],
-        [
-          16,
-          2,
-          4
-        ],
-        [
-          15,
-          4,
-          0
-        ],
-        [
-          23,
-          6,
-          9
-        ],
-        [
-          15,
-          1,
-          3
-        ]
-      ]
-    },
-    {
-      "player": "Keyonte George",
-      "player_id": "4433627",
-      "team": "UTA",
-      "opp": "LAL",
-      "home": false,
-      "time_et": "8:00 PM",
-      "status": null,
-      "minutes": 34.8,
-      "stats": {
-        "points": {
-          "proj": 20.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 3.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 5.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 30.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-27",
-          "pts": 25,
-          "reb": 4,
-          "ast": 4,
-          "pra": 33
-        },
-        {
-          "date": "2026-11-29",
-          "pts": 32,
-          "reb": 3,
-          "ast": 5,
-          "pra": 40
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 18,
-          "reb": 4,
-          "ast": 5,
-          "pra": 27
-        },
-        {
-          "date": "2026-12-03",
-          "pts": 19,
-          "reb": 3,
-          "ast": 3,
-          "pra": 25
-        },
-        {
-          "date": "2026-12-06",
-          "pts": 22,
-          "reb": 5,
-          "ast": 7,
-          "pra": 34
-        }
-      ],
-      "l10": [
-        [
-          30,
-          2,
-          11
-        ],
-        [
-          30,
-          1,
-          10
-        ],
-        [
-          14,
-          2,
-          6
-        ],
-        [
-          15,
-          5,
-          7
-        ],
-        [
-          14,
-          4,
-          2
-        ],
-        [
-          25,
-          4,
-          4
-        ],
-        [
-          32,
-          3,
-          5
-        ],
-        [
-          18,
-          4,
-          5
-        ],
-        [
-          19,
-          3,
-          3
-        ],
-        [
-          22,
-          5,
-          7
-        ]
-      ]
-    },
-    {
-      "player": "Kyrie Irving",
-      "player_id": "6442",
-      "team": "DAL",
-      "opp": "POR",
-      "home": true,
-      "time_et": "6:00 PM",
-      "status": null,
-      "minutes": 32.5,
-      "stats": {
-        "points": {
-          "proj": 20.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 4.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 4.4,
+          "proj": 6.0,
           "line": null,
           "book": null,
           "over": null,
@@ -3273,46 +306,448 @@
       },
       "last5": [
         {
-          "date": "2026-11-22",
-          "pts": 16,
-          "reb": 1,
-          "ast": 8,
-          "pra": 25
+          "date": "2026-11-27",
+          "pts": 26,
+          "reb": 4,
+          "ast": 9,
+          "pra": 39
         },
         {
-          "date": "2026-11-24",
-          "pts": 11,
-          "reb": 5,
-          "ast": 6,
-          "pra": 22
+          "date": "2026-11-29",
+          "pts": 17,
+          "reb": 4,
+          "ast": 9,
+          "pra": 30
         },
         {
           "date": "2026-11-30",
-          "pts": 15,
-          "reb": 2,
-          "ast": 4,
-          "pra": 21
-        },
-        {
-          "date": "2026-12-02",
-          "pts": 15,
-          "reb": 5,
-          "ast": 6,
-          "pra": 26
+          "pts": 27,
+          "reb": 11,
+          "ast": 8,
+          "pra": 46
         },
         {
           "date": "2026-12-04",
-          "pts": 16,
+          "pts": 14,
+          "reb": 9,
+          "ast": 4,
+          "pra": 27
+        },
+        {
+          "date": "2026-12-08",
+          "pts": 20,
           "reb": 4,
-          "ast": 8,
+          "ast": 4,
           "pra": 28
         }
       ],
       "l10": [
         [
-          35,
-          0,
+          10,
+          2,
+          7
+        ],
+        [
+          21,
+          6,
+          12
+        ],
+        [
+          19,
+          3,
+          6
+        ],
+        [
+          28,
+          8,
+          11
+        ],
+        [
+          20,
+          6,
+          9
+        ],
+        [
+          26,
+          4,
+          9
+        ],
+        [
+          17,
+          4,
+          9
+        ],
+        [
+          27,
+          11,
+          8
+        ],
+        [
+          14,
+          9,
           4
+        ],
+        [
+          20,
+          4,
+          4
+        ]
+      ]
+    },
+    {
+      "player": "Paul George",
+      "player_id": "4251",
+      "team": "BOS",
+      "opp": "SAS",
+      "home": true,
+      "time_et": "6:00 PM",
+      "status": null,
+      "minutes": 32.3,
+      "stats": {
+        "points": {
+          "proj": 16.2,
+          "line": null,
+          "book": null,
+          "over": null,
+          "under": null
+        },
+        "rebounds": {
+          "proj": 4.9,
+          "line": null,
+          "book": null,
+          "over": null,
+          "under": null
+        },
+        "assists": {
+          "proj": 3.6,
+          "line": null,
+          "book": null,
+          "over": null,
+          "under": null
+        },
+        "pra": {
+          "proj": 24.1,
+          "line": null,
+          "book": null,
+          "over": null,
+          "under": null
+        }
+      },
+      "last5": [
+        {
+          "date": "2026-11-27",
+          "pts": 8,
+          "reb": 3,
+          "ast": 1,
+          "pra": 12
+        },
+        {
+          "date": "2026-11-29",
+          "pts": 12,
+          "reb": 3,
+          "ast": 4,
+          "pra": 19
+        },
+        {
+          "date": "2026-12-02",
+          "pts": 21,
+          "reb": 1,
+          "ast": 5,
+          "pra": 27
+        },
+        {
+          "date": "2026-12-05",
+          "pts": 16,
+          "reb": 10,
+          "ast": 3,
+          "pra": 29
+        },
+        {
+          "date": "2026-12-08",
+          "pts": 9,
+          "reb": 5,
+          "ast": 3,
+          "pra": 17
+        }
+      ],
+      "l10": [
+        [
+          7,
+          7,
+          6
+        ],
+        [
+          22,
+          8,
+          3
+        ],
+        [
+          10,
+          4,
+          1
+        ],
+        [
+          19,
+          8,
+          5
+        ],
+        [
+          28,
+          4,
+          9
+        ],
+        [
+          8,
+          3,
+          1
+        ],
+        [
+          12,
+          3,
+          4
+        ],
+        [
+          21,
+          1,
+          5
+        ],
+        [
+          16,
+          10,
+          3
+        ],
+        [
+          9,
+          5,
+          3
+        ]
+      ]
+    },
+    {
+      "player": "Dylan Harper",
+      "player_id": "5037871",
+      "team": "SAS",
+      "opp": "BOS",
+      "home": false,
+      "time_et": "6:00 PM",
+      "status": "day-to-day",
+      "minutes": 27.6,
+      "stats": {
+        "points": {
+          "proj": 14.1,
+          "line": null,
+          "book": null,
+          "over": null,
+          "under": null
+        },
+        "rebounds": {
+          "proj": 4.1,
+          "line": null,
+          "book": null,
+          "over": null,
+          "under": null
+        },
+        "assists": {
+          "proj": 3.0,
+          "line": null,
+          "book": null,
+          "over": null,
+          "under": null
+        },
+        "pra": {
+          "proj": 21.7,
+          "line": null,
+          "book": null,
+          "over": null,
+          "under": null
+        }
+      },
+      "last5": [
+        {
+          "date": "2026-11-27",
+          "pts": 14,
+          "reb": 4,
+          "ast": 3,
+          "pra": 21
+        },
+        {
+          "date": "2026-11-29",
+          "pts": 21,
+          "reb": 5,
+          "ast": 6,
+          "pra": 32
+        },
+        {
+          "date": "2026-12-02",
+          "pts": 31,
+          "reb": 4,
+          "ast": 4,
+          "pra": 39
+        },
+        {
+          "date": "2026-12-04",
+          "pts": 31,
+          "reb": 3,
+          "ast": 4,
+          "pra": 38
+        },
+        {
+          "date": "2026-12-08",
+          "pts": 5,
+          "reb": 1,
+          "ast": 0,
+          "pra": 6
+        }
+      ],
+      "l10": [
+        [
+          17,
+          5,
+          4
+        ],
+        [
+          18,
+          6,
+          10
+        ],
+        [
+          9,
+          3,
+          4
+        ],
+        [
+          31,
+          9,
+          4
+        ],
+        [
+          20,
+          4,
+          2
+        ],
+        [
+          14,
+          4,
+          3
+        ],
+        [
+          21,
+          5,
+          6
+        ],
+        [
+          31,
+          4,
+          4
+        ],
+        [
+          31,
+          3,
+          4
+        ],
+        [
+          5,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "player": "Payton Pritchard",
+      "player_id": "4066354",
+      "team": "BOS",
+      "opp": "SAS",
+      "home": true,
+      "time_et": "6:00 PM",
+      "status": null,
+      "minutes": 28.6,
+      "stats": {
+        "points": {
+          "proj": 13.5,
+          "line": null,
+          "book": null,
+          "over": null,
+          "under": null
+        },
+        "rebounds": {
+          "proj": 2.9,
+          "line": null,
+          "book": null,
+          "over": null,
+          "under": null
+        },
+        "assists": {
+          "proj": 4.1,
+          "line": null,
+          "book": null,
+          "over": null,
+          "under": null
+        },
+        "pra": {
+          "proj": 20.3,
+          "line": null,
+          "book": null,
+          "over": null,
+          "under": null
+        }
+      },
+      "last5": [
+        {
+          "date": "2026-11-29",
+          "pts": 9,
+          "reb": 2,
+          "ast": 9,
+          "pra": 20
+        },
+        {
+          "date": "2026-11-30",
+          "pts": 17,
+          "reb": 1,
+          "ast": 2,
+          "pra": 20
+        },
+        {
+          "date": "2026-12-02",
+          "pts": 16,
+          "reb": 3,
+          "ast": 5,
+          "pra": 24
+        },
+        {
+          "date": "2026-12-05",
+          "pts": 23,
+          "reb": 1,
+          "ast": 5,
+          "pra": 29
+        },
+        {
+          "date": "2026-12-08",
+          "pts": 20,
+          "reb": 2,
+          "ast": 5,
+          "pra": 27
+        }
+      ],
+      "l10": [
+        [
+          15,
+          1,
+          2
+        ],
+        [
+          9,
+          6,
+          8
+        ],
+        [
+          5,
+          1,
+          4
+        ],
+        [
+          14,
+          4,
+          2
         ],
         [
           10,
@@ -3320,59 +755,173 @@
           4
         ],
         [
-          34,
-          6,
-          5
+          9,
+          2,
+          9
         ],
         [
           17,
-          6,
+          1,
+          2
+        ],
+        [
+          16,
+          3,
           5
         ],
         [
-          25,
-          6,
-          4
-        ],
-        [
-          16,
+          23,
           1,
-          8
+          5
         ],
         [
-          11,
-          5,
-          6
-        ],
-        [
-          15,
+          20,
           2,
-          4
-        ],
-        [
-          15,
-          5,
-          6
-        ],
-        [
-          16,
-          4,
-          8
+          5
         ]
       ]
     },
     {
-      "player": "Ja Morant",
-      "player_id": "4279888",
-      "team": "POR",
-      "opp": "DAL",
+      "player": "De'Aaron Fox",
+      "player_id": "4066259",
+      "team": "SAS",
+      "opp": "BOS",
       "home": false,
       "time_et": "6:00 PM",
       "status": null,
-      "minutes": 29.8,
+      "minutes": 31.4,
       "stats": {
         "points": {
-          "proj": 20.1,
+          "proj": 12.7,
+          "line": null,
+          "book": null,
+          "over": null,
+          "under": null
+        },
+        "rebounds": {
+          "proj": 4.0,
+          "line": null,
+          "book": null,
+          "over": null,
+          "under": null
+        },
+        "assists": {
+          "proj": 5.5,
+          "line": null,
+          "book": null,
+          "over": null,
+          "under": null
+        },
+        "pra": {
+          "proj": 22.3,
+          "line": null,
+          "book": null,
+          "over": null,
+          "under": null
+        }
+      },
+      "last5": [
+        {
+          "date": "2026-11-29",
+          "pts": 2,
+          "reb": 0,
+          "ast": 3,
+          "pra": 5
+        },
+        {
+          "date": "2026-11-30",
+          "pts": 17,
+          "reb": 4,
+          "ast": 5,
+          "pra": 26
+        },
+        {
+          "date": "2026-12-02",
+          "pts": 19,
+          "reb": 3,
+          "ast": 5,
+          "pra": 27
+        },
+        {
+          "date": "2026-12-04",
+          "pts": 19,
+          "reb": 10,
+          "ast": 13,
+          "pra": 42
+        },
+        {
+          "date": "2026-12-08",
+          "pts": 13,
+          "reb": 4,
+          "ast": 7,
+          "pra": 24
+        }
+      ],
+      "l10": [
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          10,
+          2,
+          5
+        ],
+        [
+          5,
+          2,
+          10
+        ],
+        [
+          12,
+          5,
+          2
+        ],
+        [
+          2,
+          0,
+          3
+        ],
+        [
+          17,
+          4,
+          5
+        ],
+        [
+          19,
+          3,
+          5
+        ],
+        [
+          19,
+          10,
+          13
+        ],
+        [
+          13,
+          4,
+          7
+        ]
+      ]
+    },
+    {
+      "player": "Derrick White",
+      "player_id": "3078576",
+      "team": "BOS",
+      "opp": "SAS",
+      "home": true,
+      "time_et": "6:00 PM",
+      "status": null,
+      "minutes": 31.5,
+      "stats": {
+        "points": {
+          "proj": 12.4,
           "line": null,
           "book": null,
           "over": null,
@@ -3386,1542 +935,14 @@
           "under": null
         },
         "assists": {
-          "proj": 6.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 29.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-10-29",
-          "pts": 14,
-          "reb": 2,
-          "ast": 3,
-          "pra": 19
-        },
-        {
-          "date": "2026-11-29",
-          "pts": 24,
-          "reb": 3,
-          "ast": 10,
-          "pra": 37
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 12,
-          "reb": 4,
-          "ast": 3,
-          "pra": 19
-        },
-        {
-          "date": "2026-12-03",
-          "pts": 14,
-          "reb": 1,
-          "ast": 4,
-          "pra": 19
-        },
-        {
-          "date": "2026-12-05",
-          "pts": 26,
-          "reb": 3,
-          "ast": 1,
-          "pra": 30
-        }
-      ],
-      "l10": [
-        [
-          24,
-          5,
-          13
-        ],
-        [
-          23,
-          2,
-          12
-        ],
-        [
-          14,
-          5,
-          8
-        ],
-        [
-          12,
-          3,
-          7
-        ],
-        [
-          23,
-          0,
-          4
-        ],
-        [
-          14,
-          2,
-          3
-        ],
-        [
-          24,
-          3,
-          10
-        ],
-        [
-          12,
-          4,
-          3
-        ],
-        [
-          14,
-          1,
-          4
-        ],
-        [
-          26,
-          3,
-          1
-        ]
-      ]
-    },
-    {
-      "player": "Tyler Herro",
-      "player_id": "4395725",
-      "team": "MIL",
-      "opp": "TOR",
-      "home": true,
-      "time_et": "6:00 PM",
-      "status": null,
-      "minutes": 32.9,
-      "stats": {
-        "points": {
-          "proj": 20.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 4.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 4.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 29.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-25",
-          "pts": 28,
-          "reb": 2,
-          "ast": 5,
-          "pra": 35
-        },
-        {
-          "date": "2026-11-27",
-          "pts": 20,
-          "reb": 3,
-          "ast": 4,
-          "pra": 27
-        },
-        {
-          "date": "2026-11-30",
-          "pts": 19,
-          "reb": 4,
-          "ast": 6,
-          "pra": 29
-        },
-        {
-          "date": "2026-12-02",
-          "pts": 19,
-          "reb": 5,
-          "ast": 7,
-          "pra": 31
-        },
-        {
-          "date": "2026-12-06",
-          "pts": 20,
-          "reb": 4,
-          "ast": 3,
-          "pra": 27
-        }
-      ],
-      "l10": [
-        [
-          5,
-          5,
-          3
-        ],
-        [
-          8,
-          2,
-          4
-        ],
-        [
-          19,
-          4,
-          3
-        ],
-        [
-          50,
-          11,
-          7
-        ],
-        [
-          32,
-          6,
-          8
-        ],
-        [
-          28,
-          2,
-          5
-        ],
-        [
-          20,
-          3,
-          4
-        ],
-        [
-          19,
-          4,
-          6
-        ],
-        [
-          19,
-          5,
-          7
-        ],
-        [
-          20,
-          4,
-          3
-        ]
-      ]
-    },
-    {
-      "player": "James Harden",
-      "player_id": "3992",
-      "team": "CLE",
-      "opp": "MIA",
-      "home": false,
-      "time_et": "5:30 PM",
-      "status": null,
-      "minutes": 34.2,
-      "stats": {
-        "points": {
-          "proj": 19.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 4.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 6.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 30.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-23",
-          "pts": 21,
-          "reb": 6,
-          "ast": 5,
-          "pra": 32
-        },
-        {
-          "date": "2026-11-25",
-          "pts": 28,
-          "reb": 1,
-          "ast": 5,
-          "pra": 34
-        },
-        {
-          "date": "2026-11-29",
-          "pts": 20,
-          "reb": 4,
-          "ast": 9,
-          "pra": 33
-        },
-        {
-          "date": "2026-12-03",
-          "pts": 19,
-          "reb": 5,
-          "ast": 9,
-          "pra": 33
-        },
-        {
-          "date": "2026-12-06",
-          "pts": 12,
-          "reb": 5,
-          "ast": 5,
-          "pra": 22
-        }
-      ],
-      "l10": [
-        [
-          32,
-          2,
-          4
-        ],
-        [
-          20,
-          6,
-          8
-        ],
-        [
-          9,
-          4,
-          10
-        ],
-        [
-          14,
-          6,
-          9
-        ],
-        [
-          51,
-          6,
-          6
-        ],
-        [
-          21,
-          6,
-          5
-        ],
-        [
-          28,
-          1,
-          5
-        ],
-        [
-          20,
-          4,
-          9
-        ],
-        [
-          19,
-          5,
-          9
-        ],
-        [
-          12,
-          5,
-          5
-        ]
-      ]
-    },
-    {
-      "player": "Bam Adebayo",
-      "player_id": "4066261",
-      "team": "MIA",
-      "opp": "CLE",
-      "home": true,
-      "time_et": "5:30 PM",
-      "status": null,
-      "minutes": 33.5,
-      "stats": {
-        "points": {
-          "proj": 19.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 9.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 3.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 32.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-27",
-          "pts": 25,
-          "reb": 7,
-          "ast": 0,
-          "pra": 32
-        },
-        {
-          "date": "2026-11-29",
-          "pts": 19,
-          "reb": 9,
-          "ast": 3,
-          "pra": 31
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 8,
-          "reb": 10,
-          "ast": 5,
-          "pra": 23
-        },
-        {
-          "date": "2026-12-03",
-          "pts": 23,
-          "reb": 13,
-          "ast": 9,
-          "pra": 45
-        },
-        {
-          "date": "2026-12-07",
-          "pts": 20,
-          "reb": 1,
-          "ast": 1,
-          "pra": 22
-        }
-      ],
-      "l10": [
-        [
-          20,
-          5,
-          4
-        ],
-        [
-          4,
-          1,
-          2
-        ],
-        [
-          26,
-          4,
-          2
-        ],
-        [
-          24,
-          15,
-          12
-        ],
-        [
-          17,
-          11,
-          3
-        ],
-        [
-          25,
-          7,
-          0
-        ],
-        [
-          19,
-          9,
-          3
-        ],
-        [
-          8,
-          10,
-          5
-        ],
-        [
-          23,
-          13,
-          9
-        ],
-        [
-          20,
-          1,
-          1
-        ]
-      ]
-    },
-    {
-      "player": "Karl-Anthony Towns",
-      "player_id": "3136195",
-      "team": "NYK",
-      "opp": "CHA",
-      "home": false,
-      "time_et": "5:00 PM",
-      "status": null,
-      "minutes": 34.3,
-      "stats": {
-        "points": {
-          "proj": 19.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 11.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 4.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 36.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-25",
-          "pts": 12,
-          "reb": 10,
-          "ast": 7,
-          "pra": 29
-        },
-        {
-          "date": "2026-11-27",
-          "pts": 19,
-          "reb": 10,
-          "ast": 4,
-          "pra": 33
-        },
-        {
-          "date": "2026-11-29",
-          "pts": 27,
-          "reb": 11,
-          "ast": 4,
-          "pra": 42
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 23,
-          "reb": 13,
-          "ast": 7,
-          "pra": 43
-        },
-        {
-          "date": "2026-12-06",
-          "pts": 20,
-          "reb": 13,
-          "ast": 2,
-          "pra": 35
-        }
-      ],
-      "l10": [
-        [
-          23,
-          15,
-          5
-        ],
-        [
-          28,
-          17,
-          3
-        ],
-        [
-          16,
-          16,
-          8
-        ],
-        [
-          22,
-          12,
-          4
-        ],
-        [
-          30,
-          13,
-          5
-        ],
-        [
-          12,
-          10,
-          7
-        ],
-        [
-          19,
-          10,
-          4
-        ],
-        [
-          27,
-          11,
-          4
-        ],
-        [
-          23,
-          13,
-          7
-        ],
-        [
-          20,
-          13,
-          2
-        ]
-      ]
-    },
-    {
-      "player": "Norman Powell",
-      "player_id": "2595516",
-      "team": "CHI",
-      "opp": "ORL",
-      "home": false,
-      "time_et": "5:00 PM",
-      "status": null,
-      "minutes": 29.9,
-      "stats": {
-        "points": {
-          "proj": 19.0,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 3.0,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 2.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 24.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-13",
-          "pts": 33,
-          "reb": 5,
-          "ast": 2,
-          "pra": 40
-        },
-        {
-          "date": "2026-11-14",
-          "pts": 24,
-          "reb": 5,
-          "ast": 3,
-          "pra": 32
-        },
-        {
-          "date": "2026-11-16",
-          "pts": 27,
-          "reb": 2,
-          "ast": 6,
-          "pra": 35
-        },
-        {
-          "date": "2026-11-18",
-          "pts": 17,
-          "reb": 2,
-          "ast": 5,
-          "pra": 24
-        },
-        {
-          "date": "2026-11-20",
-          "pts": 16,
-          "reb": 3,
-          "ast": 2,
-          "pra": 21
-        }
-      ],
-      "l10": [
-        [
-          20,
-          1,
-          2
-        ],
-        [
-          30,
-          2,
-          2
-        ],
-        [
-          16,
-          2,
-          3
-        ],
-        [
-          18,
-          3,
-          0
-        ],
-        [
-          12,
-          1,
-          1
-        ],
-        [
-          33,
-          5,
-          2
-        ],
-        [
-          24,
-          5,
-          3
-        ],
-        [
-          27,
-          2,
-          6
-        ],
-        [
-          17,
-          2,
-          5
-        ],
-        [
-          16,
-          3,
-          2
-        ]
-      ]
-    },
-    {
-      "player": "Desmond Bane",
-      "player_id": "4066320",
-      "team": "ORL",
-      "opp": "CHI",
-      "home": true,
-      "time_et": "5:00 PM",
-      "status": null,
-      "minutes": 33.6,
-      "stats": {
-        "points": {
-          "proj": 18.9,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 3.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 3.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 25.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-24",
-          "pts": 21,
-          "reb": 1,
-          "ast": 5,
-          "pra": 27
-        },
-        {
-          "date": "2026-11-28",
-          "pts": 7,
-          "reb": 3,
-          "ast": 5,
-          "pra": 15
-        },
-        {
-          "date": "2026-11-29",
-          "pts": 27,
-          "reb": 6,
-          "ast": 2,
-          "pra": 35
-        },
-        {
-          "date": "2026-12-02",
-          "pts": 22,
-          "reb": 2,
-          "ast": 2,
-          "pra": 26
-        },
-        {
-          "date": "2026-12-06",
-          "pts": 20,
-          "reb": 3,
-          "ast": 3,
-          "pra": 26
-        }
-      ],
-      "l10": [
-        [
-          21,
-          5,
-          3
-        ],
-        [
-          24,
-          8,
-          5
-        ],
-        [
-          15,
-          3,
-          3
-        ],
-        [
-          21,
-          2,
-          3
-        ],
-        [
-          17,
-          1,
-          5
-        ],
-        [
-          21,
-          1,
-          5
-        ],
-        [
-          7,
-          3,
-          5
-        ],
-        [
-          27,
-          6,
-          2
-        ],
-        [
-          22,
-          2,
-          2
-        ],
-        [
-          20,
-          3,
-          3
-        ]
-      ]
-    },
-    {
-      "player": "LeBron James",
-      "player_id": "1966",
-      "team": "PHI",
-      "opp": "DET",
-      "home": true,
-      "time_et": "5:00 PM",
-      "status": null,
-      "minutes": 34.5,
-      "stats": {
-        "points": {
-          "proj": 18.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 6.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 6.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 33.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-23",
-          "pts": 23,
-          "reb": 6,
-          "ast": 3,
-          "pra": 32
-        },
-        {
-          "date": "2026-11-25",
-          "pts": 25,
-          "reb": 10,
-          "ast": 12,
-          "pra": 47
-        },
-        {
-          "date": "2026-11-27",
-          "pts": 21,
-          "reb": 7,
-          "ast": 6,
-          "pra": 34
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 20,
-          "reb": 7,
-          "ast": 7,
-          "pra": 34
-        },
-        {
-          "date": "2026-12-04",
-          "pts": 28,
-          "reb": 4,
-          "ast": 4,
-          "pra": 36
-        }
-      ],
-      "l10": [
-        [
-          22,
-          5,
-          5
-        ],
-        [
-          11,
-          8,
-          5
-        ],
-        [
-          15,
-          7,
-          11
-        ],
-        [
-          22,
-          3,
-          6
-        ],
-        [
-          21,
-          6,
-          6
-        ],
-        [
-          23,
-          6,
-          3
-        ],
-        [
-          25,
-          10,
-          12
-        ],
-        [
-          21,
-          7,
-          6
-        ],
-        [
-          20,
-          7,
-          7
-        ],
-        [
-          28,
-          4,
-          4
-        ]
-      ]
-    },
-    {
-      "player": "AJ Dybantsa",
-      "player_id": "5142718",
-      "team": "WAS",
-      "opp": "IND",
-      "home": true,
-      "time_et": "5:00 PM",
-      "status": null,
-      "minutes": 34.2,
-      "stats": {
-        "points": {
-          "proj": 18.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 8.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 3.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 30.0,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-24",
-          "pts": 20,
-          "reb": 11,
-          "ast": 7,
-          "pra": 38
-        },
-        {
-          "date": "2026-11-28",
-          "pts": 16,
-          "reb": 6,
-          "ast": 3,
-          "pra": 25
-        },
-        {
-          "date": "2026-11-30",
-          "pts": 17,
-          "reb": 6,
-          "ast": 4,
-          "pra": 27
-        },
-        {
-          "date": "2026-12-03",
-          "pts": 25,
-          "reb": 14,
-          "ast": 3,
-          "pra": 42
-        },
-        {
-          "date": "2026-12-06",
-          "pts": 22,
-          "reb": 8,
-          "ast": 2,
-          "pra": 32
-        }
-      ],
-      "l10": [
-        [
-          16,
-          7,
-          1
-        ],
-        [
-          21,
-          5,
-          3
-        ],
-        [
-          23,
-          12,
-          2
-        ],
-        [
-          20,
-          10,
-          6
-        ],
-        [
-          16,
-          8,
-          6
-        ],
-        [
-          20,
-          11,
-          7
-        ],
-        [
-          16,
-          6,
-          3
-        ],
-        [
-          17,
-          6,
-          4
-        ],
-        [
-          25,
-          14,
-          3
-        ],
-        [
-          22,
-          8,
-          2
-        ]
-      ]
-    },
-    {
-      "player": "Tyrese Haliburton",
-      "player_id": "4396993",
-      "team": "IND",
-      "opp": "WAS",
-      "home": false,
-      "time_et": "5:00 PM",
-      "status": null,
-      "minutes": 29.7,
-      "stats": {
-        "points": {
-          "proj": 18.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 4.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 7.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 31.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-10-23",
-          "pts": 18,
-          "reb": 6,
-          "ast": 7,
-          "pra": 31
-        },
-        {
-          "date": "2026-10-25",
-          "pts": 24,
-          "reb": 4,
-          "ast": 10,
-          "pra": 38
-        },
-        {
-          "date": "2026-10-26",
-          "pts": 22,
-          "reb": 6,
-          "ast": 9,
-          "pra": 37
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 12,
-          "reb": 2,
-          "ast": 6,
-          "pra": 20
-        },
-        {
-          "date": "2026-12-07",
-          "pts": 33,
-          "reb": 3,
-          "ast": 4,
-          "pra": 40
-        }
-      ],
-      "l10": [
-        [
-          23,
-          2,
-          12
-        ],
-        [
-          18,
-          6,
-          7
-        ],
-        [
-          24,
-          4,
-          10
-        ],
-        [
-          22,
-          6,
-          9
-        ],
-        [
-          12,
-          2,
-          6
-        ],
-        [
-          33,
-          3,
-          4
-        ]
-      ]
-    },
-    {
-      "player": "Brandon Miller",
-      "player_id": "4433287",
-      "team": "CHA",
-      "opp": "NYK",
-      "home": true,
-      "time_et": "5:00 PM",
-      "status": null,
-      "minutes": 31.6,
-      "stats": {
-        "points": {
-          "proj": 18.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 3.9,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 3.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 24.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-25",
-          "pts": 35,
-          "reb": 3,
-          "ast": 1,
-          "pra": 39
-        },
-        {
-          "date": "2026-11-28",
-          "pts": 4,
-          "reb": 1,
-          "ast": 3,
-          "pra": 8
-        },
-        {
-          "date": "2026-11-30",
-          "pts": 24,
-          "reb": 3,
-          "ast": 6,
-          "pra": 33
-        },
-        {
-          "date": "2026-12-02",
-          "pts": 12,
-          "reb": 3,
-          "ast": 3,
-          "pra": 18
-        },
-        {
-          "date": "2026-12-07",
-          "pts": 18,
-          "reb": 4,
-          "ast": 2,
-          "pra": 24
-        }
-      ],
-      "l10": [
-        [
-          8,
-          2,
-          1
-        ],
-        [
-          5,
-          2,
-          4
-        ],
-        [
-          28,
-          2,
-          4
-        ],
-        [
-          19,
-          8,
-          3
-        ],
-        [
-          20,
-          3,
-          5
-        ],
-        [
-          35,
-          3,
-          1
-        ],
-        [
-          4,
-          1,
-          3
-        ],
-        [
-          24,
-          3,
-          6
-        ],
-        [
-          12,
-          3,
-          3
-        ],
-        [
-          18,
-          4,
-          2
-        ]
-      ]
-    },
-    {
-      "player": "Yaxel Lendeborg",
-      "player_id": "5175737",
-      "team": "GSW",
-      "opp": "DEN",
-      "home": true,
-      "time_et": "8:00 PM",
-      "status": null,
-      "minutes": 31.4,
-      "stats": {
-        "points": {
-          "proj": 18.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 7.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 3.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 29.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-25",
-          "pts": 15,
-          "reb": 8,
-          "ast": 2,
-          "pra": 25
-        },
-        {
-          "date": "2026-11-27",
-          "pts": 18,
-          "reb": 7,
-          "ast": 2,
-          "pra": 27
-        },
-        {
-          "date": "2026-11-29",
-          "pts": 26,
-          "reb": 8,
-          "ast": 6,
-          "pra": 40
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 22,
-          "reb": 8,
-          "ast": 3,
-          "pra": 33
-        },
-        {
-          "date": "2026-12-07",
-          "pts": 8,
-          "reb": 9,
-          "ast": 4,
-          "pra": 21
-        }
-      ],
-      "l10": [
-        [
-          3,
-          7,
-          1
-        ],
-        [
-          28,
-          8,
-          3
-        ],
-        [
-          13,
-          5,
-          4
-        ],
-        [
-          11,
-          8,
-          7
-        ],
-        [
-          12,
-          8,
-          3
-        ],
-        [
-          15,
-          8,
-          2
-        ],
-        [
-          18,
-          7,
-          2
-        ],
-        [
-          26,
-          8,
-          6
-        ],
-        [
-          22,
-          8,
-          3
-        ],
-        [
-          8,
-          9,
-          4
-        ]
-      ]
-    },
-    {
-      "player": "Brandon Ingram",
-      "player_id": "3913176",
-      "team": "LAC",
-      "opp": "HOU",
-      "home": true,
-      "time_et": "8:30 PM",
-      "status": null,
-      "minutes": 32.8,
-      "stats": {
-        "points": {
-          "proj": 18.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
           "proj": 4.8,
           "line": null,
           "book": null,
           "over": null,
           "under": null
         },
-        "assists": {
-          "proj": 3.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
         "pra": {
-          "proj": 26.2,
+          "proj": 20.3,
           "line": null,
           "book": null,
           "over": null,
@@ -4929,515 +950,128 @@
         }
       },
       "last5": [
-        {
-          "date": "2026-11-25",
-          "pts": 18,
-          "reb": 5,
-          "ast": 4,
-          "pra": 27
-        },
-        {
-          "date": "2026-11-27",
-          "pts": 15,
-          "reb": 5,
-          "ast": 3,
-          "pra": 23
-        },
         {
           "date": "2026-11-29",
-          "pts": 8,
-          "reb": 7,
-          "ast": 4,
-          "pra": 19
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 18,
-          "reb": 6,
-          "ast": 9,
-          "pra": 33
-        },
-        {
-          "date": "2026-12-06",
-          "pts": 35,
-          "reb": 4,
-          "ast": 4,
-          "pra": 43
-        }
-      ],
-      "l10": [
-        [
-          7,
-          4,
-          3
-        ],
-        [
-          12,
-          3,
-          2
-        ],
-        [
-          23,
-          6,
-          0
-        ],
-        [
-          1,
-          1,
-          2
-        ],
-        [
-          16,
-          7,
-          4
-        ],
-        [
-          18,
-          5,
-          4
-        ],
-        [
-          15,
-          5,
-          3
-        ],
-        [
-          8,
-          7,
-          4
-        ],
-        [
-          18,
-          6,
-          9
-        ],
-        [
-          35,
-          4,
-          4
-        ]
-      ]
-    },
-    {
-      "player": "Coby White",
-      "player_id": "4395651",
-      "team": "CHA",
-      "opp": "NYK",
-      "home": true,
-      "time_et": "5:00 PM",
-      "status": null,
-      "minutes": 27.7,
-      "stats": {
-        "points": {
-          "proj": 18.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 2.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 3.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 25.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-25",
-          "pts": 11,
-          "reb": 5,
-          "ast": 6,
-          "pra": 22
-        },
-        {
-          "date": "2026-11-28",
-          "pts": 37,
-          "reb": 3,
-          "ast": 4,
-          "pra": 44
-        },
-        {
-          "date": "2026-11-30",
-          "pts": 32,
-          "reb": 2,
-          "ast": 2,
-          "pra": 36
-        },
-        {
-          "date": "2026-12-02",
-          "pts": 25,
-          "reb": 3,
-          "ast": 4,
-          "pra": 32
-        },
-        {
-          "date": "2026-12-07",
-          "pts": 20,
-          "reb": 2,
-          "ast": 3,
-          "pra": 25
-        }
-      ],
-      "l10": [
-        [
-          21,
-          3,
-          3
-        ],
-        [
-          21,
-          0,
-          1
-        ],
-        [
-          19,
-          3,
-          4
-        ],
-        [
-          11,
-          4,
-          9
-        ],
-        [
-          21,
-          3,
-          2
-        ],
-        [
-          11,
-          5,
-          6
-        ],
-        [
-          37,
-          3,
-          4
-        ],
-        [
-          32,
-          2,
-          2
-        ],
-        [
-          25,
-          3,
-          4
-        ],
-        [
-          20,
-          2,
-          3
-        ]
-      ]
-    },
-    {
-      "player": "Trey Murphy III",
-      "player_id": "4397688",
-      "team": "NOP",
-      "opp": "BKN",
-      "home": false,
-      "time_et": "5:30 PM",
-      "status": null,
-      "minutes": 32.7,
-      "stats": {
-        "points": {
-          "proj": 17.9,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 5.0,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 3.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 25.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-23",
-          "pts": 9,
-          "reb": 9,
-          "ast": 2,
-          "pra": 20
-        },
-        {
-          "date": "2026-11-27",
-          "pts": 25,
-          "reb": 2,
-          "ast": 0,
-          "pra": 27
-        },
-        {
-          "date": "2026-11-29",
-          "pts": 30,
-          "reb": 5,
-          "ast": 3,
-          "pra": 38
-        },
-        {
-          "date": "2026-12-02",
-          "pts": 21,
-          "reb": 6,
-          "ast": 3,
-          "pra": 30
-        },
-        {
-          "date": "2026-12-07",
-          "pts": 12,
-          "reb": 2,
-          "ast": 2,
-          "pra": 16
-        }
-      ],
-      "l10": [
-        [
-          15,
-          5,
-          5
-        ],
-        [
-          18,
-          5,
-          5
-        ],
-        [
-          10,
-          4,
-          5
-        ],
-        [
-          26,
-          7,
-          3
-        ],
-        [
-          17,
-          4,
-          1
-        ],
-        [
-          9,
-          9,
-          2
-        ],
-        [
-          25,
-          2,
-          0
-        ],
-        [
-          30,
-          5,
-          3
-        ],
-        [
-          21,
-          6,
-          3
-        ],
-        [
-          12,
-          2,
-          2
-        ]
-      ]
-    },
-    {
-      "player": "Jeremiah Fears",
-      "player_id": "5144091",
-      "team": "NOP",
-      "opp": "BKN",
-      "home": false,
-      "time_et": "5:30 PM",
-      "status": null,
-      "minutes": 31.4,
-      "stats": {
-        "points": {
-          "proj": 17.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 4.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 5.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 26.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-27",
-          "pts": 11,
-          "reb": 1,
-          "ast": 4,
-          "pra": 16
-        },
-        {
-          "date": "2026-11-29",
-          "pts": 11,
-          "reb": 2,
-          "ast": 5,
-          "pra": 18
-        },
-        {
-          "date": "2026-11-30",
-          "pts": 21,
-          "reb": 3,
-          "ast": 6,
-          "pra": 30
-        },
-        {
-          "date": "2026-12-02",
-          "pts": 20,
-          "reb": 7,
-          "ast": 10,
-          "pra": 37
-        },
-        {
-          "date": "2026-12-07",
           "pts": 14,
-          "reb": 4,
-          "ast": 3,
+          "reb": 5,
+          "ast": 5,
+          "pra": 24
+        },
+        {
+          "date": "2026-11-30",
+          "pts": 12,
+          "reb": 1,
+          "ast": 8,
           "pra": 21
+        },
+        {
+          "date": "2026-12-02",
+          "pts": 18,
+          "reb": 2,
+          "ast": 4,
+          "pra": 24
+        },
+        {
+          "date": "2026-12-05",
+          "pts": 12,
+          "reb": 6,
+          "ast": 8,
+          "pra": 26
+        },
+        {
+          "date": "2026-12-08",
+          "pts": 16,
+          "reb": 1,
+          "ast": 5,
+          "pra": 22
         }
       ],
       "l10": [
         [
-          19,
-          10,
-          10
-        ],
-        [
-          16,
-          5,
-          4
-        ],
-        [
-          22,
-          6,
-          5
-        ],
-        [
-          29,
-          5,
-          4
-        ],
-        [
-          7,
-          7,
-          11
-        ],
-        [
-          11,
-          1,
-          4
-        ],
-        [
-          11,
-          2,
-          5
-        ],
-        [
-          21,
+          9,
           3,
-          6
+          2
         ],
         [
-          20,
-          7,
-          10
+          12,
+          3,
+          8
         ],
         [
           14,
-          4,
-          3
+          3,
+          5
+        ],
+        [
+          6,
+          7,
+          5
+        ],
+        [
+          13,
+          3,
+          0
+        ],
+        [
+          14,
+          5,
+          5
+        ],
+        [
+          12,
+          1,
+          8
+        ],
+        [
+          18,
+          2,
+          4
+        ],
+        [
+          12,
+          6,
+          8
+        ],
+        [
+          16,
+          1,
+          5
         ]
       ]
     },
     {
-      "player": "Jaden McDaniels",
-      "player_id": "4431671",
-      "team": "MIN",
-      "opp": "SAC",
+      "player": "Devin Vassell",
+      "player_id": "4395630",
+      "team": "SAS",
+      "opp": "BOS",
       "home": false,
-      "time_et": "8:00 PM",
-      "status": "day-to-day",
-      "minutes": 33.2,
+      "time_et": "6:00 PM",
+      "status": null,
+      "minutes": 32.6,
       "stats": {
         "points": {
-          "proj": 17.1,
+          "proj": 11.8,
           "line": null,
           "book": null,
           "over": null,
           "under": null
         },
         "rebounds": {
-          "proj": 6.3,
+          "proj": 3.8,
           "line": null,
           "book": null,
           "over": null,
           "under": null
         },
         "assists": {
-          "proj": 3.9,
+          "proj": 2.9,
           "line": null,
           "book": null,
           "over": null,
           "under": null
         },
         "pra": {
-          "proj": 27.2,
+          "proj": 18.3,
           "line": null,
           "book": null,
           "over": null,
@@ -5446,1532 +1080,113 @@
       },
       "last5": [
         {
-          "date": "2026-11-25",
-          "pts": 32,
-          "reb": 10,
-          "ast": 5,
-          "pra": 47
+          "date": "2026-11-29",
+          "pts": 8,
+          "reb": 2,
+          "ast": 3,
+          "pra": 13
         },
         {
-          "date": "2026-11-27",
-          "pts": 13,
-          "reb": 8,
-          "ast": 2,
+          "date": "2026-11-30",
+          "pts": 17,
+          "reb": 4,
+          "ast": 9,
+          "pra": 30
+        },
+        {
+          "date": "2026-12-02",
+          "pts": 17,
+          "reb": 3,
+          "ast": 3,
           "pra": 23
         },
         {
-          "date": "2026-11-29",
-          "pts": 6,
-          "reb": 3,
+          "date": "2026-12-04",
+          "pts": 7,
+          "reb": 2,
           "ast": 2,
           "pra": 11
         },
         {
-          "date": "2026-12-01",
-          "pts": 17,
-          "reb": 7,
-          "ast": 2,
-          "pra": 26
-        },
-        {
-          "date": "2026-12-02",
-          "pts": 11,
-          "reb": 12,
-          "ast": 7,
-          "pra": 30
-        }
-      ],
-      "l10": [
-        [
-          13,
-          6,
-          3
-        ],
-        [
-          22,
-          5,
-          4
-        ],
-        [
-          17,
-          4,
-          1
-        ],
-        [
-          25,
-          5,
-          4
-        ],
-        [
-          34,
-          10,
-          6
-        ],
-        [
-          32,
-          10,
-          5
-        ],
-        [
-          13,
-          8,
-          2
-        ],
-        [
-          6,
-          3,
-          2
-        ],
-        [
-          17,
-          7,
-          2
-        ],
-        [
-          11,
-          12,
-          7
-        ]
-      ]
-    },
-    {
-      "player": "Ayo Dosunmu",
-      "player_id": "4397002",
-      "team": "MIN",
-      "opp": "SAC",
-      "home": false,
-      "time_et": "8:00 PM",
-      "status": null,
-      "minutes": 32.4,
-      "stats": {
-        "points": {
-          "proj": 17.0,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 4.0,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 4.0,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 24.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-27",
-          "pts": 27,
-          "reb": 4,
-          "ast": 8,
-          "pra": 39
-        },
-        {
-          "date": "2026-11-29",
-          "pts": 34,
-          "reb": 6,
-          "ast": 6,
-          "pra": 46
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 6,
-          "reb": 4,
-          "ast": 0,
-          "pra": 10
-        },
-        {
-          "date": "2026-12-02",
-          "pts": 10,
-          "reb": 2,
-          "ast": 2,
-          "pra": 14
-        },
-        {
-          "date": "2026-12-06",
-          "pts": 10,
-          "reb": 2,
-          "ast": 3,
-          "pra": 15
-        }
-      ],
-      "l10": [
-        [
-          30,
-          4,
-          5
-        ],
-        [
-          6,
-          4,
-          4
-        ],
-        [
-          19,
-          2,
-          2
-        ],
-        [
-          23,
-          3,
-          5
-        ],
-        [
-          16,
-          3,
-          4
-        ],
-        [
-          27,
-          4,
-          8
-        ],
-        [
-          34,
-          6,
-          6
-        ],
-        [
-          6,
-          4,
-          0
-        ],
-        [
-          10,
-          2,
-          2
-        ],
-        [
-          10,
-          2,
-          3
-        ]
-      ]
-    },
-    {
-      "player": "Darius Garland",
-      "player_id": "4396907",
-      "team": "LAC",
-      "opp": "HOU",
-      "home": true,
-      "time_et": "8:30 PM",
-      "status": null,
-      "minutes": 32.3,
-      "stats": {
-        "points": {
-          "proj": 16.9,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 2.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 6.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 26.0,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-27",
-          "pts": 19,
-          "reb": 3,
-          "ast": 9,
-          "pra": 31
-        },
-        {
-          "date": "2026-11-29",
-          "pts": 10,
-          "reb": 1,
-          "ast": 8,
-          "pra": 19
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 28,
-          "reb": 2,
-          "ast": 7,
-          "pra": 37
-        },
-        {
-          "date": "2026-12-02",
-          "pts": 8,
-          "reb": 3,
-          "ast": 8,
-          "pra": 19
-        },
-        {
-          "date": "2026-12-06",
+          "date": "2026-12-08",
           "pts": 16,
-          "reb": 1,
-          "ast": 7,
+          "reb": 3,
+          "ast": 5,
           "pra": 24
         }
       ],
       "l10": [
         [
-          20,
-          3,
-          7
-        ],
-        [
-          23,
-          0,
-          5
-        ],
-        [
-          16,
-          1,
-          2
-        ],
-        [
-          26,
-          1,
-          8
-        ],
-        [
-          12,
-          3,
+          15,
+          4,
           4
         ],
         [
-          19,
+          10,
+          4,
+          2
+        ],
+        [
+          16,
+          6,
+          2
+        ],
+        [
+          18,
           3,
+          1
+        ],
+        [
+          5,
+          5,
+          3
+        ],
+        [
+          8,
+          2,
+          3
+        ],
+        [
+          17,
+          4,
           9
         ],
         [
-          10,
-          1,
-          8
-        ],
-        [
-          28,
-          2,
-          7
-        ],
-        [
-          8,
-          3,
-          8
-        ],
-        [
-          16,
-          1,
-          7
-        ]
-      ]
-    },
-    {
-      "player": "Naz Reid",
-      "player_id": "4396971",
-      "team": "CHA",
-      "opp": "NYK",
-      "home": true,
-      "time_et": "5:00 PM",
-      "status": null,
-      "minutes": 34.0,
-      "stats": {
-        "points": {
-          "proj": 16.9,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 7.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 2.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 25.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-25",
-          "pts": 18,
-          "reb": 8,
-          "ast": 2,
-          "pra": 28
-        },
-        {
-          "date": "2026-11-28",
-          "pts": 27,
-          "reb": 4,
-          "ast": 2,
-          "pra": 33
-        },
-        {
-          "date": "2026-11-30",
-          "pts": 16,
-          "reb": 10,
-          "ast": 4,
-          "pra": 30
-        },
-        {
-          "date": "2026-12-02",
-          "pts": 9,
-          "reb": 3,
-          "ast": 1,
-          "pra": 13
-        },
-        {
-          "date": "2026-12-07",
-          "pts": 24,
-          "reb": 14,
-          "ast": 1,
-          "pra": 39
-        }
-      ],
-      "l10": [
-        [
-          16,
-          8,
-          3
-        ],
-        [
           17,
-          4,
+          3,
           3
         ],
         [
-          23,
-          11,
-          4
-        ],
-        [
-          12,
-          10,
-          3
-        ],
-        [
-          24,
-          6,
-          3
-        ],
-        [
-          18,
-          8,
-          2
-        ],
-        [
-          27,
-          4,
+          7,
+          2,
           2
         ],
         [
           16,
-          10,
-          4
-        ],
-        [
-          9,
           3,
-          1
-        ],
-        [
-          24,
-          14,
-          1
+          5
         ]
       ]
     },
     {
-      "player": "Kyshawn George",
-      "player_id": "5174563",
-      "team": "WAS",
-      "opp": "IND",
+      "player": "Neemias Queta",
+      "player_id": "4397424",
+      "team": "BOS",
+      "opp": "SAS",
       "home": true,
-      "time_et": "5:00 PM",
-      "status": null,
-      "minutes": 33.2,
-      "stats": {
-        "points": {
-          "proj": 16.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 4.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 4.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 26.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-24",
-          "pts": 24,
-          "reb": 9,
-          "ast": 3,
-          "pra": 36
-        },
-        {
-          "date": "2026-11-28",
-          "pts": 13,
-          "reb": 5,
-          "ast": 4,
-          "pra": 22
-        },
-        {
-          "date": "2026-11-30",
-          "pts": 13,
-          "reb": 4,
-          "ast": 5,
-          "pra": 22
-        },
-        {
-          "date": "2026-12-03",
-          "pts": 28,
-          "reb": 6,
-          "ast": 7,
-          "pra": 41
-        },
-        {
-          "date": "2026-12-06",
-          "pts": 19,
-          "reb": 3,
-          "ast": 5,
-          "pra": 27
-        }
-      ],
-      "l10": [
-        [
-          11,
-          2,
-          4
-        ],
-        [
-          18,
-          6,
-          1
-        ],
-        [
-          20,
-          2,
-          4
-        ],
-        [
-          11,
-          7,
-          5
-        ],
-        [
-          24,
-          3,
-          4
-        ],
-        [
-          24,
-          9,
-          3
-        ],
-        [
-          13,
-          5,
-          4
-        ],
-        [
-          13,
-          4,
-          5
-        ],
-        [
-          28,
-          6,
-          7
-        ],
-        [
-          19,
-          3,
-          5
-        ]
-      ]
-    },
-    {
-      "player": "Darryn Peterson",
-      "player_id": "5041955",
-      "team": "UTA",
-      "opp": "LAL",
-      "home": false,
-      "time_et": "8:00 PM",
-      "status": null,
-      "minutes": 32.4,
-      "stats": {
-        "points": {
-          "proj": 16.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 4.0,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 4.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 25.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-27",
-          "pts": 20,
-          "reb": 5,
-          "ast": 3,
-          "pra": 28
-        },
-        {
-          "date": "2026-11-29",
-          "pts": 19,
-          "reb": 3,
-          "ast": 2,
-          "pra": 24
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 19,
-          "reb": 5,
-          "ast": 4,
-          "pra": 28
-        },
-        {
-          "date": "2026-12-03",
-          "pts": 22,
-          "reb": 2,
-          "ast": 3,
-          "pra": 27
-        },
-        {
-          "date": "2026-12-06",
-          "pts": 21,
-          "reb": 1,
-          "ast": 6,
-          "pra": 28
-        }
-      ],
-      "l10": [
-        [
-          13,
-          5,
-          2
-        ],
-        [
-          11,
-          1,
-          3
-        ],
-        [
-          20,
-          10,
-          8
-        ],
-        [
-          6,
-          3,
-          5
-        ],
-        [
-          13,
-          6,
-          5
-        ],
-        [
-          20,
-          5,
-          3
-        ],
-        [
-          19,
-          3,
-          2
-        ],
-        [
-          19,
-          5,
-          4
-        ],
-        [
-          22,
-          2,
-          3
-        ],
-        [
-          21,
-          1,
-          6
-        ]
-      ]
-    },
-    {
-      "player": "Trae Young",
-      "player_id": "4277905",
-      "team": "WAS",
-      "opp": "IND",
-      "home": true,
-      "time_et": "5:00 PM",
-      "status": null,
-      "minutes": 32.7,
-      "stats": {
-        "points": {
-          "proj": 16.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 2.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 8.9,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 28.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-24",
-          "pts": 17,
-          "reb": 0,
-          "ast": 12,
-          "pra": 29
-        },
-        {
-          "date": "2026-11-28",
-          "pts": 19,
-          "reb": 3,
-          "ast": 7,
-          "pra": 29
-        },
-        {
-          "date": "2026-11-30",
-          "pts": 26,
-          "reb": 2,
-          "ast": 7,
-          "pra": 35
-        },
-        {
-          "date": "2026-12-03",
-          "pts": 12,
-          "reb": 2,
-          "ast": 10,
-          "pra": 24
-        },
-        {
-          "date": "2026-12-06",
-          "pts": 15,
-          "reb": 2,
-          "ast": 12,
-          "pra": 29
-        }
-      ],
-      "l10": [
-        [
-          0,
-          1,
-          8
-        ],
-        [
-          13,
-          2,
-          12
-        ],
-        [
-          11,
-          1,
-          8
-        ],
-        [
-          16,
-          2,
-          5
-        ],
-        [
-          11,
-          4,
-          11
-        ],
-        [
-          17,
-          0,
-          12
-        ],
-        [
-          19,
-          3,
-          7
-        ],
-        [
-          26,
-          2,
-          7
-        ],
-        [
-          12,
-          2,
-          10
-        ],
-        [
-          15,
-          2,
-          12
-        ]
-      ]
-    },
-    {
-      "player": "Amen Thompson",
-      "player_id": "4684740",
-      "team": "HOU",
-      "opp": "LAC",
-      "home": false,
-      "time_et": "8:30 PM",
-      "status": null,
-      "minutes": 33.3,
-      "stats": {
-        "points": {
-          "proj": 16.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 6.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 3.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 26.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-25",
-          "pts": 18,
-          "reb": 10,
-          "ast": 4,
-          "pra": 32
-        },
-        {
-          "date": "2026-11-28",
-          "pts": 20,
-          "reb": 5,
-          "ast": 5,
-          "pra": 30
-        },
-        {
-          "date": "2026-11-30",
-          "pts": 22,
-          "reb": 6,
-          "ast": 2,
-          "pra": 30
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 18,
-          "reb": 2,
-          "ast": 1,
-          "pra": 21
-        },
-        {
-          "date": "2026-12-06",
-          "pts": 11,
-          "reb": 7,
-          "ast": 4,
-          "pra": 22
-        }
-      ],
-      "l10": [
-        [
-          12,
-          10,
-          3
-        ],
-        [
-          26,
-          7,
-          7
-        ],
-        [
-          15,
-          9,
-          3
-        ],
-        [
-          22,
-          6,
-          0
-        ],
-        [
-          20,
-          4,
-          5
-        ],
-        [
-          18,
-          10,
-          4
-        ],
-        [
-          20,
-          5,
-          5
-        ],
-        [
-          22,
-          6,
-          2
-        ],
-        [
-          18,
-          2,
-          1
-        ],
-        [
-          11,
-          7,
-          4
-        ]
-      ]
-    },
-    {
-      "player": "Immanuel Quickley",
-      "player_id": "4395724",
-      "team": "TOR",
-      "opp": "MIL",
-      "home": false,
       "time_et": "6:00 PM",
       "status": null,
-      "minutes": 33.0,
+      "minutes": 24.2,
       "stats": {
         "points": {
-          "proj": 16.1,
+          "proj": 10.2,
           "line": null,
           "book": null,
           "over": null,
           "under": null
         },
         "rebounds": {
-          "proj": 3.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 7.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 26.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-23",
-          "pts": 13,
-          "reb": 3,
-          "ast": 6,
-          "pra": 22
-        },
-        {
-          "date": "2026-11-27",
-          "pts": 24,
-          "reb": 10,
-          "ast": 14,
-          "pra": 48
-        },
-        {
-          "date": "2026-11-29",
-          "pts": 18,
-          "reb": 1,
-          "ast": 14,
-          "pra": 33
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 15,
-          "reb": 3,
-          "ast": 9,
-          "pra": 27
-        },
-        {
-          "date": "2026-12-07",
-          "pts": 8,
-          "reb": 4,
-          "ast": 10,
-          "pra": 22
-        }
-      ],
-      "l10": [
-        [
-          26,
-          4,
-          6
-        ],
-        [
-          17,
-          6,
-          6
-        ],
-        [
-          14,
-          1,
-          7
-        ],
-        [
-          24,
-          3,
-          5
-        ],
-        [
-          18,
-          3,
-          10
-        ],
-        [
-          13,
-          3,
-          6
-        ],
-        [
-          24,
-          10,
-          14
-        ],
-        [
-          18,
-          1,
-          14
-        ],
-        [
-          15,
-          3,
-          9
-        ],
-        [
-          8,
-          4,
-          10
-        ]
-      ]
-    },
-    {
-      "player": "VJ Edgecombe",
-      "player_id": "5124612",
-      "team": "PHI",
-      "opp": "DET",
-      "home": true,
-      "time_et": "5:00 PM",
-      "status": null,
-      "minutes": 34.8,
-      "stats": {
-        "points": {
-          "proj": 15.2,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 5.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 4.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 25.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-27",
-          "pts": 9,
-          "reb": 5,
-          "ast": 7,
-          "pra": 21
-        },
-        {
-          "date": "2026-11-28",
-          "pts": 14,
-          "reb": 4,
-          "ast": 7,
-          "pra": 25
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 11,
-          "reb": 6,
-          "ast": 6,
-          "pra": 23
-        },
-        {
-          "date": "2026-12-02",
-          "pts": 26,
-          "reb": 3,
-          "ast": 4,
-          "pra": 33
-        },
-        {
-          "date": "2026-12-04",
-          "pts": 15,
-          "reb": 6,
-          "ast": 6,
-          "pra": 27
-        }
-      ],
-      "l10": [
-        [
-          14,
-          9,
-          4
-        ],
-        [
-          24,
-          8,
-          6
-        ],
-        [
-          16,
-          3,
-          6
-        ],
-        [
-          12,
-          7,
-          7
-        ],
-        [
-          18,
-          6,
-          5
-        ],
-        [
-          9,
-          5,
-          7
-        ],
-        [
-          14,
-          4,
-          7
-        ],
-        [
-          11,
-          6,
-          6
-        ],
-        [
-          26,
-          3,
-          4
-        ],
-        [
-          15,
-          6,
-          6
-        ]
-      ]
-    },
-    {
-      "player": "Domantas Sabonis",
-      "player_id": "3155942",
-      "team": "SAC",
-      "opp": "MIN",
-      "home": true,
-      "time_et": "8:00 PM",
-      "status": null,
-      "minutes": 30.7,
-      "stats": {
-        "points": {
-          "proj": 14.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 11.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 4.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 30.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-25",
-          "pts": 27,
-          "reb": 10,
-          "ast": 6,
-          "pra": 43
-        },
-        {
-          "date": "2026-11-29",
-          "pts": 14,
-          "reb": 19,
-          "ast": 3,
-          "pra": 36
-        },
-        {
-          "date": "2026-11-30",
-          "pts": 6,
-          "reb": 7,
-          "ast": 2,
-          "pra": 15
-        },
-        {
-          "date": "2026-12-02",
-          "pts": 21,
-          "reb": 11,
-          "ast": 6,
-          "pra": 38
-        },
-        {
-          "date": "2026-12-06",
-          "pts": 8,
-          "reb": 13,
-          "ast": 4,
-          "pra": 25
-        }
-      ],
-      "l10": [
-        [
-          11,
-          13,
-          3
-        ],
-        [
-          8,
-          13,
-          8
-        ],
-        [
-          19,
-          16,
-          1
-        ],
-        [
-          15,
-          17,
-          4
-        ],
-        [
-          20,
-          12,
-          8
-        ],
-        [
-          27,
-          10,
-          6
-        ],
-        [
-          14,
-          19,
-          3
-        ],
-        [
-          6,
-          7,
-          2
-        ],
-        [
-          21,
-          11,
-          6
-        ],
-        [
-          8,
-          13,
-          4
-        ]
-      ]
-    },
-    {
-      "player": "Davion Mitchell",
-      "player_id": "4278053",
-      "team": "MIA",
-      "opp": "CLE",
-      "home": true,
-      "time_et": "5:30 PM",
-      "status": null,
-      "minutes": 33.6,
-      "stats": {
-        "points": {
-          "proj": 13.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 2.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 8.6,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 25.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-27",
-          "pts": 12,
-          "reb": 1,
-          "ast": 9,
-          "pra": 22
-        },
-        {
-          "date": "2026-11-29",
-          "pts": 14,
-          "reb": 1,
-          "ast": 9,
-          "pra": 24
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 16,
-          "reb": 2,
-          "ast": 9,
-          "pra": 27
-        },
-        {
-          "date": "2026-12-03",
-          "pts": 16,
-          "reb": 2,
-          "ast": 12,
-          "pra": 30
-        },
-        {
-          "date": "2026-12-07",
-          "pts": 11,
-          "reb": 2,
-          "ast": 8,
-          "pra": 21
-        }
-      ],
-      "l10": [
-        [
-          15,
-          4,
-          9
-        ],
-        [
-          16,
-          3,
-          10
-        ],
-        [
-          24,
-          2,
-          6
-        ],
-        [
-          14,
-          4,
-          3
-        ],
-        [
-          20,
-          4,
-          10
-        ],
-        [
-          12,
-          1,
-          9
-        ],
-        [
-          14,
-          1,
-          9
-        ],
-        [
-          16,
-          2,
-          9
-        ],
-        [
-          16,
-          2,
-          12
-        ],
-        [
-          11,
-          2,
-          8
-        ]
-      ]
-    },
-    {
-      "player": "Jarrett Allen",
-      "player_id": "4066328",
-      "team": "CLE",
-      "opp": "MIA",
-      "home": false,
-      "time_et": "5:30 PM",
-      "status": null,
-      "minutes": 29.4,
-      "stats": {
-        "points": {
-          "proj": 13.0,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 8.5,
+          "proj": 7.6,
           "line": null,
           "book": null,
           "over": null,
@@ -6985,7 +1200,7 @@
           "under": null
         },
         "pra": {
-          "proj": 24.7,
+          "proj": 19.7,
           "line": null,
           "book": null,
           "over": null,
@@ -6994,339 +1209,71 @@
       },
       "last5": [
         {
-          "date": "2026-11-25",
-          "pts": 10,
-          "reb": 5,
-          "ast": 1,
-          "pra": 16
-        },
-        {
           "date": "2026-11-29",
-          "pts": 21,
-          "reb": 11,
-          "ast": 2,
-          "pra": 34
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 9,
-          "reb": 12,
-          "ast": 3,
-          "pra": 24
-        },
-        {
-          "date": "2026-12-03",
-          "pts": 22,
-          "reb": 12,
-          "ast": 1,
-          "pra": 35
-        },
-        {
-          "date": "2026-12-06",
-          "pts": 14,
-          "reb": 9,
-          "ast": 4,
-          "pra": 27
-        }
-      ],
-      "l10": [
-        [
-          9,
-          8,
-          1
-        ],
-        [
-          13,
-          14,
-          3
-        ],
-        [
-          19,
-          9,
-          4
-        ],
-        [
-          6,
-          8,
-          4
-        ],
-        [
-          16,
-          4,
-          0
-        ],
-        [
-          10,
-          5,
-          1
-        ],
-        [
-          21,
-          11,
-          2
-        ],
-        [
-          9,
-          12,
-          3
-        ],
-        [
-          22,
-          12,
-          1
-        ],
-        [
-          14,
-          9,
-          4
-        ]
-      ]
-    },
-    {
-      "player": "Donovan Clingan",
-      "player_id": "5105565",
-      "team": "POR",
-      "opp": "DAL",
-      "home": false,
-      "time_et": "6:00 PM",
-      "status": null,
-      "minutes": 28.5,
-      "stats": {
-        "points": {
-          "proj": 12.0,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 10.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 2.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 25.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-27",
-          "pts": 10,
-          "reb": 12,
-          "ast": 2,
-          "pra": 24
-        },
-        {
-          "date": "2026-11-29",
-          "pts": 11,
-          "reb": 13,
-          "ast": 2,
-          "pra": 26
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 17,
-          "reb": 13,
-          "ast": 3,
-          "pra": 33
-        },
-        {
-          "date": "2026-12-03",
-          "pts": 13,
-          "reb": 14,
-          "ast": 1,
-          "pra": 28
-        },
-        {
-          "date": "2026-12-05",
           "pts": 12,
           "reb": 6,
-          "ast": 2,
-          "pra": 20
-        }
-      ],
-      "l10": [
-        [
-          12,
-          12,
-          5
-        ],
-        [
-          7,
-          13,
-          2
-        ],
-        [
-          22,
-          13,
-          4
-        ],
-        [
-          15,
-          18,
-          5
-        ],
-        [
-          5,
-          8,
-          2
-        ],
-        [
-          10,
-          12,
-          2
-        ],
-        [
-          11,
-          13,
-          2
-        ],
-        [
-          17,
-          13,
-          3
-        ],
-        [
-          13,
-          14,
-          1
-        ],
-        [
-          12,
-          6,
-          2
-        ]
-      ]
-    },
-    {
-      "player": "Ivica Zubac",
-      "player_id": "4017837",
-      "team": "IND",
-      "opp": "WAS",
-      "home": false,
-      "time_et": "5:00 PM",
-      "status": null,
-      "minutes": 25.9,
-      "stats": {
-        "points": {
-          "proj": 12.0,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 10.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 2.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 24.7,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-27",
-          "pts": 5,
-          "reb": 16,
-          "ast": 2,
-          "pra": 23
+          "ast": 0,
+          "pra": 18
         },
         {
-          "date": "2026-11-28",
-          "pts": 14,
-          "reb": 16,
-          "ast": 4,
-          "pra": 34
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 5,
-          "reb": 11,
-          "ast": 1,
-          "pra": 17
-        },
-        {
-          "date": "2026-12-02",
+          "date": "2026-11-30",
           "pts": 12,
           "reb": 4,
           "ast": 2,
           "pra": 18
         },
         {
-          "date": "2026-12-07",
-          "pts": 16,
-          "reb": 12,
-          "ast": 4,
-          "pra": 32
+          "date": "2026-12-02",
+          "pts": 12,
+          "reb": 5,
+          "ast": 0,
+          "pra": 17
+        },
+        {
+          "date": "2026-12-05",
+          "pts": 10,
+          "reb": 6,
+          "ast": 2,
+          "pra": 18
+        },
+        {
+          "date": "2026-12-08",
+          "pts": 8,
+          "reb": 6,
+          "ast": 3,
+          "pra": 17
         }
       ],
       "l10": [
         [
-          8,
-          5,
-          2
+          17,
+          10,
+          3
         ],
         [
-          4,
-          3,
+          15,
+          7,
+          1
+        ],
+        [
+          6,
+          10,
           4
         ],
         [
           21,
-          10,
+          5,
           2
         ],
         [
-          10,
-          14,
-          1
-        ],
-        [
-          14,
-          15,
-          1
-        ],
-        [
-          5,
-          16,
-          2
-        ],
-        [
-          14,
-          16,
-          4
-        ],
-        [
-          5,
           11,
-          1
+          22,
+          3
+        ],
+        [
+          12,
+          6,
+          0
         ],
         [
           12,
@@ -7334,45 +1281,55 @@
           2
         ],
         [
-          16,
           12,
-          4
+          5,
+          0
+        ],
+        [
+          10,
+          6,
+          2
+        ],
+        [
+          8,
+          6,
+          3
         ]
       ]
     },
     {
-      "player": "Josh Giddey",
-      "player_id": "4871145",
-      "team": "CHI",
-      "opp": "ORL",
+      "player": "Julian Champagnie",
+      "player_id": "4592479",
+      "team": "SAS",
+      "opp": "BOS",
       "home": false,
-      "time_et": "5:00 PM",
-      "status": "day-to-day",
-      "minutes": 29.3,
+      "time_et": "6:00 PM",
+      "status": null,
+      "minutes": 26.7,
       "stats": {
         "points": {
-          "proj": 11.6,
+          "proj": 9.2,
           "line": null,
           "book": null,
           "over": null,
           "under": null
         },
         "rebounds": {
-          "proj": 6.3,
+          "proj": 4.3,
           "line": null,
           "book": null,
           "over": null,
           "under": null
         },
         "assists": {
-          "proj": 7.8,
+          "proj": 1.5,
           "line": null,
           "book": null,
           "over": null,
           "under": null
         },
         "pra": {
-          "proj": 26.6,
+          "proj": 15.0,
           "line": null,
           "book": null,
           "over": null,
@@ -7381,127 +1338,127 @@
       },
       "last5": [
         {
-          "date": "2026-11-22",
-          "pts": 23,
-          "reb": 14,
-          "ast": 22,
-          "pra": 59
-        },
-        {
-          "date": "2026-11-23",
-          "pts": 4,
-          "reb": 2,
-          "ast": 11,
-          "pra": 17
-        },
-        {
-          "date": "2026-11-25",
-          "pts": 12,
-          "reb": 11,
-          "ast": 7,
-          "pra": 30
-        },
-        {
-          "date": "2026-12-01",
-          "pts": 6,
-          "reb": 4,
-          "ast": 12,
-          "pra": 22
-        },
-        {
-          "date": "2026-12-03",
-          "pts": 12,
-          "reb": 7,
-          "ast": 5,
+          "date": "2026-11-29",
+          "pts": 14,
+          "reb": 10,
+          "ast": 0,
           "pra": 24
+        },
+        {
+          "date": "2026-11-30",
+          "pts": 27,
+          "reb": 5,
+          "ast": 4,
+          "pra": 36
+        },
+        {
+          "date": "2026-12-02",
+          "pts": 0,
+          "reb": 5,
+          "ast": 2,
+          "pra": 7
+        },
+        {
+          "date": "2026-12-04",
+          "pts": 6,
+          "reb": 2,
+          "ast": 2,
+          "pra": 10
+        },
+        {
+          "date": "2026-12-08",
+          "pts": 6,
+          "reb": 7,
+          "ast": 2,
+          "pra": 15
         }
       ],
       "l10": [
         [
-          15,
-          10,
-          14
-        ],
-        [
-          8,
-          8,
-          5
-        ],
-        [
+          20,
           4,
-          4,
-          8
+          1
         ],
         [
-          18,
-          14,
-          9
+          9,
+          3,
+          3
         ],
         [
-          2,
-          6,
-          7
-        ],
-        [
-          23,
-          14,
-          22
-        ],
-        [
-          4,
-          2,
-          11
-        ],
-        [
-          12,
-          11,
-          7
-        ],
-        [
-          6,
-          4,
-          12
-        ],
-        [
-          12,
+          22,
           7,
-          5
+          3
+        ],
+        [
+          11,
+          4,
+          1
+        ],
+        [
+          7,
+          4,
+          3
+        ],
+        [
+          14,
+          10,
+          0
+        ],
+        [
+          27,
+          5,
+          4
+        ],
+        [
+          0,
+          5,
+          2
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          7,
+          2
         ]
       ]
     },
     {
-      "player": "Ausar Thompson",
-      "player_id": "4684742",
-      "team": "DET",
-      "opp": "PHI",
+      "player": "Keldon Johnson",
+      "player_id": "4395723",
+      "team": "SAS",
+      "opp": "BOS",
       "home": false,
-      "time_et": "5:00 PM",
-      "status": null,
-      "minutes": 31.6,
+      "time_et": "6:00 PM",
+      "status": "day-to-day",
+      "minutes": 19.4,
       "stats": {
         "points": {
-          "proj": 11.5,
+          "proj": 6.8,
           "line": null,
           "book": null,
           "over": null,
           "under": null
         },
         "rebounds": {
-          "proj": 7.8,
+          "proj": 3.7,
           "line": null,
           "book": null,
           "over": null,
           "under": null
         },
         "assists": {
-          "proj": 5.9,
+          "proj": 1.4,
           "line": null,
           "book": null,
           "over": null,
           "under": null
         },
         "pra": {
-          "proj": 25.9,
+          "proj": 11.9,
           "line": null,
           "book": null,
           "over": null,
@@ -7510,220 +1467,220 @@
       },
       "last5": [
         {
-          "date": "2026-11-27",
-          "pts": 12,
-          "reb": 6,
-          "ast": 4,
-          "pra": 22
-        },
-        {
           "date": "2026-11-29",
-          "pts": 11,
-          "reb": 7,
-          "ast": 7,
-          "pra": 25
+          "pts": 9,
+          "reb": 2,
+          "ast": 1,
+          "pra": 12
         },
         {
           "date": "2026-11-30",
-          "pts": 10,
-          "reb": 3,
-          "ast": 6,
-          "pra": 19
+          "pts": 16,
+          "reb": 4,
+          "ast": 2,
+          "pra": 22
         },
         {
           "date": "2026-12-02",
-          "pts": 11,
+          "pts": 2,
+          "reb": 3,
+          "ast": 2,
+          "pra": 7
+        },
+        {
+          "date": "2026-12-04",
+          "pts": 8,
+          "reb": 5,
+          "ast": 1,
+          "pra": 14
+        },
+        {
+          "date": "2026-12-08",
+          "pts": 6,
+          "reb": 2,
+          "ast": 1,
+          "pra": 9
+        }
+      ],
+      "l10": [
+        [
+          10,
+          5,
+          3
+        ],
+        [
+          10,
+          4,
+          4
+        ],
+        [
+          12,
+          4,
+          5
+        ],
+        [
+          3,
+          12,
+          2
+        ],
+        [
+          3,
+          4,
+          0
+        ],
+        [
+          9,
+          2,
+          1
+        ],
+        [
+          16,
+          4,
+          2
+        ],
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          8,
+          5,
+          1
+        ],
+        [
+          6,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "player": "Mitchell Robinson",
+      "player_id": "4351852",
+      "team": "BOS",
+      "opp": "SAS",
+      "home": true,
+      "time_et": "6:00 PM",
+      "status": null,
+      "minutes": 18.0,
+      "stats": {
+        "points": {
+          "proj": 4.8,
+          "line": null,
+          "book": null,
+          "over": null,
+          "under": null
+        },
+        "rebounds": {
+          "proj": 6.4,
+          "line": null,
+          "book": null,
+          "over": null,
+          "under": null
+        },
+        "assists": {
+          "proj": 0.7,
+          "line": null,
+          "book": null,
+          "over": null,
+          "under": null
+        },
+        "pra": {
+          "proj": 12.2,
+          "line": null,
+          "book": null,
+          "over": null,
+          "under": null
+        }
+      },
+      "last5": [
+        {
+          "date": "2026-11-18",
+          "pts": 6,
           "reb": 4,
-          "ast": 6,
-          "pra": 21
+          "ast": 1,
+          "pra": 11
+        },
+        {
+          "date": "2026-11-30",
+          "pts": 5,
+          "reb": 8,
+          "ast": 0,
+          "pra": 13
+        },
+        {
+          "date": "2026-12-02",
+          "pts": 2,
+          "reb": 5,
+          "ast": 1,
+          "pra": 8
         },
         {
           "date": "2026-12-05",
-          "pts": 18,
-          "reb": 13,
-          "ast": 10,
-          "pra": 41
-        }
-      ],
-      "l10": [
-        [
-          14,
-          9,
-          12
-        ],
-        [
-          10,
-          7,
-          4
-        ],
-        [
-          13,
-          6,
-          3
-        ],
-        [
-          18,
-          12,
-          5
-        ],
-        [
-          6,
-          10,
-          7
-        ],
-        [
-          12,
-          6,
-          4
-        ],
-        [
-          11,
-          7,
-          7
-        ],
-        [
-          10,
-          3,
-          6
-        ],
-        [
-          11,
-          4,
-          6
-        ],
-        [
-          18,
-          13,
-          10
-        ]
-      ]
-    },
-    {
-      "player": "Walker Kessler",
-      "player_id": "4433136",
-      "team": "LAL",
-      "opp": "UTA",
-      "home": true,
-      "time_et": "8:00 PM",
-      "status": null,
-      "minutes": 30.8,
-      "stats": {
-        "points": {
-          "proj": 11.4,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "rebounds": {
-          "proj": 11.0,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "assists": {
-          "proj": 2.1,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        },
-        "pra": {
-          "proj": 24.8,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
-        }
-      },
-      "last5": [
-        {
-          "date": "2026-11-27",
-          "pts": 10,
-          "reb": 13,
-          "ast": 4,
-          "pra": 27
-        },
-        {
-          "date": "2026-11-29",
-          "pts": 11,
-          "reb": 16,
-          "ast": 2,
-          "pra": 29
-        },
-        {
-          "date": "2026-11-30",
-          "pts": 10,
-          "reb": 12,
-          "ast": 1,
-          "pra": 23
-        },
-        {
-          "date": "2026-12-02",
-          "pts": 11,
-          "reb": 10,
+          "pts": 4,
+          "reb": 5,
           "ast": 0,
-          "pra": 21
+          "pra": 9
         },
         {
-          "date": "2026-12-06",
-          "pts": 6,
-          "reb": 11,
-          "ast": 6,
-          "pra": 23
+          "date": "2026-12-08",
+          "pts": 7,
+          "reb": 15,
+          "ast": 0,
+          "pra": 22
         }
       ],
       "l10": [
         [
-          10,
-          11,
-          3
-        ],
-        [
-          14,
           12,
-          3
-        ],
-        [
-          10,
-          11,
-          1
-        ],
-        [
-          15,
           7,
           2
         ],
         [
-          10,
-          12,
-          0
-        ],
-        [
-          10,
-          13,
-          4
-        ],
-        [
-          11,
-          16,
+          2,
+          6,
           2
         ],
         [
-          10,
-          12,
-          1
-        ],
-        [
-          11,
-          10,
+          2,
+          2,
           0
         ],
         [
+          0,
+          7,
+          1
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
           6,
-          11,
-          6
+          4,
+          1
+        ],
+        [
+          5,
+          8,
+          0
+        ],
+        [
+          2,
+          5,
+          1
+        ],
+        [
+          4,
+          5,
+          0
+        ],
+        [
+          7,
+          15,
+          0
         ]
       ]
     }
