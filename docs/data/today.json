@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-11T18:53:00Z",
+  "generated_at": "2026-12-11T21:31:16Z",
   "date": "2026-12-11",
   "early_look": false,
   "model": "lightgbm",
-  "note": "Projections come from the PRA model (LightGBM trained on three seasons: recent form, minutes, opponent, pace and spread, rest, and teammates out). Lines from FanDuel/DraftKings (10 of 11 players have at least one). Colors show where the projection sits vs. the line: red below, gold about even, green above (a guide, not a bet signal). 0 cells are boxed: the model's chance beats the price's break-even by 2+ points.",
+  "note": "Projections come from the PRA model (LightGBM trained on three seasons: recent form, minutes, opponent, pace and spread, rest, and teammates out). Lines from FanDuel/DraftKings (11 of 11 players have at least one). Colors show where the projection sits vs. the line: red below, gold about even, green above (a guide, not a bet signal). 0 cells are boxed: the model's chance beats the price's break-even by 2+ points.",
   "lines_fetched_at": "2026-12-11T06:24:18Z",
   "unmatched_lines": [],
   "players": [
@@ -1429,17 +1429,23 @@
       "stats": {
         "points": {
           "proj": 9.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 9.5,
+          "book": "DraftKings",
+          "over": -116,
+          "under": -110,
+          "p_over": 0.489,
+          "call": null,
+          "edge": 0.0
         },
         "rebounds": {
           "proj": 4.5,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 4.5,
+          "book": "DraftKings",
+          "over": -109,
+          "under": -120,
+          "p_over": 0.478,
+          "call": null,
+          "edge": 0.0
         },
         "assists": {
           "proj": 1.6,
@@ -1450,10 +1456,13 @@
         },
         "pra": {
           "proj": 15.3,
-          "line": null,
-          "book": null,
-          "over": null,
-          "under": null
+          "line": 16.5,
+          "book": "DraftKings",
+          "over": -103,
+          "under": -128,
+          "p_over": 0.455,
+          "call": null,
+          "edge": 0.0
         }
       },
       "last5": [
@@ -1548,7 +1557,7 @@
     }
   ],
   "injury_check": {
-    "checked_at": "2026-12-11T18:53:01Z",
+    "checked_at": "2026-12-11T21:31:16Z",
     "since": "2026-12-11T07:25:52Z",
     "since_label": "this morning's board",
     "status_changes": [],
