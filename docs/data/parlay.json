@@ -6082,7 +6082,7 @@
   ],
   "early": {},
   "note": "3 PRA overs (2 if no 3-leg parlay fits) from the greenest stars on the board (book PRA line 30.5+, our projection furthest over it), one per game, at about +100 to +300 real odds. First picked the evening before, refreshed by each run, then re-picked from the full morning board and locked. Graded the next morning. It's for fun: expect the book's cut over time.",
-  "generated_at": "2026-12-12T06:22:59Z",
+  "generated_at": "2026-12-12T07:22:33Z",
   "early_history": [
     {
       "date": "2026-10-20",
@@ -6319,21 +6319,11 @@
     }
   ],
   "today": {
-    "date": "2026-12-11",
-    "method": "night",
-    "picked_at": "2026-12-11T23:49:21Z",
-    "missing_games": [],
-    "candidates": 0,
-    "legs": [],
-    "status": "none",
-    "note": "No parlay yet: ESPN hasn't posted tomorrow's player lines."
-  },
-  "next": {
     "date": "2026-12-12",
     "method": "night",
     "picked_at": "2026-12-12T06:22:59Z",
     "missing_games": [],
-    "candidates": 13,
+    "candidates": 12,
     "legs": [
       {
         "player": "Tyrese Maxey",
@@ -6350,14 +6340,15 @@
         "book_line": 30.5,
         "proj": 32.7,
         "prob": 0.588,
-        "book_prob": 0.577,
-        "gap": 0.01,
-        "odds": -152,
+        "book_prob": 0.615,
+        "gap": -0.028,
+        "odds": -180,
         "book": "DraftKings",
         "blowout_risk": "low",
         "minutes_confidence": "high",
         "green": 0.0724,
-        "reasoning": "Model projects 32.7 PRA, 7% over the book's 30.5 line; this leg is 29.5 at -152 (book 58%, model 59%). Projected for 35.5 minutes; PHI -3.5 spread."
+        "reasoning": "Model projects 32.7 PRA, 7% over the book's 30.5 line; this leg is 29.5 at -180 (book 62%, model 59%). Projected for 35.5 minutes; PHI -3.5 spread.",
+        "night_odds": -152
       },
       {
         "player": "Keyonte George",
@@ -6374,14 +6365,15 @@
         "book_line": 30.5,
         "proj": 32.2,
         "prob": 0.567,
-        "book_prob": 0.563,
-        "gap": 0.004,
-        "odds": -143,
+        "book_prob": 0.574,
+        "gap": -0.007,
+        "odds": -150,
         "book": "DraftKings",
         "blowout_risk": "low",
         "minutes_confidence": "high",
         "green": 0.055,
-        "reasoning": "Model projects 32.2 PRA, 6% over the book's 30.5 line; this leg is 29.5 at -143 (book 56%, model 57%). Projected for 35.2 minutes; UTA +5.5 spread."
+        "reasoning": "Model projects 32.2 PRA, 6% over the book's 30.5 line; this leg is 29.5 at -150 (book 57%, model 57%). Projected for 35.2 minutes; UTA +5.5 spread.",
+        "night_odds": -143
       },
       {
         "player": "Donovan Mitchell",
@@ -6405,11 +6397,39 @@
         "blowout_risk": "low",
         "minutes_confidence": "high",
         "green": 0.0116,
-        "reasoning": "Model projects 34.9 PRA, 1% over the book's 34.5 line; this leg is 29.5 at -282 (book 71%, model 67%). Projected for 34.0 minutes; CLE -3.5 spread."
+        "reasoning": "Model projects 34.9 PRA, 1% over the book's 34.5 line; this leg is 29.5 at -282 (book 71%, model 67%). Projected for 34.0 minutes; CLE -3.5 spread.",
+        "night_odds": -282
       }
     ],
-    "combined_odds": 282,
+    "combined_odds": 251,
     "status": "pending",
-    "checked_at": "2026-12-12T06:22:59Z"
+    "checked_at": "2026-12-12T07:22:33Z",
+    "morning_repick": true,
+    "night": {
+      "combined_odds": 282,
+      "picked_at": "2026-12-12T06:22:59Z",
+      "legs": [
+        {
+          "player": "Tyrese Maxey",
+          "stat": "pra",
+          "line": 29.5,
+          "odds": -152
+        },
+        {
+          "player": "Keyonte George",
+          "stat": "pra",
+          "line": 29.5,
+          "odds": -143
+        },
+        {
+          "player": "Donovan Mitchell",
+          "stat": "pra",
+          "line": 29.5,
+          "odds": -282
+        }
+      ]
+    },
+    "morning_checked": "2026-12-12T07:22:33Z",
+    "changes": []
   }
 }
