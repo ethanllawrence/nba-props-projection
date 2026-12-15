@@ -1,535 +1,728 @@
 {
-  "date": "2026-12-14",
-  "fetched_at": "2026-12-14T04:09:30Z",
-  "allowance": 19,
+  "date": "2026-12-15",
+  "fetched_at": "2026-12-15T10:33:48Z",
+  "allowance": 20,
   "early_reserve": 0,
   "events": [
     {
-      "event_id": "c4840ea749393e514e5c22fa27b3ee75",
-      "home": "CHI",
-      "away": "MIA",
-      "commence_time": "2026-12-15T01:10:00Z"
+      "event_id": "e57194a2289b9f9bbc6466242a468a0b",
+      "home": "CLE",
+      "away": "SAS",
+      "commence_time": "2026-12-16T01:11:00Z"
     },
     {
-      "event_id": "d046e964a12354295244efb4fedeff55",
-      "home": "BOS",
-      "away": "WAS",
-      "commence_time": "2026-12-15T00:40:00Z"
-    },
-    {
-      "event_id": "c1a10c3775ac149135effcb2e95d48e8",
-      "home": "DAL",
-      "away": "MIL",
-      "commence_time": "2026-12-15T01:10:00Z"
-    },
-    {
-      "event_id": "a3ab4b705b9367f188a0e2d2d6f99258",
-      "home": "CHA",
-      "away": "TOR",
-      "commence_time": "2026-12-15T00:10:00Z"
-    },
-    {
-      "event_id": "8c46b2e825f00219fbdec92b9216d252",
-      "home": "ORL",
-      "away": "PHI",
-      "commence_time": "2026-12-15T00:10:00Z"
-    },
-    {
-      "event_id": "288428111619a0d62ffbfe45224bf9f9",
-      "home": "MEM",
-      "away": "GSW",
-      "commence_time": "2026-12-15T01:10:00Z"
-    },
-    {
-      "event_id": "18b48d840f42cf5c005542fcfa5aa5d3",
-      "home": "PHX",
-      "away": "ATL",
-      "commence_time": "2026-12-15T02:10:00Z"
+      "event_id": "bade1318616ed803656414ff90a37fb5",
+      "home": "POR",
+      "away": "DEN",
+      "commence_time": "2026-12-16T04:10:00Z"
     }
   ],
-  "games_on_slate": 7,
-  "games_fetched": 7,
+  "games_on_slate": 2,
+  "games_fetched": 2,
   "markets": [
     "player_points_rebounds_assists",
-    "player_points"
+    "player_points",
+    "player_rebounds",
+    "player_assists"
   ],
   "markets_by_game": {
-    "MIA @ CHI": [
+    "SAS @ CLE": [
+      "assists",
       "points",
-      "pra"
+      "pra",
+      "rebounds"
     ],
-    "WAS @ BOS": [
+    "DEN @ POR": [
+      "assists",
       "points",
-      "pra"
-    ],
-    "MIL @ DAL": [
-      "points",
-      "pra"
-    ],
-    "TOR @ CHA": [
-      "points",
-      "pra"
-    ],
-    "PHI @ ORL": [
-      "pra"
-    ],
-    "GSW @ MEM": [
-      "pra"
-    ],
-    "ATL @ PHX": [
-      "pra"
+      "pra",
+      "rebounds"
     ]
   },
-  "ladder_events": [
-    "c4840ea749393e514e5c22fa27b3ee75",
-    "d046e964a12354295244efb4fedeff55",
-    "c1a10c3775ac149135effcb2e95d48e8",
-    "a3ab4b705b9367f188a0e2d2d6f99258"
+  "ladder_events": [],
+  "free_ladder_events": [
+    "bade1318616ed803656414ff90a37fb5",
+    "e57194a2289b9f9bbc6466242a468a0b"
   ],
-  "free_ladder_events": [],
-  "credits_spent": 6,
+  "credits_spent": 0,
   "credits_remaining": 486,
   "lines": {
-    "aj dybantsa": {
+    "james harden": {
       "points": {
         "line": 16.5,
-        "book": "FanDuel",
-        "over": -102,
-        "under": -130
+        "over": -119,
+        "under": -107,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "assists": {
+        "line": 6.5,
+        "over": -101,
+        "under": -131,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "rebounds": {
+        "line": 4.5,
+        "over": -118,
+        "under": -112,
+        "book": "DraftKings",
+        "source": "ESPN"
       },
       "pra": {
-        "line": 26.5,
-        "book": "FanDuel",
-        "over": -118,
-        "under": -112
+        "line": 28.5,
+        "over": -109,
+        "under": -120,
+        "book": "DraftKings",
+        "source": "ESPN"
       }
     },
-    "anthony davis": {
+    "tobias harris": {
       "points": {
-        "line": 20.5,
-        "book": "FanDuel",
-        "over": -114,
-        "under": -114
+        "line": 8.5,
+        "over": 101,
+        "under": -128,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "rebounds": {
+        "line": 3.5,
+        "over": -109,
+        "under": -121,
+        "book": "DraftKings",
+        "source": "ESPN"
+      }
+    },
+    "donovan mitchell": {
+      "points": {
+        "line": 24.5,
+        "over": -119,
+        "under": -107,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "assists": {
+        "line": 4.5,
+        "over": -101,
+        "under": -130,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "rebounds": {
+        "line": 4.5,
+        "over": -106,
+        "under": -125,
+        "book": "DraftKings",
+        "source": "ESPN"
       },
       "pra": {
         "line": 33.5,
-        "book": "FanDuel",
-        "over": -118,
-        "under": -112
+        "over": -123,
+        "under": -107,
+        "book": "DraftKings",
+        "source": "ESPN"
       }
     },
-    "trae young": {
+    "jarrett allen": {
       "points": {
-        "line": 15.5,
-        "book": "FanDuel",
-        "over": -114,
-        "under": -114
-      },
-      "pra": {
-        "line": 27.5,
-        "book": "FanDuel",
-        "over": -104,
-        "under": -128
-      }
-    },
-    "kyshawn george": {
-      "points": {
-        "line": 14.5,
-        "book": "FanDuel",
+        "line": 10.5,
         "over": -112,
-        "under": -118
+        "under": -114,
+        "book": "DraftKings",
+        "source": "ESPN"
       },
-      "pra": {
-        "line": 23.5,
-        "book": "FanDuel",
-        "over": -122,
-        "under": -108
-      }
-    },
-    "alex sarr": {
-      "points": {
+      "rebounds": {
         "line": 7.5,
-        "book": "FanDuel",
-        "over": -130,
-        "under": -102
-      },
-      "pra": {
-        "line": 15.5,
-        "book": "FanDuel",
-        "over": -106,
-        "under": -125
-      }
-    },
-    "bilal coulibaly": {
-      "points": {
-        "line": 6.5,
-        "book": "FanDuel",
-        "over": -114,
-        "under": -114
-      }
-    },
-    "tyler herro": {
-      "points": {
-        "line": 21.5,
-        "book": "FanDuel",
-        "over": 102,
-        "under": -136
-      },
-      "pra": {
-        "line": 30.5,
-        "book": "FanDuel",
-        "over": -118,
-        "under": -112
-      }
-    },
-    "daniel gafford": {
-      "points": {
-        "line": 12.5,
-        "book": "FanDuel",
-        "over": -118,
-        "under": -112
-      },
-      "pra": {
-        "line": 22.5,
-        "book": "FanDuel",
-        "over": -125,
-        "under": -106
-      }
-    },
-    "morez johnson": {
-      "points": {
-        "line": 6.5,
-        "book": "FanDuel",
-        "over": -136,
-        "under": 102
-      }
-    },
-    "jaime jaquez": {
-      "points": {
-        "line": 13.5,
-        "book": "FanDuel",
-        "over": -114,
-        "under": -114
-      },
-      "pra": {
-        "line": 22.5,
-        "book": "FanDuel",
-        "over": -104,
-        "under": -128
-      }
-    },
-    "p j washington": {
-      "points": {
-        "line": 14.5,
-        "book": "FanDuel",
-        "over": -128,
-        "under": -104
-      },
-      "pra": {
-        "line": 23.5,
-        "book": "FanDuel",
-        "over": -106,
-        "under": -125
-      }
-    },
-    "ryan rollins": {
-      "points": {
-        "line": 12.5,
-        "book": "FanDuel",
-        "over": -118,
-        "under": -112
-      },
-      "pra": {
-        "line": 21.5,
-        "book": "FanDuel",
-        "over": -125,
-        "under": -106
-      }
-    },
-    "zaccharie risacher": {
-      "points": {
-        "line": 9.5,
-        "book": "FanDuel",
-        "over": -130,
-        "under": -102
-      }
-    },
-    "kyle kuzma": {
-      "points": {
-        "line": 11.5,
-        "book": "FanDuel",
-        "over": -122,
-        "under": -108
-      },
-      "pra": {
-        "line": 17.5,
-        "book": "FanDuel",
-        "over": -122,
-        "under": -108
-      }
-    },
-    "caleb martin": {
-      "points": {
-        "line": 5.5,
-        "book": "FanDuel",
-        "over": -136,
-        "under": 102
-      },
-      "pra": {
-        "line": 12.5,
-        "book": "FanDuel",
-        "over": -102,
-        "under": -130
-      }
-    },
-    "cooper flagg": {
-      "points": {
-        "line": 27.5,
-        "book": "FanDuel",
-        "over": -128,
-        "under": -104
-      },
-      "pra": {
-        "line": 43.5,
-        "book": "FanDuel",
-        "over": -112,
-        "under": -118
-      }
-    },
-    "brayden burries": {
-      "points": {
-        "line": 11.5,
-        "book": "FanDuel",
-        "over": 100,
-        "under": -132
+        "over": -113,
+        "under": -116,
+        "book": "DraftKings",
+        "source": "ESPN"
       },
       "pra": {
         "line": 19.5,
-        "book": "FanDuel",
-        "over": -118,
-        "under": -112
+        "over": -122,
+        "under": -108,
+        "book": "DraftKings",
+        "source": "ESPN"
       }
     },
-    "naji marshall": {
+    "sam merrill": {
       "points": {
-        "line": 12.5,
-        "book": "FanDuel",
-        "over": -132,
-        "under": 100
+        "line": 7.5,
+        "over": -102,
+        "under": -124,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "rebounds": {
+        "line": 2.5,
+        "over": 125,
+        "under": -165,
+        "book": "DraftKings",
+        "source": "ESPN"
       },
       "pra": {
-        "line": 20.5,
-        "book": "FanDuel",
-        "over": -118,
-        "under": -112
+        "line": 11.5,
+        "over": -115,
+        "under": -114,
+        "book": "DraftKings",
+        "source": "ESPN"
       }
     },
-    "kel el ware": {
+    "devin vassell": {
       "points": {
-        "line": 13.5,
-        "book": "FanDuel",
-        "over": -108,
-        "under": -122
+        "line": 12.5,
+        "over": -105,
+        "under": -121,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "assists": {
+        "line": 3.5,
+        "over": 128,
+        "under": -169,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "rebounds": {
+        "line": 3.5,
+        "over": -165,
+        "under": 125,
+        "book": "DraftKings",
+        "source": "ESPN"
       },
       "pra": {
-        "line": 24.5,
-        "book": "FanDuel",
+        "line": 19.5,
+        "over": -120,
+        "under": -109,
+        "book": "DraftKings",
+        "source": "ESPN"
+      }
+    },
+    "evan mobley": {
+      "points": {
+        "line": 15.5,
+        "over": -107,
+        "under": -119,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "assists": {
+        "line": 3.5,
+        "over": 127,
+        "under": -168,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "rebounds": {
+        "line": 7.5,
+        "over": -120,
+        "under": -109,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "pra": {
+        "line": 26.5,
+        "over": -116,
+        "under": -113,
+        "book": "DraftKings",
+        "source": "ESPN"
+      }
+    },
+    "peyton watson": {
+      "points": {
+        "line": 10.5,
+        "over": -120,
+        "under": -106,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "rebounds": {
+        "line": 3.5,
+        "over": -162,
+        "under": 123,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "pra": {
+        "line": 16.5,
+        "over": -123,
+        "under": -107,
+        "book": "DraftKings",
+        "source": "ESPN"
+      }
+    },
+    "julian champagnie": {
+      "points": {
+        "line": 9.5,
         "over": -118,
-        "under": -112
-      }
-    },
-    "joel embiid": {
+        "under": -108,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "rebounds": {
+        "line": 5.5,
+        "over": 118,
+        "under": -156,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
       "pra": {
-        "line": 35.5,
-        "book": "FanDuel",
-        "over": -110,
-        "under": -120
+        "line": 16.5,
+        "over": -128,
+        "under": -103,
+        "book": "DraftKings",
+        "source": "ESPN"
       }
     },
-    "jalen suggs": {
+    "stephon castle": {
+      "points": {
+        "line": 17.5,
+        "over": -115,
+        "under": -110,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "assists": {
+        "line": 7.5,
+        "over": -101,
+        "under": -131,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "rebounds": {
+        "line": 5.5,
+        "over": -113,
+        "under": -117,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
       "pra": {
-        "line": 21.5,
-        "book": "FanDuel",
-        "over": -118,
-        "under": -112
+        "line": 31.5,
+        "over": -107,
+        "under": -123,
+        "book": "DraftKings",
+        "source": "ESPN"
       }
     },
-    "vj edgecombe": {
-      "pra": {
-        "line": 22.5,
-        "book": "FanDuel",
-        "over": -108,
-        "under": -122
-      }
-    },
-    "tristan da silva": {
-      "pra": {
-        "line": 18.5,
-        "book": "FanDuel",
-        "over": -112,
-        "under": -118
-      }
-    },
-    "anfernee simons": {
-      "pra": {
-        "line": 12.5,
-        "book": "FanDuel",
-        "over": -110,
-        "under": -120
-      }
-    },
-    "desmond bane": {
+    "dylan harper": {
+      "points": {
+        "line": 17.5,
+        "over": -125,
+        "under": -102,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "assists": {
+        "line": 4.5,
+        "over": -129,
+        "under": -102,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "rebounds": {
+        "line": 4.5,
+        "over": -120,
+        "under": -109,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
       "pra": {
         "line": 27.5,
-        "book": "FanDuel",
-        "over": -125,
-        "under": -106
-      }
-    },
-    "wendell carter": {
-      "pra": {
-        "line": 21.5,
-        "book": "FanDuel",
-        "over": -128,
-        "under": -104
-      }
-    },
-    "anthony black": {
-      "pra": {
-        "line": 23.5,
-        "book": "FanDuel",
-        "over": -104,
-        "under": -128
-      }
-    },
-    "lebron james": {
-      "pra": {
-        "line": 28.5,
-        "book": "FanDuel",
-        "over": -125,
-        "under": -106
-      }
-    },
-    "tyrese maxey": {
-      "pra": {
-        "line": 31.5,
-        "book": "FanDuel",
-        "over": -110,
-        "under": -120
-      }
-    },
-    "goga bitadze": {
-      "pra": {
-        "line": 17.5,
+        "over": -117,
+        "under": -113,
         "book": "DraftKings",
-        "over": -115,
-        "under": -114
+        "source": "ESPN"
       }
     },
-    "dominick barlow": {
-      "pra": {
-        "line": 13.5,
+    "meleek thomas": {
+      "points": {
+        "line": 8.5,
+        "over": -108,
+        "under": -118,
         "book": "DraftKings",
-        "over": -123,
-        "under": -107
+        "source": "ESPN"
       }
     },
-    "kentavious caldwell pope": {
+    "victor wembanyama": {
+      "points": {
+        "line": 32.5,
+        "over": -109,
+        "under": -117,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "assists": {
+        "line": 3.5,
+        "over": 111,
+        "under": -146,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "rebounds": {
+        "line": 12.5,
+        "over": -121,
+        "under": -108,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
       "pra": {
+        "line": 48.5,
+        "over": -117,
+        "under": -112,
+        "book": "DraftKings",
+        "source": "ESPN"
+      }
+    },
+    "demar derozan": {
+      "points": {
         "line": 10.5,
+        "over": -104,
+        "under": -123,
         "book": "DraftKings",
-        "over": -101,
-        "under": -130
+        "source": "ESPN"
       }
     },
-    "cedric coward": {
-      "pra": {
-        "line": 31.5,
+    "aaron gordon": {
+      "points": {
+        "line": 9.5,
+        "over": -116,
+        "under": -110,
         "book": "DraftKings",
-        "over": -115,
-        "under": -114
-      }
-    },
-    "stephen curry": {
-      "pra": {
-        "line": 30.5,
+        "source": "ESPN"
+      },
+      "assists": {
+        "line": 2.5,
+        "over": 112,
+        "under": -147,
         "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "rebounds": {
+        "line": 4.5,
+        "over": -109,
+        "under": -121,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "pra": {
+        "line": 16.5,
         "over": -119,
-        "under": -111
-      }
-    },
-    "yaxel lendeborg": {
-      "pra": {
-        "line": 30.5,
+        "under": -111,
         "book": "DraftKings",
-        "over": -107,
-        "under": -123
+        "source": "ESPN"
       }
     },
-    "cam spencer": {
+    "nikola jokic": {
+      "points": {
+        "line": 24.5,
+        "over": -117,
+        "under": -109,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "assists": {
+        "line": 8.5,
+        "over": -143,
+        "under": 109,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "rebounds": {
+        "line": 11.5,
+        "over": 101,
+        "under": -132,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "pra": {
+        "line": 45.5,
+        "over": -115,
+        "under": -114,
+        "book": "DraftKings",
+        "source": "ESPN"
+      }
+    },
+    "cameron johnson": {
+      "points": {
+        "line": 11.5,
+        "over": -102,
+        "under": -126,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "assists": {
+        "line": 1.5,
+        "over": -196,
+        "under": 148,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "rebounds": {
+        "line": 3.5,
+        "over": 129,
+        "under": -170,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "pra": {
+        "line": 16.5,
+        "over": -117,
+        "under": -112,
+        "book": "DraftKings",
+        "source": "ESPN"
+      }
+    },
+    "jamal murray": {
+      "points": {
+        "line": 24.5,
+        "over": -110,
+        "under": -116,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "assists": {
+        "line": 5.5,
+        "over": 112,
+        "under": -147,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "rebounds": {
+        "line": 4.5,
+        "over": 117,
+        "under": -154,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "pra": {
+        "line": 34.5,
+        "over": -106,
+        "under": -124,
+        "book": "DraftKings",
+        "source": "ESPN"
+      }
+    },
+    "ja morant": {
+      "points": {
+        "line": 19.5,
+        "over": -113,
+        "under": -112,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "assists": {
+        "line": 6.5,
+        "over": -108,
+        "under": -122,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "rebounds": {
+        "line": 3.5,
+        "over": 128,
+        "under": -169,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
       "pra": {
         "line": 29.5,
-        "book": "DraftKings",
         "over": -116,
-        "under": -113
-      }
-    },
-    "brandin podziemski": {
-      "pra": {
-        "line": 23.5,
+        "under": -113,
         "book": "DraftKings",
-        "over": -124,
-        "under": -106
+        "source": "ESPN"
       }
     },
-    "charles bassey": {
+    "toumani camara": {
+      "points": {
+        "line": 13.5,
+        "over": -127,
+        "under": 100,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "assists": {
+        "line": 1.5,
+        "over": -124,
+        "under": -106,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "rebounds": {
+        "line": 4.5,
+        "over": -116,
+        "under": -113,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
       "pra": {
         "line": 20.5,
+        "over": -119,
+        "under": -111,
         "book": "DraftKings",
-        "over": -106,
-        "under": -124
+        "source": "ESPN"
       }
     },
-    "zach edey": {
+    "christian braun": {
+      "points": {
+        "line": 11.5,
+        "over": -117,
+        "under": -109,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "assists": {
+        "line": 2.5,
+        "over": 117,
+        "under": -154,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "rebounds": {
+        "line": 4.5,
+        "over": -103,
+        "under": -128,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
       "pra": {
         "line": 18.5,
-        "book": "DraftKings",
-        "over": -107,
-        "under": -123
-      }
-    },
-    "draymond green": {
-      "pra": {
-        "line": 15.5,
-        "book": "DraftKings",
-        "over": -113,
-        "under": -116
-      }
-    },
-    "jaylen wells": {
-      "pra": {
-        "line": 15.5,
-        "book": "DraftKings",
-        "over": -101,
-        "under": -130
-      }
-    },
-    "taylor hendricks": {
-      "pra": {
-        "line": 13.5,
-        "book": "DraftKings",
         "over": -122,
-        "under": -108
+        "under": -108,
+        "book": "DraftKings",
+        "source": "ESPN"
       }
     },
-    "kris murray": {
-      "pra": {
-        "line": 13.5,
+    "julian strawther": {
+      "points": {
+        "line": 8.5,
+        "over": -115,
+        "under": -111,
         "book": "DraftKings",
-        "over": -102,
-        "under": -129
+        "source": "ESPN"
+      },
+      "rebounds": {
+        "line": 2.5,
+        "over": -169,
+        "under": 127,
+        "book": "DraftKings",
+        "source": "ESPN"
+      }
+    },
+    "deni avdija": {
+      "points": {
+        "line": 25.5,
+        "over": -110,
+        "under": -116,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "assists": {
+        "line": 6.5,
+        "over": -131,
+        "under": 100,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "rebounds": {
+        "line": 7.5,
+        "over": -101,
+        "under": -130,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "pra": {
+        "line": 39.5,
+        "over": -123,
+        "under": -107,
+        "book": "DraftKings",
+        "source": "ESPN"
+      }
+    },
+    "scoot henderson": {
+      "points": {
+        "line": 14.5,
+        "over": -115,
+        "under": -111,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "assists": {
+        "line": 2.5,
+        "over": -107,
+        "under": -122,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "rebounds": {
+        "line": 2.5,
+        "over": -109,
+        "under": -121,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "pra": {
+        "line": 19.5,
+        "over": -125,
+        "under": -105,
+        "book": "DraftKings",
+        "source": "ESPN"
+      }
+    },
+    "sidy cissoko": {
+      "points": {
+        "line": 7.5,
+        "over": -118,
+        "under": -108,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "rebounds": {
+        "line": 3.5,
+        "over": 108,
+        "under": -143,
+        "book": "DraftKings",
+        "source": "ESPN"
+      }
+    },
+    "donovan clingan": {
+      "points": {
+        "line": 12.5,
+        "over": -121,
+        "under": -105,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "assists": {
+        "line": 2.5,
+        "over": 110,
+        "under": -146,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "rebounds": {
+        "line": 12.5,
+        "over": 103,
+        "under": -136,
+        "book": "DraftKings",
+        "source": "ESPN"
+      },
+      "pra": {
+        "line": 27.5,
+        "over": -116,
+        "under": -113,
+        "book": "DraftKings",
+        "source": "ESPN"
       }
     }
   },
-  "jokic_td": null
+  "jokic_td": null,
+  "spreads": {
+    "CLE": 4.5,
+    "SAS": -4.5,
+    "POR": 1.5,
+    "DEN": -1.5
+  },
+  "alts": {},
+  "alts_fetched_at": "2026-12-15T10:33:49Z"
 }
