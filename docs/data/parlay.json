@@ -6361,11 +6361,127 @@
       "refreshed": 3,
       "checked_at": "2026-12-15T02:24:08Z",
       "result": "win"
+    },
+    {
+      "date": "2026-12-16",
+      "method": "night",
+      "picked_at": "2026-12-16T06:22:20Z",
+      "missing_games": [
+        "WAS @ BOS",
+        "GSW @ IND",
+        "CLE @ ORL",
+        "DAL @ BKN",
+        "SAS @ TOR",
+        "UTA @ CHI",
+        "NYK @ NOP",
+        "SAC @ OKC",
+        "MIL @ HOU",
+        "LAL @ MIN"
+      ],
+      "candidates": 6,
+      "legs": [
+        {
+          "player": "Bam Adebayo",
+          "player_id": "4066261",
+          "game_id": "401910125",
+          "team": "MIA",
+          "opp": "MEM",
+          "home": false,
+          "time_et": "6:00 PM",
+          "stat": "pra",
+          "side": "over",
+          "line": 29.5,
+          "line_type": "alt",
+          "book_line": 30.5,
+          "proj": 31.5,
+          "prob": 0.54,
+          "book_prob": 0.568,
+          "gap": -0.028,
+          "odds": -146,
+          "book": "DraftKings",
+          "blowout_risk": "low",
+          "minutes_confidence": "high",
+          "green": 0.0322,
+          "tier": 2,
+          "reasoning": "Model projects 31.5 PRA, 3% over the book's 30.5 line; this leg is 29.5 at -146 (book 57%, model 54%). Projected for 33.3 minutes; MIA -1.5 spread.",
+          "night_odds": -146,
+          "actual": 36,
+          "hit": true
+        },
+        {
+          "player": "Julius Randle",
+          "player_id": "3064514",
+          "game_id": "401910122",
+          "team": "BKN",
+          "opp": "DAL",
+          "home": true,
+          "time_et": "5:30 PM",
+          "stat": "pra",
+          "side": "over",
+          "line": 32.5,
+          "line_type": "main",
+          "book_line": 32.5,
+          "proj": 32.5,
+          "prob": 0.465,
+          "book_prob": 0.51,
+          "gap": -0.045,
+          "odds": -114,
+          "book": "FanDuel",
+          "blowout_risk": "low",
+          "minutes_confidence": "high",
+          "green": 0.0011,
+          "tier": 2,
+          "reasoning": "Model projects 32.5 PRA, 0% over the book's 32.5 line; this leg is 32.5 at -114 (book 51%, model 46%). Projected for 34.1 minutes; BKN +3.5 spread.",
+          "actual": 36,
+          "hit": true
+        }
+      ],
+      "combined_odds": 216,
+      "status": "win",
+      "checked_at": "2026-12-17T02:03:15Z",
+      "morning_repick": true,
+      "night": {
+        "combined_odds": 216,
+        "picked_at": "2026-12-16T06:22:20Z",
+        "legs": [
+          {
+            "player": "Bam Adebayo",
+            "stat": "pra",
+            "line": 29.5,
+            "odds": -146
+          },
+          {
+            "player": "Anthony Davis",
+            "stat": "pra",
+            "line": 34.5,
+            "odds": -114
+          }
+        ]
+      },
+      "morning_checked": "2026-12-16T07:18:03Z",
+      "changes": [
+        {
+          "out": {
+            "player": "Anthony Davis",
+            "stat": "pra",
+            "line": 34.5,
+            "odds": -114
+          },
+          "why": "re-picked from the morning board",
+          "in": {
+            "player": "Julius Randle",
+            "stat": "pra",
+            "line": 32.5,
+            "odds": -114
+          }
+        }
+      ],
+      "result": "win"
     }
   ],
   "early": {},
   "note": "3 PRA overs (2 if no 3-leg parlay fits) from the greenest stars on the board (book PRA line 30.5+, our projection furthest over it), one per game, at about +100 to +300 real odds. First picked the evening before, refreshed by each run, then re-picked from the full morning board and locked. Graded the next morning. It's for fun: expect the book's cut over time.",
-  "generated_at": "2026-12-17T02:03:15Z",
+  "generated_at": "2026-12-17T09:03:35Z",
   "early_history": [
     {
       "date": "2026-10-20",
@@ -6602,114 +6718,13 @@
     }
   ],
   "today": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "method": "night",
-    "picked_at": "2026-12-16T06:22:20Z",
-    "missing_games": [
-      "WAS @ BOS",
-      "GSW @ IND",
-      "CLE @ ORL",
-      "DAL @ BKN",
-      "SAS @ TOR",
-      "UTA @ CHI",
-      "NYK @ NOP",
-      "SAC @ OKC",
-      "MIL @ HOU",
-      "LAL @ MIN"
-    ],
-    "candidates": 6,
-    "legs": [
-      {
-        "player": "Bam Adebayo",
-        "player_id": "4066261",
-        "game_id": "401910125",
-        "team": "MIA",
-        "opp": "MEM",
-        "home": false,
-        "time_et": "6:00 PM",
-        "stat": "pra",
-        "side": "over",
-        "line": 29.5,
-        "line_type": "alt",
-        "book_line": 30.5,
-        "proj": 31.5,
-        "prob": 0.54,
-        "book_prob": 0.568,
-        "gap": -0.028,
-        "odds": -146,
-        "book": "DraftKings",
-        "blowout_risk": "low",
-        "minutes_confidence": "high",
-        "green": 0.0322,
-        "tier": 2,
-        "reasoning": "Model projects 31.5 PRA, 3% over the book's 30.5 line; this leg is 29.5 at -146 (book 57%, model 54%). Projected for 33.3 minutes; MIA -1.5 spread.",
-        "night_odds": -146
-      },
-      {
-        "player": "Julius Randle",
-        "player_id": "3064514",
-        "game_id": "401910122",
-        "team": "BKN",
-        "opp": "DAL",
-        "home": true,
-        "time_et": "5:30 PM",
-        "stat": "pra",
-        "side": "over",
-        "line": 32.5,
-        "line_type": "main",
-        "book_line": 32.5,
-        "proj": 32.5,
-        "prob": 0.465,
-        "book_prob": 0.51,
-        "gap": -0.045,
-        "odds": -114,
-        "book": "FanDuel",
-        "blowout_risk": "low",
-        "minutes_confidence": "high",
-        "green": 0.0011,
-        "tier": 2,
-        "reasoning": "Model projects 32.5 PRA, 0% over the book's 32.5 line; this leg is 32.5 at -114 (book 51%, model 46%). Projected for 34.1 minutes; BKN +3.5 spread."
-      }
-    ],
-    "combined_odds": 216,
-    "status": "pending",
-    "checked_at": "2026-12-17T02:03:15Z",
-    "morning_repick": true,
-    "night": {
-      "combined_odds": 216,
-      "picked_at": "2026-12-16T06:22:20Z",
-      "legs": [
-        {
-          "player": "Bam Adebayo",
-          "stat": "pra",
-          "line": 29.5,
-          "odds": -146
-        },
-        {
-          "player": "Anthony Davis",
-          "stat": "pra",
-          "line": 34.5,
-          "odds": -114
-        }
-      ]
-    },
-    "morning_checked": "2026-12-16T07:18:03Z",
-    "changes": [
-      {
-        "out": {
-          "player": "Anthony Davis",
-          "stat": "pra",
-          "line": 34.5,
-          "odds": -114
-        },
-        "why": "re-picked from the morning board",
-        "in": {
-          "player": "Julius Randle",
-          "stat": "pra",
-          "line": 32.5,
-          "odds": -114
-        }
-      }
-    ]
+    "picked_at": "2026-12-17T09:03:35Z",
+    "missing_games": [],
+    "candidates": 2,
+    "legs": [],
+    "status": "none",
+    "note": "No parlay yet: 2 green PRA legs passed the price range, but no 2- or 3-leg combination (one per game) lands at +100 to +300."
   }
 }
