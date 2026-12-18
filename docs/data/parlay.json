@@ -6481,7 +6481,7 @@
   ],
   "early": {},
   "note": "3 PRA overs (2 if no 3-leg parlay fits) from the greenest stars on the board (book PRA line 30.5+, our projection furthest over it), one per game, at about +100 to +300 real odds. First picked the evening before, refreshed by each run, then re-picked from the full morning board and locked. Graded the next morning. It's for fun: expect the book's cut over time.",
-  "generated_at": "2026-12-18T13:09:53Z",
+  "generated_at": "2026-12-18T18:01:16Z",
   "early_history": [
     {
       "date": "2026-10-20",
@@ -6722,7 +6722,7 @@
     "method": "night",
     "picked_at": "2026-12-18T10:52:34Z",
     "missing_games": [],
-    "candidates": 10,
+    "candidates": 12,
     "legs": [
       {
         "player": "Donovan Mitchell",
@@ -6736,71 +6736,130 @@
         "side": "over",
         "line": 29.5,
         "line_type": "alt",
-        "book_line": 32.5,
+        "book_line": 31.5,
         "proj": 34.4,
         "prob": 0.65,
-        "book_prob": 0.63,
-        "gap": 0.02,
-        "odds": -193,
+        "book_prob": 0.593,
+        "gap": 0.057,
+        "odds": -163,
         "book": "DraftKings",
         "blowout_risk": "low",
         "minutes_confidence": "high",
-        "green": 0.0592,
-        "reasoning": "Model projects 34.4 PRA, 6% over the book's 32.5 line; this leg is 29.5 at -193 (book 63%, model 65%). Projected for 34.4 minutes; CLE +1.5 spread."
+        "green": 0.0928,
+        "reasoning": "Model projects 34.4 PRA, 9% over the book's 31.5 line; this leg is 29.5 at -163 (book 59%, model 65%). Projected for 34.4 minutes; CLE +1.5 spread.",
+        "night_odds": -193
       },
       {
-        "player": "Kevin Durant",
-        "player_id": "3202",
-        "game_id": "401910140",
-        "team": "HOU",
-        "opp": "MEM",
-        "home": false,
-        "time_et": "6:00 PM",
-        "stat": "pra",
-        "side": "over",
-        "line": 29.5,
-        "line_type": "alt",
-        "book_line": 30.5,
-        "proj": 31.5,
-        "prob": 0.54,
-        "book_prob": 0.546,
-        "gap": -0.006,
-        "odds": -133,
-        "book": "DraftKings",
-        "blowout_risk": "low",
-        "minutes_confidence": "high",
-        "green": 0.0322,
-        "reasoning": "Model projects 31.5 PRA, 3% over the book's 30.5 line; this leg is 29.5 at -133 (book 55%, model 54%). Projected for 33.9 minutes; HOU -4.5 spread."
-      },
-      {
-        "player": "Zion Williamson",
-        "player_id": "4395628",
-        "game_id": "401910143",
-        "team": "NOP",
-        "opp": "SAC",
+        "player": "Bam Adebayo",
+        "player_id": "4066261",
+        "game_id": "401910134",
+        "team": "MIA",
+        "opp": "LAC",
         "home": true,
         "time_et": "6:00 PM",
         "stat": "pra",
         "side": "over",
         "line": 29.5,
         "line_type": "alt",
-        "book_line": 32.5,
-        "proj": 32.6,
-        "prob": 0.585,
-        "book_prob": 0.651,
-        "gap": -0.066,
-        "odds": -213,
+        "book_line": 31.5,
+        "proj": 33.0,
+        "prob": 0.598,
+        "book_prob": 0.619,
+        "gap": -0.021,
+        "odds": -183,
         "book": "DraftKings",
         "blowout_risk": "medium",
         "minutes_confidence": "high",
-        "green": 0.0044,
-        "reasoning": "Model projects 32.6 PRA, 0% over the book's 32.5 line; this leg is 29.5 at -213 (book 65%, model 58%). Projected for 33.4 minutes; NOP -8.5 spread."
+        "green": 0.0471,
+        "reasoning": "Model projects 33.0 PRA, 5% over the book's 31.5 line; this leg is 29.5 at -183 (book 62%, model 60%). Projected for 32.3 minutes; MIA -11.5 spread."
+      },
+      {
+        "player": "Julius Randle",
+        "player_id": "3064514",
+        "game_id": "401910137",
+        "team": "BKN",
+        "opp": "ORL",
+        "home": true,
+        "time_et": "5:30 PM",
+        "stat": "pra",
+        "side": "over",
+        "line": 29.5,
+        "line_type": "alt",
+        "book_line": 31.5,
+        "proj": 32.1,
+        "prob": 0.563,
+        "book_prob": 0.616,
+        "gap": -0.053,
+        "odds": -181,
+        "book": "DraftKings",
+        "blowout_risk": "low",
+        "minutes_confidence": "high",
+        "green": 0.0181,
+        "reasoning": "Model projects 32.1 PRA, 2% over the book's 31.5 line; this leg is 29.5 at -181 (book 62%, model 56%). Projected for 34.4 minutes; BKN +4.5 spread."
       }
     ],
-    "combined_odds": 291,
+    "combined_odds": 287,
     "status": "pending",
     "first_picked_at": "2026-12-18T09:02:18Z",
     "refreshed": 1,
-    "checked_at": "2026-12-18T13:09:53Z"
+    "checked_at": "2026-12-18T18:01:16Z",
+    "morning_repick": true,
+    "night": {
+      "combined_odds": 291,
+      "picked_at": "2026-12-18T10:52:34Z",
+      "legs": [
+        {
+          "player": "Donovan Mitchell",
+          "stat": "pra",
+          "line": 29.5,
+          "odds": -193
+        },
+        {
+          "player": "Kevin Durant",
+          "stat": "pra",
+          "line": 29.5,
+          "odds": -133
+        },
+        {
+          "player": "Zion Williamson",
+          "stat": "pra",
+          "line": 29.5,
+          "odds": -213
+        }
+      ]
+    },
+    "morning_checked": "2026-12-18T18:01:16Z",
+    "changes": [
+      {
+        "out": {
+          "player": "Kevin Durant",
+          "stat": "pra",
+          "line": 29.5,
+          "odds": -133
+        },
+        "why": "re-picked from the morning board",
+        "in": {
+          "player": "Bam Adebayo",
+          "stat": "pra",
+          "line": 29.5,
+          "odds": -183
+        }
+      },
+      {
+        "out": {
+          "player": "Zion Williamson",
+          "stat": "pra",
+          "line": 29.5,
+          "odds": -213
+        },
+        "why": "re-picked from the morning board",
+        "in": {
+          "player": "Julius Randle",
+          "stat": "pra",
+          "line": 29.5,
+          "odds": -181
+        }
+      }
+    ]
   }
 }
