@@ -6633,7 +6633,7 @@
   ],
   "early": {},
   "note": "3 PRA overs (2 if no 3-leg parlay fits) from the greenest stars on the board (book PRA line 30.5+, our projection furthest over it), one per game, at about +100 to +300 real odds. First picked the evening before, refreshed by each run, then re-picked from the full morning board and locked. Graded the next morning. It's for fun: expect the book's cut over time.",
-  "generated_at": "2026-12-20T12:45:15Z",
+  "generated_at": "2026-12-20T17:39:07Z",
   "early_history": [
     {
       "date": "2026-10-20",
@@ -6874,7 +6874,7 @@
     "method": "night",
     "picked_at": "2026-12-20T08:54:53Z",
     "missing_games": [],
-    "candidates": 8,
+    "candidates": 12,
     "legs": [
       {
         "player": "Victor Wembanyama",
@@ -6891,38 +6891,15 @@
         "book_line": 46.5,
         "proj": 50.2,
         "prob": 0.65,
-        "book_prob": 0.593,
-        "gap": 0.057,
-        "odds": -163,
+        "book_prob": 0.6,
+        "gap": 0.05,
+        "odds": -168,
         "book": "DraftKings",
         "blowout_risk": "medium",
         "minutes_confidence": "high",
         "green": 0.0802,
-        "reasoning": "Model projects 50.2 PRA, 8% over the book's 46.5 line; this leg is 44.5 at -163 (book 59%, model 65%). Projected for 32.6 minutes; SAS -10.5 spread."
-      },
-      {
-        "player": "Jayson Tatum",
-        "player_id": "4065648",
-        "game_id": "401910156",
-        "team": "BOS",
-        "opp": "DET",
-        "home": true,
-        "time_et": "6:00 PM",
-        "stat": "pra",
-        "side": "over",
-        "line": 39.5,
-        "line_type": "alt",
-        "book_line": 40.5,
-        "proj": 41.5,
-        "prob": 0.536,
-        "book_prob": 0.555,
-        "gap": -0.019,
-        "odds": -138,
-        "book": "DraftKings",
-        "blowout_risk": "medium",
-        "minutes_confidence": "high",
-        "green": 0.0239,
-        "reasoning": "Model projects 41.5 PRA, 2% over the book's 40.5 line; this leg is 39.5 at -138 (book 56%, model 54%). Projected for 35.6 minutes; BOS -7.5 spread."
+        "reasoning": "Model projects 50.2 PRA, 8% over the book's 46.5 line; this leg is 44.5 at -168 (book 60%, model 65%). Projected for 32.6 minutes; SAS -10.5 spread.",
+        "night_odds": -163
       },
       {
         "player": "Donovan Mitchell",
@@ -6939,18 +6916,86 @@
         "book_line": 34.5,
         "proj": 35.2,
         "prob": 0.677,
-        "book_prob": 0.703,
-        "gap": -0.026,
-        "odds": -277,
+        "book_prob": 0.713,
+        "gap": -0.035,
+        "odds": -292,
         "book": "DraftKings",
         "blowout_risk": "medium",
         "minutes_confidence": "high",
         "green": 0.0207,
-        "reasoning": "Model projects 35.2 PRA, 2% over the book's 34.5 line; this leg is 29.5 at -277 (book 70%, model 68%). Projected for 33.5 minutes; CLE -7.5 spread."
+        "reasoning": "Model projects 35.2 PRA, 2% over the book's 34.5 line; this leg is 29.5 at -292 (book 71%, model 68%). Projected for 33.5 minutes; CLE -7.5 spread.",
+        "night_odds": -277
+      },
+      {
+        "player": "Kevin Durant",
+        "player_id": "3202",
+        "game_id": "401910150",
+        "team": "HOU",
+        "opp": "TOR",
+        "home": false,
+        "time_et": "1:30 PM",
+        "stat": "pra",
+        "side": "over",
+        "line": 29.5,
+        "line_type": "alt",
+        "book_line": 30.5,
+        "proj": 31.0,
+        "prob": 0.522,
+        "book_prob": 0.558,
+        "gap": -0.037,
+        "odds": -140,
+        "book": "DraftKings",
+        "blowout_risk": "medium",
+        "minutes_confidence": "high",
+        "green": 0.0166,
+        "reasoning": "Model projects 31.0 PRA, 2% over the book's 30.5 line; this leg is 29.5 at -140 (book 56%, model 52%). Projected for 34.0 minutes; HOU -8.5 spread."
       }
     ],
-    "combined_odds": 279,
+    "combined_odds": 267,
     "status": "pending",
-    "checked_at": "2026-12-20T12:45:15Z"
+    "checked_at": "2026-12-20T17:39:07Z",
+    "morning_repick": true,
+    "night": {
+      "combined_odds": 279,
+      "picked_at": "2026-12-20T08:54:53Z",
+      "legs": [
+        {
+          "player": "Victor Wembanyama",
+          "stat": "pra",
+          "line": 44.5,
+          "odds": -163
+        },
+        {
+          "player": "Jayson Tatum",
+          "stat": "pra",
+          "line": 39.5,
+          "odds": -138
+        },
+        {
+          "player": "Donovan Mitchell",
+          "stat": "pra",
+          "line": 29.5,
+          "odds": -277
+        }
+      ]
+    },
+    "morning_checked": "2026-12-20T17:39:07Z",
+    "changes": [
+      {
+        "out": {
+          "player": "Jayson Tatum",
+          "stat": "pra",
+          "line": 39.5,
+          "odds": -138
+        },
+        "why": "re-picked from the morning board",
+        "in": {
+          "player": "Kevin Durant",
+          "stat": "pra",
+          "line": 29.5,
+          "odds": -140
+        }
+      }
+    ]
   }
 }

@@ -1,11 +1,61 @@
 {
- "generated_at": "2026-12-20T12:47:34Z",
+ "generated_at": "2026-12-20T17:41:57Z",
  "date": "2026-12-21",
  "beta": true,
  "early": true,
  "lines_from": null,
  "lines_fetched_at": null,
  "players": [
+  {
+   "player": "Luka Doncic",
+   "player_id": "3945274",
+   "team": "LAL",
+   "opp": "IND",
+   "home": true,
+   "game_id": "401910167",
+   "time_et": "8:00 PM",
+   "status": "day-to-day",
+   "minutes": 35.8,
+   "attempts": 11.69,
+   "p3": 0.3661,
+   "made": 4.28,
+   "rungs": [
+    0.9797,
+    0.9012,
+    0.7554,
+    0.5634,
+    0.3515,
+    0.2299
+   ],
+   "tipped": false,
+   "last5": [
+    {
+     "date": "2026-11-30",
+     "made": 2,
+     "att": 11
+    },
+    {
+     "date": "2026-12-02",
+     "made": 7,
+     "att": 16
+    },
+    {
+     "date": "2026-12-06",
+     "made": 3,
+     "att": 10
+    },
+    {
+     "date": "2026-12-16",
+     "made": 8,
+     "att": 16
+    },
+    {
+     "date": "2026-12-18",
+     "made": 6,
+     "att": 16
+    }
+   ]
+  },
   {
    "player": "LaMelo Ball",
    "player_id": "4432816",
@@ -65,17 +115,17 @@
    "game_id": "401910161",
    "time_et": "5:00 PM",
    "status": "active",
-   "minutes": 33.2,
+   "minutes": 33.1,
    "attempts": 8.84,
    "p3": 0.3939,
    "made": 3.48,
    "rungs": [
     0.9562,
-    0.8256,
-    0.632,
-    0.4235,
-    0.2382,
-    0.1409
+    0.8255,
+    0.6319,
+    0.4233,
+    0.2381,
+    0.1408
    ],
    "tipped": false,
    "last5": [
@@ -316,16 +366,16 @@
    "time_et": "8:30 PM",
    "status": "active",
    "minutes": 35.8,
-   "attempts": 7.24,
+   "attempts": 7.28,
    "p3": 0.4014,
-   "made": 2.91,
+   "made": 2.92,
    "rungs": [
-    0.9244,
-    0.7435,
-    0.5204,
-    0.3159,
-    0.1628,
-    0.0877
+    0.9253,
+    0.7457,
+    0.5232,
+    0.3185,
+    0.1645,
+    0.0888
    ],
    "tipped": false,
    "last5": [
@@ -407,56 +457,6 @@
    ]
   },
   {
-   "player": "Austin Reaves",
-   "player_id": "4066457",
-   "team": "LAL",
-   "opp": "IND",
-   "home": true,
-   "game_id": "401910167",
-   "time_et": "8:00 PM",
-   "status": "active",
-   "minutes": 35.7,
-   "attempts": 7.77,
-   "p3": 0.3643,
-   "made": 2.83,
-   "rungs": [
-    0.9201,
-    0.7323,
-    0.5052,
-    0.3012,
-    0.1525,
-    0.0803
-   ],
-   "tipped": false,
-   "last5": [
-    {
-     "date": "2026-12-10",
-     "made": 0,
-     "att": 5
-    },
-    {
-     "date": "2026-12-14",
-     "made": 1,
-     "att": 9
-    },
-    {
-     "date": "2026-12-16",
-     "made": 5,
-     "att": 10
-    },
-    {
-     "date": "2026-12-18",
-     "made": 6,
-     "att": 11
-    },
-    {
-     "date": "2026-12-19",
-     "made": 4,
-     "att": 10
-    }
-   ]
-  },
-  {
    "player": "Julian Champagnie",
    "player_id": "4592479",
    "team": "SAS",
@@ -515,17 +515,17 @@
    "game_id": "401910161",
    "time_et": "5:00 PM",
    "status": "active",
-   "minutes": 30.6,
-   "attempts": 7.37,
+   "minutes": 30.1,
+   "attempts": 7.32,
    "p3": 0.3757,
-   "made": 2.77,
+   "made": 2.75,
    "rungs": [
-    0.9149,
-    0.7209,
-    0.4919,
-    0.29,
-    0.1455,
-    0.0759
+    0.9135,
+    0.7179,
+    0.4882,
+    0.2868,
+    0.1435,
+    0.0746
    ],
    "tipped": false,
    "last5": [
@@ -707,6 +707,56 @@
    ]
   },
   {
+   "player": "Austin Reaves",
+   "player_id": "4066457",
+   "team": "LAL",
+   "opp": "IND",
+   "home": true,
+   "game_id": "401910167",
+   "time_et": "8:00 PM",
+   "status": "active",
+   "minutes": 35.8,
+   "attempts": 7.27,
+   "p3": 0.3643,
+   "made": 2.65,
+   "rungs": [
+    0.9051,
+    0.6991,
+    0.4657,
+    0.2674,
+    0.1311,
+    0.0665
+   ],
+   "tipped": false,
+   "last5": [
+    {
+     "date": "2026-12-10",
+     "made": 0,
+     "att": 5
+    },
+    {
+     "date": "2026-12-14",
+     "made": 1,
+     "att": 9
+    },
+    {
+     "date": "2026-12-16",
+     "made": 5,
+     "att": 10
+    },
+    {
+     "date": "2026-12-18",
+     "made": 6,
+     "att": 11
+    },
+    {
+     "date": "2026-12-19",
+     "made": 4,
+     "att": 10
+    }
+   ]
+  },
+  {
    "player": "Mikel Brown Jr.",
    "player_id": "5101761",
    "team": "BKN",
@@ -807,56 +857,6 @@
    ]
   },
   {
-   "player": "Norman Powell",
-   "player_id": "2595516",
-   "team": "CHI",
-   "opp": "MIA",
-   "home": false,
-   "game_id": "401910163",
-   "time_et": "5:30 PM",
-   "status": "active",
-   "minutes": 28.7,
-   "attempts": 6.76,
-   "p3": 0.3854,
-   "made": 2.6,
-   "rungs": [
-    0.9004,
-    0.6899,
-    0.4559,
-    0.2599,
-    0.1269,
-    0.0641
-   ],
-   "tipped": false,
-   "last5": [
-    {
-     "date": "2026-12-10",
-     "made": 1,
-     "att": 4
-    },
-    {
-     "date": "2026-12-14",
-     "made": 5,
-     "att": 11
-    },
-    {
-     "date": "2026-12-16",
-     "made": 2,
-     "att": 5
-    },
-    {
-     "date": "2026-12-18",
-     "made": 4,
-     "att": 8
-    },
-    {
-     "date": "2026-12-19",
-     "made": 2,
-     "att": 4
-    }
-   ]
-  },
-  {
    "player": "Tyler Herro",
    "player_id": "4395725",
    "team": "MIL",
@@ -903,6 +903,56 @@
      "date": "2026-12-16",
      "made": 3,
      "att": 10
+    }
+   ]
+  },
+  {
+   "player": "Norman Powell",
+   "player_id": "2595516",
+   "team": "CHI",
+   "opp": "MIA",
+   "home": false,
+   "game_id": "401910163",
+   "time_et": "5:30 PM",
+   "status": "active",
+   "minutes": 27.9,
+   "attempts": 6.68,
+   "p3": 0.3854,
+   "made": 2.58,
+   "rungs": [
+    0.8976,
+    0.6841,
+    0.4493,
+    0.2545,
+    0.1236,
+    0.0621
+   ],
+   "tipped": false,
+   "last5": [
+    {
+     "date": "2026-12-10",
+     "made": 1,
+     "att": 4
+    },
+    {
+     "date": "2026-12-14",
+     "made": 5,
+     "att": 11
+    },
+    {
+     "date": "2026-12-16",
+     "made": 2,
+     "att": 5
+    },
+    {
+     "date": "2026-12-18",
+     "made": 4,
+     "att": 8
+    },
+    {
+     "date": "2026-12-19",
+     "made": 2,
+     "att": 4
     }
    ]
   },
@@ -1315,17 +1365,17 @@
    "game_id": "401910161",
    "time_et": "5:00 PM",
    "status": "active",
-   "minutes": 29.8,
-   "attempts": 6.73,
+   "minutes": 29.6,
+   "attempts": 6.76,
    "p3": 0.3472,
-   "made": 2.34,
+   "made": 2.35,
    "rungs": [
-    0.874,
-    0.636,
-    0.3956,
-    0.211,
-    0.0972,
-    0.0458
+    0.8753,
+    0.6386,
+    0.3983,
+    0.2131,
+    0.0984,
+    0.0464
    ],
    "tipped": false,
    "last5": [
@@ -1657,56 +1707,6 @@
    ]
   },
   {
-   "player": "Matas Buzelis",
-   "player_id": "4711294",
-   "team": "CHI",
-   "opp": "MIA",
-   "home": false,
-   "game_id": "401910163",
-   "time_et": "5:30 PM",
-   "status": "active",
-   "minutes": 28.2,
-   "attempts": 6.1,
-   "p3": 0.3572,
-   "made": 2.18,
-   "rungs": [
-    0.8532,
-    0.5988,
-    0.3583,
-    0.1837,
-    0.0821,
-    0.0372
-   ],
-   "tipped": false,
-   "last5": [
-    {
-     "date": "2026-12-13",
-     "made": 3,
-     "att": 10
-    },
-    {
-     "date": "2026-12-14",
-     "made": 0,
-     "att": 3
-    },
-    {
-     "date": "2026-12-16",
-     "made": 3,
-     "att": 7
-    },
-    {
-     "date": "2026-12-18",
-     "made": 3,
-     "att": 5
-    },
-    {
-     "date": "2026-12-19",
-     "made": 3,
-     "att": 4
-    }
-   ]
-  },
-  {
    "player": "Tyrese Maxey",
    "player_id": "4431678",
    "team": "PHI",
@@ -1815,17 +1815,17 @@
    "game_id": "401910168",
    "time_et": "8:30 PM",
    "status": "active",
-   "minutes": 28.2,
-   "attempts": 5.63,
+   "minutes": 28.0,
+   "attempts": 5.54,
    "p3": 0.382,
-   "made": 2.15,
+   "made": 2.12,
    "rungs": [
-    0.8479,
-    0.5907,
-    0.3514,
-    0.1795,
-    0.0802,
-    0.0363
+    0.8434,
+    0.583,
+    0.3439,
+    0.1742,
+    0.0773,
+    0.0347
    ],
    "tipped": false,
    "last5": [
@@ -1857,42 +1857,42 @@
    ]
   },
   {
-   "player": "Quentin Grimes",
-   "player_id": "4397014",
-   "team": "LAL",
-   "opp": "IND",
-   "home": true,
-   "game_id": "401910167",
-   "time_et": "8:00 PM",
+   "player": "Matas Buzelis",
+   "player_id": "4711294",
+   "team": "CHI",
+   "opp": "MIA",
+   "home": false,
+   "game_id": "401910163",
+   "time_et": "5:30 PM",
    "status": "active",
-   "minutes": 32.3,
-   "attempts": 5.83,
-   "p3": 0.3653,
-   "made": 2.13,
+   "minutes": 27.3,
+   "attempts": 5.9,
+   "p3": 0.3572,
+   "made": 2.11,
    "rungs": [
-    0.8461,
-    0.5869,
-    0.347,
-    0.1759,
-    0.078,
-    0.035
+    0.8435,
+    0.5821,
+    0.342,
+    0.1721,
+    0.0758,
+    0.0337
    ],
    "tipped": false,
    "last5": [
     {
-     "date": "2026-12-10",
-     "made": 2,
-     "att": 8
+     "date": "2026-12-13",
+     "made": 3,
+     "att": 10
     },
     {
      "date": "2026-12-14",
-     "made": 5,
-     "att": 9
+     "made": 0,
+     "att": 3
     },
     {
      "date": "2026-12-16",
      "made": 3,
-     "att": 4
+     "att": 7
     },
     {
      "date": "2026-12-18",
@@ -1901,57 +1901,7 @@
     },
     {
      "date": "2026-12-19",
-     "made": 2,
-     "att": 6
-    }
-   ]
-  },
-  {
-   "player": "Rui Hachimura",
-   "player_id": "4066648",
-   "team": "DEN",
-   "opp": "LAC",
-   "home": false,
-   "game_id": "401910168",
-   "time_et": "8:30 PM",
-   "status": "active",
-   "minutes": 30.1,
-   "attempts": 5.18,
-   "p3": 0.4085,
-   "made": 2.12,
-   "rungs": [
-    0.8419,
-    0.5816,
-    0.3436,
-    0.1747,
-    0.078,
-    0.0353
-   ],
-   "tipped": false,
-   "last5": [
-    {
-     "date": "2026-12-06",
-     "made": 1,
-     "att": 5
-    },
-    {
-     "date": "2026-12-10",
      "made": 3,
-     "att": 5
-    },
-    {
-     "date": "2026-12-13",
-     "made": 2,
-     "att": 6
-    },
-    {
-     "date": "2026-12-16",
-     "made": 2,
-     "att": 4
-    },
-    {
-     "date": "2026-12-19",
-     "made": 1,
      "att": 4
     }
    ]
@@ -2003,6 +1953,56 @@
      "date": "2026-12-18",
      "made": 2,
      "att": 6
+    }
+   ]
+  },
+  {
+   "player": "Rui Hachimura",
+   "player_id": "4066648",
+   "team": "DEN",
+   "opp": "LAC",
+   "home": false,
+   "game_id": "401910168",
+   "time_et": "8:30 PM",
+   "status": "active",
+   "minutes": 29.9,
+   "attempts": 5.12,
+   "p3": 0.4085,
+   "made": 2.09,
+   "rungs": [
+    0.8382,
+    0.5755,
+    0.3378,
+    0.1706,
+    0.0757,
+    0.0341
+   ],
+   "tipped": false,
+   "last5": [
+    {
+     "date": "2026-12-06",
+     "made": 1,
+     "att": 5
+    },
+    {
+     "date": "2026-12-10",
+     "made": 3,
+     "att": 5
+    },
+    {
+     "date": "2026-12-13",
+     "made": 2,
+     "att": 6
+    },
+    {
+     "date": "2026-12-16",
+     "made": 2,
+     "att": 4
+    },
+    {
+     "date": "2026-12-19",
+     "made": 1,
+     "att": 4
     }
    ]
   },
@@ -2557,52 +2557,52 @@
    ]
   },
   {
-   "player": "Buddy Hield",
-   "player_id": "2990984",
-   "team": "CHI",
-   "opp": "MIA",
-   "home": false,
-   "game_id": "401910163",
-   "time_et": "5:30 PM",
+   "player": "Quentin Grimes",
+   "player_id": "4397014",
+   "team": "LAL",
+   "opp": "IND",
+   "home": true,
+   "game_id": "401910167",
+   "time_et": "8:00 PM",
    "status": "active",
-   "minutes": 18.5,
-   "attempts": 4.96,
-   "p3": 0.3854,
-   "made": 1.91,
+   "minutes": 30.7,
+   "attempts": 5.25,
+   "p3": 0.3653,
+   "made": 1.92,
    "rungs": [
-    0.8101,
-    0.5299,
-    0.2951,
-    0.141,
-    0.0598,
-    0.0254
+    0.8128,
+    0.533,
+    0.297,
+    0.1417,
+    0.0599,
+    0.0253
    ],
    "tipped": false,
    "last5": [
     {
-     "date": "2026-12-13",
-     "made": 4,
-     "att": 7
+     "date": "2026-12-10",
+     "made": 2,
+     "att": 8
     },
     {
      "date": "2026-12-14",
-     "made": 2,
-     "att": 5
+     "made": 5,
+     "att": 9
     },
     {
      "date": "2026-12-16",
-     "made": 4,
-     "att": 5
+     "made": 3,
+     "att": 4
     },
     {
      "date": "2026-12-18",
-     "made": 1,
-     "att": 3
+     "made": 3,
+     "att": 5
     },
     {
      "date": "2026-12-19",
-     "made": 1,
-     "att": 5
+     "made": 2,
+     "att": 6
     }
    ]
   },
@@ -2703,6 +2703,56 @@
      "date": "2026-12-18",
      "made": 2,
      "att": 7
+    }
+   ]
+  },
+  {
+   "player": "Jalen Smith",
+   "player_id": "4397189",
+   "team": "CHI",
+   "opp": "MIA",
+   "home": false,
+   "game_id": "401910163",
+   "time_et": "5:30 PM",
+   "status": "day-to-day",
+   "minutes": 24.9,
+   "attempts": 5.23,
+   "p3": 0.3599,
+   "made": 1.88,
+   "rungs": [
+    0.8064,
+    0.5231,
+    0.288,
+    0.1357,
+    0.0568,
+    0.0237
+   ],
+   "tipped": false,
+   "last5": [
+    {
+     "date": "2026-12-10",
+     "made": 3,
+     "att": 6
+    },
+    {
+     "date": "2026-12-13",
+     "made": 0,
+     "att": 3
+    },
+    {
+     "date": "2026-12-14",
+     "made": 1,
+     "att": 8
+    },
+    {
+     "date": "2026-12-16",
+     "made": 2,
+     "att": 7
+    },
+    {
+     "date": "2026-12-18",
+     "made": 1,
+     "att": 3
     }
    ]
   },
@@ -2853,6 +2903,56 @@
      "date": "2026-12-17",
      "made": 0,
      "att": 6
+    }
+   ]
+  },
+  {
+   "player": "Buddy Hield",
+   "player_id": "2990984",
+   "team": "CHI",
+   "opp": "MIA",
+   "home": false,
+   "game_id": "401910163",
+   "time_et": "5:30 PM",
+   "status": "active",
+   "minutes": 17.3,
+   "attempts": 4.65,
+   "p3": 0.3854,
+   "made": 1.79,
+   "rungs": [
+    0.7879,
+    0.4972,
+    0.2668,
+    0.1229,
+    0.0506,
+    0.0208
+   ],
+   "tipped": false,
+   "last5": [
+    {
+     "date": "2026-12-13",
+     "made": 4,
+     "att": 7
+    },
+    {
+     "date": "2026-12-14",
+     "made": 2,
+     "att": 5
+    },
+    {
+     "date": "2026-12-16",
+     "made": 4,
+     "att": 5
+    },
+    {
+     "date": "2026-12-18",
+     "made": 1,
+     "att": 3
+    },
+    {
+     "date": "2026-12-19",
+     "made": 1,
+     "att": 5
     }
    ]
   },
@@ -3107,56 +3207,6 @@
    ]
   },
   {
-   "player": "Josh Giddey",
-   "player_id": "4871145",
-   "team": "CHI",
-   "opp": "MIA",
-   "home": false,
-   "game_id": "401910163",
-   "time_et": "5:30 PM",
-   "status": "active",
-   "minutes": 29.3,
-   "attempts": 4.73,
-   "p3": 0.3522,
-   "made": 1.66,
-   "rungs": [
-    0.764,
-    0.4625,
-    0.237,
-    0.1038,
-    0.041,
-    0.0159
-   ],
-   "tipped": false,
-   "last5": [
-    {
-     "date": "2026-12-13",
-     "made": 1,
-     "att": 5
-    },
-    {
-     "date": "2026-12-14",
-     "made": 2,
-     "att": 6
-    },
-    {
-     "date": "2026-12-16",
-     "made": 1,
-     "att": 2
-    },
-    {
-     "date": "2026-12-18",
-     "made": 1,
-     "att": 2
-    },
-    {
-     "date": "2026-12-19",
-     "made": 0,
-     "att": 7
-    }
-   ]
-  },
-  {
    "player": "Miles Bridges",
    "player_id": "4066383",
    "team": "PHX",
@@ -3303,56 +3353,6 @@
      "date": "2026-12-18",
      "made": 3,
      "att": 7
-    }
-   ]
-  },
-  {
-   "player": "Ziaire Williams",
-   "player_id": "4433137",
-   "team": "LAL",
-   "opp": "IND",
-   "home": true,
-   "game_id": "401910167",
-   "time_et": "8:00 PM",
-   "status": "active",
-   "minutes": 25.7,
-   "attempts": 4.54,
-   "p3": 0.3609,
-   "made": 1.64,
-   "rungs": [
-    0.7576,
-    0.4544,
-    0.2309,
-    0.1004,
-    0.0395,
-    0.0153
-   ],
-   "tipped": false,
-   "last5": [
-    {
-     "date": "2026-12-10",
-     "made": 1,
-     "att": 5
-    },
-    {
-     "date": "2026-12-14",
-     "made": 0,
-     "att": 2
-    },
-    {
-     "date": "2026-12-16",
-     "made": 1,
-     "att": 1
-    },
-    {
-     "date": "2026-12-18",
-     "made": 1,
-     "att": 2
-    },
-    {
-     "date": "2026-12-19",
-     "made": 3,
-     "att": 4
     }
    ]
   },
@@ -3607,56 +3607,6 @@
    ]
   },
   {
-   "player": "Nikola Jokic",
-   "player_id": "3112335",
-   "team": "DEN",
-   "opp": "LAC",
-   "home": false,
-   "game_id": "401910168",
-   "time_et": "8:30 PM",
-   "status": "active",
-   "minutes": 35.9,
-   "attempts": 4.37,
-   "p3": 0.3586,
-   "made": 1.57,
-   "rungs": [
-    0.7416,
-    0.4337,
-    0.2148,
-    0.091,
-    0.0351,
-    0.0132
-   ],
-   "tipped": false,
-   "last5": [
-    {
-     "date": "2026-12-10",
-     "made": 2,
-     "att": 7
-    },
-    {
-     "date": "2026-12-12",
-     "made": 0,
-     "att": 1
-    },
-    {
-     "date": "2026-12-15",
-     "made": 1,
-     "att": 3
-    },
-    {
-     "date": "2026-12-17",
-     "made": 2,
-     "att": 5
-    },
-    {
-     "date": "2026-12-19",
-     "made": 1,
-     "att": 3
-    }
-   ]
-  },
-  {
    "player": "Jaylen Brown",
    "player_id": "3917376",
    "team": "PHI",
@@ -3753,6 +3703,56 @@
      "date": "2026-12-18",
      "made": 2,
      "att": 8
+    }
+   ]
+  },
+  {
+   "player": "Josh Giddey",
+   "player_id": "4871145",
+   "team": "CHI",
+   "opp": "MIA",
+   "home": false,
+   "game_id": "401910163",
+   "time_et": "5:30 PM",
+   "status": "active",
+   "minutes": 28.4,
+   "attempts": 4.39,
+   "p3": 0.3522,
+   "made": 1.55,
+   "rungs": [
+    0.7369,
+    0.4274,
+    0.2098,
+    0.088,
+    0.0337,
+    0.0126
+   ],
+   "tipped": false,
+   "last5": [
+    {
+     "date": "2026-12-13",
+     "made": 1,
+     "att": 5
+    },
+    {
+     "date": "2026-12-14",
+     "made": 2,
+     "att": 6
+    },
+    {
+     "date": "2026-12-16",
+     "made": 1,
+     "att": 2
+    },
+    {
+     "date": "2026-12-18",
+     "made": 1,
+     "att": 2
+    },
+    {
+     "date": "2026-12-19",
+     "made": 0,
+     "att": 7
     }
    ]
   },
@@ -3857,52 +3857,52 @@
    ]
   },
   {
-   "player": "Collin Sexton",
-   "player_id": "4277811",
-   "team": "LAL",
-   "opp": "IND",
-   "home": true,
-   "game_id": "401910167",
-   "time_et": "8:00 PM",
+   "player": "Nikola Jokic",
+   "player_id": "3112335",
+   "team": "DEN",
+   "opp": "LAC",
+   "home": false,
+   "game_id": "401910168",
+   "time_et": "8:30 PM",
    "status": "active",
-   "minutes": 21.4,
-   "attempts": 4.14,
-   "p3": 0.3692,
-   "made": 1.53,
+   "minutes": 35.8,
+   "attempts": 4.31,
+   "p3": 0.3586,
+   "made": 1.54,
    "rungs": [
-    0.7315,
-    0.4216,
-    0.2061,
-    0.0863,
-    0.0331,
-    0.0124
+    0.736,
+    0.4266,
+    0.2094,
+    0.088,
+    0.0338,
+    0.0126
    ],
    "tipped": false,
    "last5": [
     {
      "date": "2026-12-10",
-     "made": 1,
+     "made": 2,
      "att": 7
     },
     {
-     "date": "2026-12-14",
-     "made": 3,
-     "att": 5
-    },
-    {
-     "date": "2026-12-16",
+     "date": "2026-12-12",
      "made": 0,
-     "att": 3
+     "att": 1
     },
     {
-     "date": "2026-12-18",
+     "date": "2026-12-15",
      "made": 1,
      "att": 3
     },
     {
+     "date": "2026-12-17",
+     "made": 2,
+     "att": 5
+    },
+    {
      "date": "2026-12-19",
-     "made": 0,
-     "att": 4
+     "made": 1,
+     "att": 3
     }
    ]
   },
@@ -4407,6 +4407,56 @@
    ]
   },
   {
+   "player": "Ziaire Williams",
+   "player_id": "4433137",
+   "team": "LAL",
+   "opp": "IND",
+   "home": true,
+   "game_id": "401910167",
+   "time_et": "8:00 PM",
+   "status": "active",
+   "minutes": 21.6,
+   "attempts": 3.96,
+   "p3": 0.3609,
+   "made": 1.43,
+   "rungs": [
+    0.7062,
+    0.3909,
+    0.1834,
+    0.0737,
+    0.0274,
+    0.0098
+   ],
+   "tipped": false,
+   "last5": [
+    {
+     "date": "2026-12-10",
+     "made": 1,
+     "att": 5
+    },
+    {
+     "date": "2026-12-14",
+     "made": 0,
+     "att": 2
+    },
+    {
+     "date": "2026-12-16",
+     "made": 1,
+     "att": 1
+    },
+    {
+     "date": "2026-12-18",
+     "made": 1,
+     "att": 2
+    },
+    {
+     "date": "2026-12-19",
+     "made": 3,
+     "att": 4
+    }
+   ]
+  },
+  {
    "player": "Carter Bryant",
    "player_id": "5061568",
    "team": "SAS",
@@ -4465,14 +4515,14 @@
    "game_id": "401910168",
    "time_et": "8:30 PM",
    "status": "active",
-   "minutes": 31.6,
+   "minutes": 31.5,
    "attempts": 4.08,
    "p3": 0.3483,
    "made": 1.42,
    "rungs": [
-    0.7054,
-    0.3893,
-    0.1818,
+    0.7055,
+    0.3895,
+    0.1819,
     0.0726,
     0.0268,
     0.0095
@@ -4607,56 +4657,6 @@
    ]
   },
   {
-   "player": "Anthony Black",
-   "player_id": "4712849",
-   "team": "ORL",
-   "opp": "SAC",
-   "home": true,
-   "game_id": "401910161",
-   "time_et": "5:00 PM",
-   "status": "active",
-   "minutes": 28.1,
-   "attempts": 4.0,
-   "p3": 0.3452,
-   "made": 1.38,
-   "rungs": [
-    0.6947,
-    0.3768,
-    0.1729,
-    0.0678,
-    0.0247,
-    0.0086
-   ],
-   "tipped": false,
-   "last5": [
-    {
-     "date": "2026-12-12",
-     "made": 2,
-     "att": 5
-    },
-    {
-     "date": "2026-12-14",
-     "made": 5,
-     "att": 6
-    },
-    {
-     "date": "2026-12-16",
-     "made": 0,
-     "att": 2
-    },
-    {
-     "date": "2026-12-18",
-     "made": 1,
-     "att": 4
-    },
-    {
-     "date": "2026-12-19",
-     "made": 0,
-     "att": 4
-    }
-   ]
-  },
-  {
    "player": "Christian Anderson",
    "player_id": "5060701",
    "team": "CHA",
@@ -4757,102 +4757,52 @@
    ]
   },
   {
-   "player": "Isaac Okoro",
-   "player_id": "4432822",
-   "team": "CHI",
-   "opp": "MIA",
-   "home": false,
-   "game_id": "401910163",
-   "time_et": "5:30 PM",
+   "player": "Anthony Black",
+   "player_id": "4712849",
+   "team": "ORL",
+   "opp": "SAC",
+   "home": true,
+   "game_id": "401910161",
+   "time_et": "5:00 PM",
    "status": "active",
-   "minutes": 27.3,
-   "attempts": 3.77,
-   "p3": 0.3579,
-   "made": 1.35,
+   "minutes": 27.9,
+   "attempts": 3.95,
+   "p3": 0.3452,
+   "made": 1.36,
    "rungs": [
-    0.6841,
-    0.3658,
-    0.1657,
-    0.0644,
-    0.0233,
-    0.0081
+    0.6895,
+    0.3711,
+    0.1689,
+    0.0658,
+    0.0238,
+    0.0083
    ],
    "tipped": false,
    "last5": [
     {
-     "date": "2026-12-13",
-     "made": 3,
-     "att": 3
+     "date": "2026-12-12",
+     "made": 2,
+     "att": 5
     },
     {
      "date": "2026-12-14",
-     "made": 0,
-     "att": 3
+     "made": 5,
+     "att": 6
     },
     {
      "date": "2026-12-16",
-     "made": 2,
-     "att": 3
+     "made": 0,
+     "att": 2
     },
     {
      "date": "2026-12-18",
-     "made": 3,
+     "made": 1,
      "att": 4
     },
     {
      "date": "2026-12-19",
      "made": 0,
-     "att": 3
-    }
-   ]
-  },
-  {
-   "player": "Patrick Williams",
-   "player_id": "4431687",
-   "team": "CHI",
-   "opp": "MIA",
-   "home": false,
-   "game_id": "401910163",
-   "time_et": "5:30 PM",
-   "status": "active",
-   "minutes": 21.9,
-   "attempts": 3.67,
-   "p3": 0.3617,
-   "made": 1.33,
-   "rungs": [
-    0.6779,
-    0.3592,
-    0.1614,
-    0.0622,
-    0.0224,
-    0.0077
-   ],
-   "tipped": false,
-   "last5": [
-    {
-     "date": "2026-12-13",
-     "made": 1,
-     "att": 2
-    },
-    {
-     "date": "2026-12-14",
-     "made": 2,
-     "att": 2
-    },
-    {
-     "date": "2026-12-16",
-     "made": 2,
-     "att": 3
-    },
-    {
-     "date": "2026-12-18",
-     "made": 1,
-     "att": 3
-    },
-    {
-     "date": "2026-12-19",
-     "made": 2,
-     "att": 3
+     "att": 4
     }
    ]
   },
@@ -4902,6 +4852,56 @@
     {
      "date": "2026-12-18",
      "made": 1,
+     "att": 4
+    }
+   ]
+  },
+  {
+   "player": "Collin Sexton",
+   "player_id": "4277811",
+   "team": "LAL",
+   "opp": "IND",
+   "home": true,
+   "game_id": "401910167",
+   "time_et": "8:00 PM",
+   "status": "active",
+   "minutes": 17.4,
+   "attempts": 3.52,
+   "p3": 0.3692,
+   "made": 1.3,
+   "rungs": [
+    0.6695,
+    0.3505,
+    0.1559,
+    0.0596,
+    0.0214,
+    0.0073
+   ],
+   "tipped": false,
+   "last5": [
+    {
+     "date": "2026-12-10",
+     "made": 1,
+     "att": 7
+    },
+    {
+     "date": "2026-12-14",
+     "made": 3,
+     "att": 5
+    },
+    {
+     "date": "2026-12-16",
+     "made": 0,
+     "att": 3
+    },
+    {
+     "date": "2026-12-18",
+     "made": 1,
+     "att": 3
+    },
+    {
+     "date": "2026-12-19",
+     "made": 0,
      "att": 4
     }
    ]
@@ -5007,32 +5007,32 @@
    ]
   },
   {
-   "player": "Sandro Mamukelashvili",
-   "player_id": "4278580",
-   "team": "LAL",
-   "opp": "IND",
-   "home": true,
-   "game_id": "401910167",
-   "time_et": "8:00 PM",
+   "player": "Isaac Okoro",
+   "player_id": "4432822",
+   "team": "CHI",
+   "opp": "MIA",
+   "home": false,
+   "game_id": "401910163",
+   "time_et": "5:30 PM",
    "status": "active",
-   "minutes": 20.5,
-   "attempts": 3.54,
-   "p3": 0.3615,
+   "minutes": 25.5,
+   "attempts": 3.57,
+   "p3": 0.3579,
    "made": 1.28,
    "rungs": [
-    0.664,
-    0.3443,
-    0.1515,
-    0.0572,
-    0.0203,
-    0.0069
+    0.6639,
+    0.344,
+    0.1512,
+    0.057,
+    0.0202,
+    0.0068
    ],
    "tipped": false,
    "last5": [
     {
-     "date": "2026-12-10",
-     "made": 2,
-     "att": 4
+     "date": "2026-12-13",
+     "made": 3,
+     "att": 3
     },
     {
      "date": "2026-12-14",
@@ -5041,18 +5041,18 @@
     },
     {
      "date": "2026-12-16",
-     "made": 0,
-     "att": 2
+     "made": 2,
+     "att": 3
     },
     {
      "date": "2026-12-18",
-     "made": 0,
-     "att": 2
+     "made": 3,
+     "att": 4
     },
     {
      "date": "2026-12-19",
      "made": 0,
-     "att": 1
+     "att": 3
     }
    ]
   },
@@ -5157,56 +5157,6 @@
    ]
   },
   {
-   "player": "Jevon Carter",
-   "player_id": "3133635",
-   "team": "ORL",
-   "opp": "SAC",
-   "home": true,
-   "game_id": "401910161",
-   "time_et": "5:00 PM",
-   "status": "active",
-   "minutes": 15.2,
-   "attempts": 3.52,
-   "p3": 0.3566,
-   "made": 1.26,
-   "rungs": [
-    0.657,
-    0.3367,
-    0.1464,
-    0.0546,
-    0.0192,
-    0.0064
-   ],
-   "tipped": false,
-   "last5": [
-    {
-     "date": "2026-12-10",
-     "made": 0,
-     "att": 0
-    },
-    {
-     "date": "2026-12-12",
-     "made": 0,
-     "att": 1
-    },
-    {
-     "date": "2026-12-14",
-     "made": 0,
-     "att": 1
-    },
-    {
-     "date": "2026-12-16",
-     "made": 2,
-     "att": 5
-    },
-    {
-     "date": "2026-12-18",
-     "made": 0,
-     "att": 2
-    }
-   ]
-  },
-  {
    "player": "Bobby Portis",
    "player_id": "3064482",
    "team": "MIA",
@@ -5253,6 +5203,56 @@
      "date": "2026-12-18",
      "made": 0,
      "att": 5
+    }
+   ]
+  },
+  {
+   "player": "Patrick Williams",
+   "player_id": "4431687",
+   "team": "CHI",
+   "opp": "MIA",
+   "home": false,
+   "game_id": "401910163",
+   "time_et": "5:30 PM",
+   "status": "active",
+   "minutes": 20.6,
+   "attempts": 3.4,
+   "p3": 0.3617,
+   "made": 1.23,
+   "rungs": [
+    0.6487,
+    0.3285,
+    0.1413,
+    0.0522,
+    0.0183,
+    0.0061
+   ],
+   "tipped": false,
+   "last5": [
+    {
+     "date": "2026-12-13",
+     "made": 1,
+     "att": 2
+    },
+    {
+     "date": "2026-12-14",
+     "made": 2,
+     "att": 2
+    },
+    {
+     "date": "2026-12-16",
+     "made": 2,
+     "att": 3
+    },
+    {
+     "date": "2026-12-18",
+     "made": 1,
+     "att": 3
+    },
+    {
+     "date": "2026-12-19",
+     "made": 2,
+     "att": 3
     }
    ]
   },
@@ -5307,50 +5307,50 @@
    ]
   },
   {
-   "player": "Julian Strawther",
-   "player_id": "4432181",
-   "team": "DEN",
-   "opp": "LAC",
-   "home": false,
-   "game_id": "401910168",
-   "time_et": "8:30 PM",
+   "player": "Jevon Carter",
+   "player_id": "3133635",
+   "team": "ORL",
+   "opp": "SAC",
+   "home": true,
+   "game_id": "401910161",
+   "time_et": "5:00 PM",
    "status": "active",
-   "minutes": 14.7,
-   "attempts": 3.41,
-   "p3": 0.3587,
-   "made": 1.22,
+   "minutes": 15.3,
+   "attempts": 3.4,
+   "p3": 0.3566,
+   "made": 1.21,
    "rungs": [
-    0.6458,
-    0.3254,
-    0.1392,
-    0.0511,
-    0.0178,
-    0.0059
+    0.6435,
+    0.323,
+    0.1376,
+    0.0503,
+    0.0175,
+    0.0057
    ],
    "tipped": false,
    "last5": [
     {
      "date": "2026-12-10",
-     "made": 3,
-     "att": 6
+     "made": 0,
+     "att": 0
     },
     {
      "date": "2026-12-12",
-     "made": 2,
-     "att": 5
-    },
-    {
-     "date": "2026-12-15",
      "made": 0,
-     "att": 2
+     "att": 1
     },
     {
-     "date": "2026-12-17",
+     "date": "2026-12-14",
+     "made": 0,
+     "att": 1
+    },
+    {
+     "date": "2026-12-16",
      "made": 2,
      "att": 5
     },
     {
-     "date": "2026-12-19",
+     "date": "2026-12-18",
      "made": 0,
      "att": 2
     }
@@ -5507,52 +5507,52 @@
    ]
   },
   {
-   "player": "Jake LaRavia",
-   "player_id": "4592691",
-   "team": "LAL",
-   "opp": "IND",
-   "home": true,
-   "game_id": "401910167",
-   "time_et": "8:00 PM",
+   "player": "Julian Strawther",
+   "player_id": "4432181",
+   "team": "DEN",
+   "opp": "LAC",
+   "home": false,
+   "game_id": "401910168",
+   "time_et": "8:30 PM",
    "status": "active",
-   "minutes": 29.7,
-   "attempts": 3.36,
-   "p3": 0.3564,
-   "made": 1.2,
+   "minutes": 14.5,
+   "attempts": 3.29,
+   "p3": 0.3587,
+   "made": 1.18,
    "rungs": [
-    0.6382,
-    0.3177,
-    0.1342,
-    0.0487,
-    0.0168,
-    0.0055
+    0.6323,
+    0.312,
+    0.1307,
+    0.0471,
+    0.0162,
+    0.0052
    ],
    "tipped": false,
    "last5": [
     {
      "date": "2026-12-10",
-     "made": 0,
-     "att": 0
+     "made": 3,
+     "att": 6
     },
     {
-     "date": "2026-12-14",
+     "date": "2026-12-12",
      "made": 2,
      "att": 5
     },
     {
-     "date": "2026-12-16",
+     "date": "2026-12-15",
      "made": 0,
      "att": 2
     },
     {
-     "date": "2026-12-18",
+     "date": "2026-12-17",
      "made": 2,
-     "att": 2
+     "att": 5
     },
     {
      "date": "2026-12-19",
-     "made": 2,
-     "att": 5
+     "made": 0,
+     "att": 2
     }
    ]
   },
@@ -5707,56 +5707,6 @@
    ]
   },
   {
-   "player": "Jordan Hawkins",
-   "player_id": "4683750",
-   "team": "CHI",
-   "opp": "MIA",
-   "home": false,
-   "game_id": "401910163",
-   "time_et": "5:30 PM",
-   "status": "active",
-   "minutes": 12.9,
-   "attempts": 3.26,
-   "p3": 0.3521,
-   "made": 1.15,
-   "rungs": [
-    0.6223,
-    0.3019,
-    0.1243,
-    0.044,
-    0.0149,
-    0.0048
-   ],
-   "tipped": false,
-   "last5": [
-    {
-     "date": "2026-12-03",
-     "made": 0,
-     "att": 5
-    },
-    {
-     "date": "2026-12-07",
-     "made": 0,
-     "att": 1
-    },
-    {
-     "date": "2026-12-13",
-     "made": 3,
-     "att": 7
-    },
-    {
-     "date": "2026-12-18",
-     "made": 0,
-     "att": 1
-    },
-    {
-     "date": "2026-12-19",
-     "made": 0,
-     "att": 1
-    }
-   ]
-  },
-  {
    "player": "Derrick Jones Jr.",
    "player_id": "3936099",
    "team": "DEN",
@@ -5765,16 +5715,16 @@
    "game_id": "401910168",
    "time_et": "8:30 PM",
    "status": "active",
-   "minutes": 24.3,
-   "attempts": 3.14,
+   "minutes": 24.0,
+   "attempts": 3.15,
    "p3": 0.3627,
    "made": 1.14,
    "rungs": [
-    0.6182,
-    0.2986,
-    0.1227,
-    0.0434,
-    0.0148,
+    0.6193,
+    0.2997,
+    0.1233,
+    0.0437,
+    0.0149,
     0.0047
    ],
    "tipped": false,
@@ -5957,106 +5907,6 @@
    ]
   },
   {
-   "player": "Wendell Carter Jr.",
-   "player_id": "4277847",
-   "team": "ORL",
-   "opp": "SAC",
-   "home": true,
-   "game_id": "401910161",
-   "time_et": "5:00 PM",
-   "status": "active",
-   "minutes": 30.2,
-   "attempts": 3.38,
-   "p3": 0.3239,
-   "made": 1.09,
-   "rungs": [
-    0.6051,
-    0.2841,
-    0.1128,
-    0.0384,
-    0.0126,
-    0.0038
-   ],
-   "tipped": false,
-   "last5": [
-    {
-     "date": "2026-12-10",
-     "made": 0,
-     "att": 1
-    },
-    {
-     "date": "2026-12-12",
-     "made": 0,
-     "att": 1
-    },
-    {
-     "date": "2026-12-14",
-     "made": 1,
-     "att": 5
-    },
-    {
-     "date": "2026-12-16",
-     "made": 3,
-     "att": 4
-    },
-    {
-     "date": "2026-12-19",
-     "made": 1,
-     "att": 5
-    }
-   ]
-  },
-  {
-   "player": "Jaylin Sellers",
-   "player_id": "4898010",
-   "team": "CHI",
-   "opp": "MIA",
-   "home": false,
-   "game_id": "401910163",
-   "time_et": "5:30 PM",
-   "status": "active",
-   "minutes": 15.3,
-   "attempts": 2.88,
-   "p3": 0.3752,
-   "made": 1.08,
-   "rungs": [
-    0.5966,
-    0.2793,
-    0.1116,
-    0.0386,
-    0.0129,
-    0.004
-   ],
-   "tipped": false,
-   "last5": [
-    {
-     "date": "2026-11-02",
-     "made": 0,
-     "att": 0
-    },
-    {
-     "date": "2026-11-04",
-     "made": 4,
-     "att": 7
-    },
-    {
-     "date": "2026-11-11",
-     "made": 1,
-     "att": 1
-    },
-    {
-     "date": "2026-11-23",
-     "made": 1,
-     "att": 2
-    },
-    {
-     "date": "2026-12-07",
-     "made": 3,
-     "att": 7
-    }
-   ]
-  },
-  {
    "player": "Scotty Pippen Jr.",
    "player_id": "4431785",
    "team": "MEM",
@@ -6207,6 +6057,156 @@
    ]
   },
   {
+   "player": "Jordan Hawkins",
+   "player_id": "4683750",
+   "team": "CHI",
+   "opp": "MIA",
+   "home": false,
+   "game_id": "401910163",
+   "time_et": "5:30 PM",
+   "status": "active",
+   "minutes": 11.9,
+   "attempts": 3.04,
+   "p3": 0.3521,
+   "made": 1.07,
+   "rungs": [
+    0.5944,
+    0.276,
+    0.109,
+    0.0371,
+    0.0122,
+    0.0038
+   ],
+   "tipped": false,
+   "last5": [
+    {
+     "date": "2026-12-03",
+     "made": 0,
+     "att": 5
+    },
+    {
+     "date": "2026-12-07",
+     "made": 0,
+     "att": 1
+    },
+    {
+     "date": "2026-12-13",
+     "made": 3,
+     "att": 7
+    },
+    {
+     "date": "2026-12-18",
+     "made": 0,
+     "att": 1
+    },
+    {
+     "date": "2026-12-19",
+     "made": 0,
+     "att": 1
+    }
+   ]
+  },
+  {
+   "player": "Sandro Mamukelashvili",
+   "player_id": "4278580",
+   "team": "LAL",
+   "opp": "IND",
+   "home": true,
+   "game_id": "401910167",
+   "time_et": "8:00 PM",
+   "status": "active",
+   "minutes": 16.7,
+   "attempts": 2.95,
+   "p3": 0.3615,
+   "made": 1.07,
+   "rungs": [
+    0.5922,
+    0.2745,
+    0.1084,
+    0.037,
+    0.0122,
+    0.0038
+   ],
+   "tipped": false,
+   "last5": [
+    {
+     "date": "2026-12-10",
+     "made": 2,
+     "att": 4
+    },
+    {
+     "date": "2026-12-14",
+     "made": 0,
+     "att": 3
+    },
+    {
+     "date": "2026-12-16",
+     "made": 0,
+     "att": 2
+    },
+    {
+     "date": "2026-12-18",
+     "made": 0,
+     "att": 2
+    },
+    {
+     "date": "2026-12-19",
+     "made": 0,
+     "att": 1
+    }
+   ]
+  },
+  {
+   "player": "Wendell Carter Jr.",
+   "player_id": "4277847",
+   "team": "ORL",
+   "opp": "SAC",
+   "home": true,
+   "game_id": "401910161",
+   "time_et": "5:00 PM",
+   "status": "active",
+   "minutes": 29.4,
+   "attempts": 3.31,
+   "p3": 0.3239,
+   "made": 1.07,
+   "rungs": [
+    0.5973,
+    0.277,
+    0.1087,
+    0.0366,
+    0.0119,
+    0.0036
+   ],
+   "tipped": false,
+   "last5": [
+    {
+     "date": "2026-12-10",
+     "made": 0,
+     "att": 1
+    },
+    {
+     "date": "2026-12-12",
+     "made": 0,
+     "att": 1
+    },
+    {
+     "date": "2026-12-14",
+     "made": 1,
+     "att": 5
+    },
+    {
+     "date": "2026-12-16",
+     "made": 3,
+     "att": 4
+    },
+    {
+     "date": "2026-12-19",
+     "made": 1,
+     "att": 5
+    }
+   ]
+  },
+  {
    "player": "Dejounte Murray",
    "player_id": "3907497",
    "team": "PHX",
@@ -6303,6 +6303,56 @@
      "date": "2026-12-18",
      "made": 0,
      "att": 0
+    }
+   ]
+  },
+  {
+   "player": "Jake LaRavia",
+   "player_id": "4592691",
+   "team": "LAL",
+   "opp": "IND",
+   "home": true,
+   "game_id": "401910167",
+   "time_et": "8:00 PM",
+   "status": "active",
+   "minutes": 26.7,
+   "attempts": 2.94,
+   "p3": 0.3564,
+   "made": 1.05,
+   "rungs": [
+    0.5864,
+    0.2691,
+    0.1052,
+    0.0355,
+    0.0116,
+    0.0035
+   ],
+   "tipped": false,
+   "last5": [
+    {
+     "date": "2026-12-10",
+     "made": 0,
+     "att": 0
+    },
+    {
+     "date": "2026-12-14",
+     "made": 2,
+     "att": 5
+    },
+    {
+     "date": "2026-12-16",
+     "made": 0,
+     "att": 2
+    },
+    {
+     "date": "2026-12-18",
+     "made": 2,
+     "att": 2
+    },
+    {
+     "date": "2026-12-19",
+     "made": 2,
+     "att": 5
     }
    ]
   },
@@ -6407,52 +6457,102 @@
    ]
   },
   {
-   "player": "Cameron Carr",
-   "player_id": "5113969",
+   "player": "Jaylin Sellers",
+   "player_id": "4898010",
+   "team": "CHI",
+   "opp": "MIA",
+   "home": false,
+   "game_id": "401910163",
+   "time_et": "5:30 PM",
+   "status": "active",
+   "minutes": 14.6,
+   "attempts": 2.73,
+   "p3": 0.3752,
+   "made": 1.02,
+   "rungs": [
+    0.5759,
+    0.261,
+    0.1011,
+    0.034,
+    0.0112,
+    0.0034
+   ],
+   "tipped": false,
+   "last5": [
+    {
+     "date": "2026-11-02",
+     "made": 0,
+     "att": 0
+    },
+    {
+     "date": "2026-11-04",
+     "made": 4,
+     "att": 7
+    },
+    {
+     "date": "2026-11-11",
+     "made": 1,
+     "att": 1
+    },
+    {
+     "date": "2026-11-23",
+     "made": 1,
+     "att": 2
+    },
+    {
+     "date": "2026-12-07",
+     "made": 3,
+     "att": 7
+    }
+   ]
+  },
+  {
+   "player": "Matisse Thybulle",
+   "player_id": "3907498",
    "team": "LAL",
    "opp": "IND",
    "home": true,
    "game_id": "401910167",
    "time_et": "8:00 PM",
-   "status": "active",
-   "minutes": 9.7,
-   "attempts": 2.78,
-   "p3": 0.368,
+   "status": "day-to-day",
+   "minutes": 18.0,
+   "attempts": 2.84,
+   "p3": 0.3582,
    "made": 1.02,
    "rungs": [
-    0.5759,
-    0.2605,
-    0.1007,
-    0.0337,
-    0.011,
-    0.0033
+    0.5745,
+    0.2588,
+    0.0994,
+    0.033,
+    0.0107,
+    0.0032
    ],
    "tipped": false,
    "last5": [
     {
-     "date": "2026-11-11",
+     "date": "2026-12-06",
+     "made": 1,
+     "att": 3
+    },
+    {
+     "date": "2026-12-10",
+     "made": 1,
+     "att": 5
+    },
+    {
+     "date": "2026-12-14",
+     "made": 1,
+     "att": 5
+    },
+    {
+     "date": "2026-12-16",
      "made": 0,
-     "att": 3
+     "att": 2
     },
     {
-     "date": "2026-11-18",
-     "made": 1,
-     "att": 1
-    },
-    {
-     "date": "2026-11-20",
-     "made": 1,
-     "att": 4
-    },
-    {
-     "date": "2026-11-23",
-     "made": 1,
-     "att": 3
-    },
-    {
-     "date": "2026-12-19",
-     "made": 1,
-     "att": 4
+     "date": "2026-12-18",
+     "made": 0,
+     "att": 0
     }
    ]
   },
@@ -6557,56 +6657,6 @@
    ]
   },
   {
-   "player": "Kevin Porter Jr.",
-   "player_id": "4397140",
-   "team": "ORL",
-   "opp": "SAC",
-   "home": true,
-   "game_id": "401910161",
-   "time_et": "5:00 PM",
-   "status": "active",
-   "minutes": 22.7,
-   "attempts": 2.88,
-   "p3": 0.3436,
-   "made": 0.99,
-   "rungs": [
-    0.5653,
-    0.2501,
-    0.0941,
-    0.0306,
-    0.0098,
-    0.0029
-   ],
-   "tipped": false,
-   "last5": [
-    {
-     "date": "2026-12-12",
-     "made": 0,
-     "att": 0
-    },
-    {
-     "date": "2026-12-14",
-     "made": 2,
-     "att": 4
-    },
-    {
-     "date": "2026-12-16",
-     "made": 2,
-     "att": 3
-    },
-    {
-     "date": "2026-12-18",
-     "made": 0,
-     "att": 0
-    },
-    {
-     "date": "2026-12-19",
-     "made": 0,
-     "att": 4
-    }
-   ]
-  },
-  {
    "player": "Joel Embiid",
    "player_id": "3059318",
    "team": "PHI",
@@ -6614,7 +6664,7 @@
    "home": false,
    "game_id": "401910159",
    "time_et": "5:00 PM",
-   "status": "active",
+   "status": "day-to-day",
    "minutes": 33.2,
    "attempts": 3.0,
    "p3": 0.3286,
@@ -6707,6 +6757,56 @@
    ]
   },
   {
+   "player": "Kevin Porter Jr.",
+   "player_id": "4397140",
+   "team": "ORL",
+   "opp": "SAC",
+   "home": true,
+   "game_id": "401910161",
+   "time_et": "5:00 PM",
+   "status": "active",
+   "minutes": 22.1,
+   "attempts": 2.83,
+   "p3": 0.3436,
+   "made": 0.97,
+   "rungs": [
+    0.5587,
+    0.2445,
+    0.0911,
+    0.0293,
+    0.0093,
+    0.0027
+   ],
+   "tipped": false,
+   "last5": [
+    {
+     "date": "2026-12-12",
+     "made": 0,
+     "att": 0
+    },
+    {
+     "date": "2026-12-14",
+     "made": 2,
+     "att": 4
+    },
+    {
+     "date": "2026-12-16",
+     "made": 2,
+     "att": 3
+    },
+    {
+     "date": "2026-12-18",
+     "made": 0,
+     "att": 0
+    },
+    {
+     "date": "2026-12-19",
+     "made": 0,
+     "att": 4
+    }
+   ]
+  },
+  {
    "player": "Nikola Vucevic",
    "player_id": "6478",
    "team": "ORL",
@@ -6715,17 +6815,17 @@
    "game_id": "401910161",
    "time_et": "5:00 PM",
    "status": "active",
-   "minutes": 21.2,
-   "attempts": 2.81,
+   "minutes": 19.8,
+   "attempts": 2.73,
    "p3": 0.3472,
-   "made": 0.97,
+   "made": 0.95,
    "rungs": [
-    0.5587,
-    0.2447,
-    0.0913,
-    0.0295,
-    0.0094,
-    0.0027
+    0.5484,
+    0.2363,
+    0.0868,
+    0.0276,
+    0.0087,
+    0.0025
    ],
    "tipped": false,
    "last5": [
@@ -6803,56 +6903,6 @@
      "date": "2026-12-18",
      "made": 2,
      "att": 4
-    }
-   ]
-  },
-  {
-   "player": "Jaden Hardy",
-   "player_id": "4868423",
-   "team": "LAL",
-   "opp": "IND",
-   "home": true,
-   "game_id": "401910167",
-   "time_et": "8:00 PM",
-   "status": "active",
-   "minutes": 8.6,
-   "attempts": 2.45,
-   "p3": 0.3774,
-   "made": 0.93,
-   "rungs": [
-    0.5374,
-    0.2291,
-    0.0839,
-    0.0267,
-    0.0085,
-    0.0025
-   ],
-   "tipped": false,
-   "last5": [
-    {
-     "date": "2026-11-01",
-     "made": 0,
-     "att": 0
-    },
-    {
-     "date": "2026-11-02",
-     "made": 0,
-     "att": 1
-    },
-    {
-     "date": "2026-11-04",
-     "made": 0,
-     "att": 0
-    },
-    {
-     "date": "2026-11-11",
-     "made": 1,
-     "att": 3
-    },
-    {
-     "date": "2026-11-18",
-     "made": 0,
-     "att": 0
     }
    ]
   },
@@ -7465,17 +7515,17 @@
    "game_id": "401910163",
    "time_et": "5:30 PM",
    "status": "active",
-   "minutes": 14.5,
-   "attempts": 2.21,
+   "minutes": 13.0,
+   "attempts": 2.15,
    "p3": 0.333,
-   "made": 0.74,
+   "made": 0.72,
    "rungs": [
-    0.4561,
-    0.1672,
-    0.0527,
-    0.0145,
-    0.0042,
-    0.0011
+    0.4466,
+    0.161,
+    0.05,
+    0.0136,
+    0.0039,
+    0.001
    ],
    "tipped": false,
    "last5": [
@@ -7553,56 +7603,6 @@
      "date": "2026-12-14",
      "made": 0,
      "att": 1
-    }
-   ]
-  },
-  {
-   "player": "Kris Dunn",
-   "player_id": "2991139",
-   "team": "DEN",
-   "opp": "LAC",
-   "home": false,
-   "game_id": "401910168",
-   "time_et": "8:30 PM",
-   "status": "active",
-   "minutes": 17.7,
-   "attempts": 2.03,
-   "p3": 0.3431,
-   "made": 0.7,
-   "rungs": [
-    0.4361,
-    0.1548,
-    0.0475,
-    0.0128,
-    0.0036,
-    0.0009
-   ],
-   "tipped": false,
-   "last5": [
-    {
-     "date": "2026-12-06",
-     "made": 1,
-     "att": 1
-    },
-    {
-     "date": "2026-12-10",
-     "made": 0,
-     "att": 3
-    },
-    {
-     "date": "2026-12-13",
-     "made": 0,
-     "att": 1
-    },
-    {
-     "date": "2026-12-16",
-     "made": 0,
-     "att": 2
-    },
-    {
-     "date": "2026-12-19",
-     "made": 1,
-     "att": 4
     }
    ]
   },
@@ -7757,6 +7757,156 @@
    ]
   },
   {
+   "player": "Kris Dunn",
+   "player_id": "2991139",
+   "team": "DEN",
+   "opp": "LAC",
+   "home": false,
+   "game_id": "401910168",
+   "time_et": "8:30 PM",
+   "status": "active",
+   "minutes": 17.3,
+   "attempts": 2.0,
+   "p3": 0.3431,
+   "made": 0.68,
+   "rungs": [
+    0.431,
+    0.1515,
+    0.0461,
+    0.0124,
+    0.0035,
+    0.0009
+   ],
+   "tipped": false,
+   "last5": [
+    {
+     "date": "2026-12-06",
+     "made": 1,
+     "att": 1
+    },
+    {
+     "date": "2026-12-10",
+     "made": 0,
+     "att": 3
+    },
+    {
+     "date": "2026-12-13",
+     "made": 0,
+     "att": 1
+    },
+    {
+     "date": "2026-12-16",
+     "made": 0,
+     "att": 2
+    },
+    {
+     "date": "2026-12-19",
+     "made": 1,
+     "att": 4
+    }
+   ]
+  },
+  {
+   "player": "Noa Essengue",
+   "player_id": "5242496",
+   "team": "CHI",
+   "opp": "MIA",
+   "home": false,
+   "game_id": "401910163",
+   "time_et": "5:30 PM",
+   "status": "day-to-day",
+   "minutes": 12.2,
+   "attempts": 1.96,
+   "p3": 0.3481,
+   "made": 0.68,
+   "rungs": [
+    0.4288,
+    0.1504,
+    0.0457,
+    0.0123,
+    0.0035,
+    0.0009
+   ],
+   "tipped": false,
+   "last5": [
+    {
+     "date": "2026-12-07",
+     "made": 2,
+     "att": 4
+    },
+    {
+     "date": "2026-12-10",
+     "made": 1,
+     "att": 4
+    },
+    {
+     "date": "2026-12-13",
+     "made": 0,
+     "att": 3
+    },
+    {
+     "date": "2026-12-14",
+     "made": 1,
+     "att": 3
+    },
+    {
+     "date": "2026-12-16",
+     "made": 0,
+     "att": 1
+    }
+   ]
+  },
+  {
+   "player": "Cameron Carr",
+   "player_id": "5113969",
+   "team": "LAL",
+   "opp": "IND",
+   "home": true,
+   "game_id": "401910167",
+   "time_et": "8:00 PM",
+   "status": "active",
+   "minutes": 6.4,
+   "attempts": 1.82,
+   "p3": 0.368,
+   "made": 0.67,
+   "rungs": [
+    0.4211,
+    0.1467,
+    0.0446,
+    0.012,
+    0.0034,
+    0.0009
+   ],
+   "tipped": false,
+   "last5": [
+    {
+     "date": "2026-11-11",
+     "made": 0,
+     "att": 3
+    },
+    {
+     "date": "2026-11-18",
+     "made": 1,
+     "att": 1
+    },
+    {
+     "date": "2026-11-20",
+     "made": 1,
+     "att": 4
+    },
+    {
+     "date": "2026-11-23",
+     "made": 1,
+     "att": 3
+    },
+    {
+     "date": "2026-12-19",
+     "made": 1,
+     "att": 4
+    }
+   ]
+  },
+  {
    "player": "Donovan Clingan",
    "player_id": "5105565",
    "team": "POR",
@@ -7907,51 +8057,51 @@
    ]
   },
   {
-   "player": "Zach Collins",
-   "player_id": "4066650",
-   "team": "CHI",
-   "opp": "MIA",
+   "player": "Trevon Brazile",
+   "player_id": "4698719",
+   "team": "DEN",
+   "opp": "LAC",
    "home": false,
-   "game_id": "401910163",
-   "time_et": "5:30 PM",
-   "status": "active",
-   "minutes": 13.1,
-   "attempts": 1.93,
-   "p3": 0.3441,
+   "game_id": "401910168",
+   "time_et": "8:30 PM",
+   "status": "day-to-day",
+   "minutes": 19.9,
+   "attempts": 1.89,
+   "p3": 0.3464,
    "made": 0.66,
    "rungs": [
-    0.4203,
-    0.1449,
-    0.0433,
-    0.0114,
-    0.0032,
+    0.4162,
+    0.1425,
+    0.0424,
+    0.0111,
+    0.0031,
     0.0008
    ],
    "tipped": false,
    "last5": [
     {
-     "date": "2026-11-25",
-     "made": 2,
-     "att": 3
-    },
-    {
-     "date": "2026-12-03",
-     "made": 1,
-     "att": 1
-    },
-    {
-     "date": "2026-12-07",
+     "date": "2026-12-06",
      "made": 1,
      "att": 2
     },
     {
-     "date": "2026-12-16",
+     "date": "2026-12-10",
+     "made": 1,
+     "att": 2
+    },
+    {
+     "date": "2026-12-12",
+     "made": 2,
+     "att": 4
+    },
+    {
+     "date": "2026-12-15",
      "made": 0,
      "att": 1
     },
     {
-     "date": "2026-12-19",
-     "made": 2,
+     "date": "2026-12-17",
+     "made": 1,
      "att": 3
     }
    ]
@@ -8103,6 +8253,56 @@
      "date": "2026-12-16",
      "made": 0,
      "att": 1
+    }
+   ]
+  },
+  {
+   "player": "Zach Collins",
+   "player_id": "4066650",
+   "team": "CHI",
+   "opp": "MIA",
+   "home": false,
+   "game_id": "401910163",
+   "time_et": "5:30 PM",
+   "status": "active",
+   "minutes": 11.3,
+   "attempts": 1.84,
+   "p3": 0.3441,
+   "made": 0.63,
+   "rungs": [
+    0.4044,
+    0.1353,
+    0.0394,
+    0.0102,
+    0.0028,
+    0.0007
+   ],
+   "tipped": false,
+   "last5": [
+    {
+     "date": "2026-11-25",
+     "made": 2,
+     "att": 3
+    },
+    {
+     "date": "2026-12-03",
+     "made": 1,
+     "att": 1
+    },
+    {
+     "date": "2026-12-07",
+     "made": 1,
+     "att": 2
+    },
+    {
+     "date": "2026-12-16",
+     "made": 0,
+     "att": 1
+    },
+    {
+     "date": "2026-12-19",
+     "made": 2,
+     "att": 3
     }
    ]
   },
@@ -8303,6 +8503,56 @@
      "date": "2026-12-18",
      "made": 0,
      "att": 2
+    }
+   ]
+  },
+  {
+   "player": "Jaden Hardy",
+   "player_id": "4868423",
+   "team": "LAL",
+   "opp": "IND",
+   "home": true,
+   "game_id": "401910167",
+   "time_et": "8:00 PM",
+   "status": "active",
+   "minutes": 5.2,
+   "attempts": 1.6,
+   "p3": 0.3774,
+   "made": 0.6,
+   "rungs": [
+    0.3874,
+    0.1271,
+    0.0368,
+    0.0095,
+    0.0027,
+    0.0006
+   ],
+   "tipped": false,
+   "last5": [
+    {
+     "date": "2026-11-01",
+     "made": 0,
+     "att": 0
+    },
+    {
+     "date": "2026-11-02",
+     "made": 0,
+     "att": 1
+    },
+    {
+     "date": "2026-11-04",
+     "made": 0,
+     "att": 0
+    },
+    {
+     "date": "2026-11-11",
+     "made": 1,
+     "att": 3
+    },
+    {
+     "date": "2026-11-18",
+     "made": 0,
+     "att": 0
     }
    ]
   },
@@ -8615,16 +8865,16 @@
    "game_id": "401910168",
    "time_et": "8:30 PM",
    "status": "active",
-   "minutes": 12.0,
-   "attempts": 1.52,
+   "minutes": 11.4,
+   "attempts": 1.51,
    "p3": 0.3543,
    "made": 0.54,
    "rungs": [
-    0.3534,
-    0.1074,
-    0.0288,
-    0.007,
-    0.0019,
+    0.3521,
+    0.1068,
+    0.0286,
+    0.0069,
+    0.0018,
     0.0004
    ],
    "tipped": false,
@@ -8665,15 +8915,15 @@
    "game_id": "401910163",
    "time_et": "5:30 PM",
    "status": "active",
-   "minutes": 19.7,
-   "attempts": 1.55,
+   "minutes": 19.2,
+   "attempts": 1.53,
    "p3": 0.3311,
    "made": 0.51,
    "rungs": [
-    0.3412,
-    0.1001,
-    0.0258,
-    0.006,
+    0.337,
+    0.098,
+    0.0251,
+    0.0058,
     0.0015,
     0.0003
    ],
