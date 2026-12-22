@@ -261,6 +261,7 @@ async function main() {
     <div class="noedge" style="margin:14px 0 4px">${esc(data.note || "")} Prices are from when they were
       pulled, so check them before betting.</div>
     <h2 class="sec">Track record</h2>
+    ${data.history_start ? `<div class="legend" style="margin:-4px 0 8px">Since ${new Date(data.history_start + "T12:00:00").toLocaleDateString([], { month: "short", day: "numeric" })}, when today's rules started (stars with a 30.5+ PRA line, green legs)</div>` : ""}
     ${recordTiles(history)}
     ${historyTable(history)}`;
 }

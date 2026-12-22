@@ -86,6 +86,11 @@ MAX_ALT_CREDITS = 4
 import os as _os
 PARLAY_SIDES = tuple(x for x in _os.environ.get("NPROJ_PARLAY_SIDES", "over").split(",") if x)
 HISTORY_KEEP = 500            # the whole season (Robin, Nov 4: full history on the page)
+# The track record starts when today's rules did (Robin, Dec 22): 3 green PRA legs from
+# stars with a book line of 30.5+. Oct 20 - Nov 2 (4-leg points/assists/rebounds tries
+# while the formula was being worked out) is left off the page and the record.
+HISTORY_START = "2026-11-04"
+SEASON_START = "2026-10-01"   # only this season's earlier tries are dropped
 NOTE = ("3 PRA overs (2 if no 3-leg parlay fits) from the greenest stars on the board (book PRA line "
         "30.5+, our projection furthest over it), one per game, at about +100 to +300 real odds. First "
         "picked the evening before, refreshed by each run, then re-picked from the full morning board and "
@@ -956,6 +961,9 @@ def update(con, date_s, allow_spend=False, repick=False, mode=None):
             row = con.execute("SELECT tipoff_utc FROM games WHERE game_id=?", (str(leg.get("game_id")),)).fetchone()
             if row and row["tipoff_utc"] and _time_et(row["tipoff_utc"]):
                 leg["time_et"] = _time_et(row["tipoff_utc"])
+    data["history"] = [h for h in data.get("history", [])
+                       if not SEASON_START <= h.get("date", "") < HISTORY_START]
+    data["history_start"] = HISTORY_START
     after = json.dumps({k: v for k, v in data.items() if k != "generated_at"}, sort_keys=True)
     if after != before:
         data["generated_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")

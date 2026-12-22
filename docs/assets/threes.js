@@ -1,4 +1,4 @@
-/* 3PM tab (beta): docs/data/threes.json from nproj/export/threes_export.py.
+/* 3PM tab (out of beta Dec 22): docs/data/threes.json from nproj/export/threes_export.py.
    One row per player: projected made threes, then DraftKings' main line and
    the two ladder rungs above it (free via ESPN), each price colored by our
    chance against the book's. No calls yet:
@@ -186,7 +186,7 @@ async function main() {
   const [today, early] = await Promise.all([getJson("threes.json"), getJson("threes_tomorrow.json")]);
   if (!today && !early) {
     $("#threes-body").innerHTML = '<div class="notice">No 3PM projections yet. They appear after the next board run.</div>';
-    $("#subtitle").textContent = "beta";
+    $("#subtitle").textContent = "";
     return;
   }
   const earlyOk = !!(early && (early.players || []).length && early.date >= azToday()
@@ -204,13 +204,13 @@ async function main() {
           <button class="chip ${view === "early" ? "on" : ""}" data-view="early">Early look · ${esc(niceDate(early.date))}</button>
         </div>` : "";
     const upd = new Date(data.generated_at);
-    $("#subtitle").textContent = `${data.date} · updated ${upd.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })} · beta`;
+    $("#subtitle").textContent = `${data.date} · updated ${upd.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })}`;
     const all = data.players || [];
     const games = gameList(all, data.date);
     if (game && !games.some((g) => g.key === game)) game = null;
     const shown = game ? all.filter((p) => gameKey(p) === game) : all;
     $("#threes-body").innerHTML = `${chips}${gameChips(games, game, all.length)}${table(data, shown)}
-      <h2 class="sec">Track record (beta)</h2>
+      <h2 class="sec">Track record</h2>
       ${trackTiles(data.track)}`;
     const onChip = $("#threes-body .gchip.on");
     if (onChip) onChip.scrollIntoView({ block: "nearest", inline: "nearest" });
