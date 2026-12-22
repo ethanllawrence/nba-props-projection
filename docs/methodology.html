@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>PRAjections — Methodology</title>
-<link rel="stylesheet" href="assets/style.css?v=18">
+<title>PRAjections — How it works</title>
+<link rel="stylesheet" href="assets/style.css?v=19">
 </head>
 <body>
 <div class="wrap">
   <header class="site">
     <h1>🏀 PRAjections</h1>
-    <span class="sub">methodology (draft)</span>
+    <span class="sub">how it works</span>
   </header>
   <nav class="tabs">
     <a href="index.html">Today</a>
@@ -23,231 +23,256 @@
   </nav>
 
   <div class="prose">
-    <h2>What this is</h2>
-    <p>A hobby model projecting NBA player points, rebounds, assists, and PRA (points +
-    rebounds + assists combined), built the same way as the K Board's MLB strikeout model and
-    adapted for basketball. Projections come from a model trained on three seasons of real box
-    scores and are compared against FanDuel/DraftKings lines pulled each morning. The site is
-    honest about what the model can and can't do: it is a careful projection, not a proven way to
-    beat the books (see The model and Results).</p>
+    <div class="glance">
+      <b>At a glance</b>
+      <ul>
+        <li>A machine-learning model projects every player's points, rebounds, assists and PRA
+          (points + rebounds + assists) for tonight, and a separate model projects 3-pointers made.</li>
+        <li>Projections are checked against real sportsbook lines and graded every morning against the
+          box scores.</li>
+        <li>It's an honest projection, not a proven way to beat the books: on points and PRA the books'
+          lines are still a bit more accurate; on rebounds it has matched them this season.</li>
+        <li>Model output, not betting advice.</li>
+      </ul>
+    </div>
 
-    <h2>The model</h2>
-    <p>Every projection comes from a machine-learning model (gradient-boosted trees, LightGBM)
-    trained on three full seasons of box scores, 2023-24 through 2025-26, and retrained every
-    run with the newest games. For each player it looks at: his recent form over short and long
-    stretches (points, rebounds, assists, minutes, and the shot volume behind them, per game and
-    per minute); how often he's been starting; days of rest and back-to-backs; home or away; the
-    game's point spread and total, which capture pace, the expected score, and blowout risk;
-    what tonight's opponent has been allowing; and which teammates are ruled out tonight, since
-    their minutes and shots have to go somewhere. Separate models project points, rebounds,
-    assists, PRA and minutes, and each projection comes with a spread of likely outcomes, so the
-    site can put a probability on any line.</p>
-    <p>It was tested the honest way: train only on games before a given month, project that
-    month blind, repeat for every month from November 2024 to June 2026, and compare to the real
-    sportsbook lines from those games. The model was more accurate than the old recent-average
-    method on every stat and more accurate than the books' opening lines, but the books' closing
-    lines (after the day's news and money) were more accurate still. Most of the model's edge
-    over opening lines came from reacting to injuries, so lines are pulled early in the day.</p>
-    <p>Teammates out, fixed Nov 29, 2026: a teammate counts as out when he played for the team in
-    the last 21 days and isn't playing tonight (a coach's-decision benching doesn't count, since
-    tonight's injury report can't know about those). The model used to learn "out" from box scores,
-    which list mostly benched players and almost never the injured, while tonight's numbers came
-    from the full injury report, including players out for months. Tonight's teammates-out minutes
-    averaged 56 against 22 in training, so the model handed out too many extra minutes and shots:
-    PRA projections ran 0.8 to 1.8 too high and 3-point attempts 9% too high. Replaying Nov 8-25
-    the way the site runs (that night's injury report), the fix took the PRA bias from +1.3 to
-    −0.1 and cut the average miss by about 3.5% (PRA 5.87 to 5.67, points 4.41 to 4.24, 3-point
-    attempts 1.50 to 1.43); on box-score backtests it's as accurate as before.</p>
+    <p class="toc">On this page:
+      <a href="#model">The model</a> ·
+      <a href="#accuracy">How accurate it is</a> ·
+      <a href="#today">Today board</a> ·
+      <a href="#threes">3PM</a> ·
+      <a href="#parlay">Parlay of the Day</a> ·
+      <a href="#jokic">Jokic TD</a> ·
+      <a href="#results">Results</a> ·
+      <a href="#data">Data and schedule</a> ·
+      <a href="#limits">Limits</a> ·
+      <a href="#changes">Changes</a></p>
 
+    <!-- ------------------------------------------------------------ model -->
+    <h2 id="model">The model</h2>
+    <p>Projections come from gradient-boosted trees (LightGBM) trained on every box score from
+    2023-24 through this season so far, retrained on every run so last night's games count
+    tonight. Separate models project minutes, points, rebounds, assists and PRA. For each player
+    tonight they look at:</p>
+    <ul>
+      <li><b>Recent form:</b> points, rebounds, assists, minutes and the shot volume behind them
+        (shots, threes, free throws, offensive and defensive boards), per game and per minute, over
+        short and long stretches.</li>
+      <li><b>Role:</b> how often he's been starting and how many games he's played.</li>
+      <li><b>Schedule:</b> days of rest, back-to-backs, home or away.</li>
+      <li><b>Game context:</b> the point spread and total, which carry pace, the expected score and
+        blowout risk.</li>
+      <li><b>Opponent:</b> what tonight's opponent has been allowing in points, rebounds, assists and
+        shots.</li>
+      <li><b>Teammates out:</b> the usual minutes and shots of teammates who aren't playing tonight,
+        since those have to go somewhere. A teammate counts as out when he's played for the team in
+        the last 21 days and isn't playing tonight; a coach's-decision benching doesn't count, because
+        tonight's injury report can't know about those.</li>
+    </ul>
+    <p>Each projection comes with a spread of likely outcomes, so the site can put a chance on any
+    line. That chance is a blend: on its own the model was overconfident in testing (when it said
+    75%, the over hit about 57% of the time), so its view is combined with the chance implied by
+    the sportsbook's prices, using weights fitted on past seasons.</p>
+
+    <!-- --------------------------------------------------------- accuracy -->
+    <h2 id="accuracy">How accurate it is</h2>
+    <h3>Backtest</h3>
+    <p>The model was tested the honest way: train only on games before a given month, project that
+    month blind, and repeat for every month from November 2024 to June 2026, comparing against the
+    real sportsbook lines from those games. It beat a recent-average method on every stat and beat
+    the books' <i>opening</i> lines, mostly by reacting to injury news. The books' <i>closing</i> lines,
+    after the day's news and money, were more accurate still. That's why lines are pulled early.</p>
+
+    <h3>This season (through Dec 21, 60 nights, about 13,000 graded projections)</h3>
+    <table class="mtbl">
+      <thead><tr><th>Stat</th><th class="num">Average miss</th><th class="num">Since Dec 3: ours vs line</th></tr></thead>
+      <tbody>
+        <tr><td>Points</td><td class="num">5.5</td><td class="num">5.44 vs 5.29</td></tr>
+        <tr><td>Rebounds</td><td class="num">2.1</td><td class="num"><b>2.02 vs 2.04</b></td></tr>
+        <tr><td>Assists</td><td class="num">1.7</td><td class="num">1.68 vs 1.66</td></tr>
+        <tr><td>PRA</td><td class="num">6.9</td><td class="num">6.78 vs 6.56</td></tr>
+      </tbody>
+    </table>
+    <ul>
+      <li><b>Getting better:</b> projections ran about 1.5 PRA high through mid-November. The
+        teammates-out fix (Dec 2) brought that to about zero, and the gap to the books' lines shrank
+        from about 0.37 a projection in the first week to under 0.1 most weeks since.</li>
+      <li><b>Honest chances:</b> when the board says 48%, it has hit 48%; when it says 57%, 56%.</li>
+      <li><b>Where it adds the most:</b> rebounds and assists. On points and PRA the books' lines
+        already hold nearly everything the model knows.</li>
+    </ul>
+    <p>Live numbers update every morning on the <a href="results.html">Results</a> tab.</p>
+
+    <!-- ------------------------------------------------------------ today -->
     <h2 id="today">Today board</h2>
-    <p>Table-only by design: a full slate runs 20+ meaningfully-projected players a night, so a
-    sortable table beats scrolling cards. One row per player, one column each for points,
-    rebounds, assists, and PRA; tap any header to sort by that projection. Players projected for
-    fewer than 18 minutes are left off. The row of game buttons above the table (tip-off order,
-    Arizona time) shows just one game's players; tap it again or "All games" for the whole slate.
-    Games already under way are dimmed. The 3PM tab has the same buttons.</p>
-    <p>Next to each line: "hit 7/10" means he went over tonight's line in 7 of his last 10 games
-    (green 7 or more, red 3 or fewer). It's a quick gut check, not part of the model: it ignores
-    minutes, teammates out and the opponent, which the projection accounts for. The model's over or
-    under chance (blended with the book's) shows when you hover or tap the projection.</p>
+    <p>One row per player, with columns for points, rebounds, assists and PRA; tap a header to sort.
+    Players projected for fewer than 18 minutes are left off. The row of game buttons above the
+    table (in tip-off order, Arizona time) shows one game's players; tap it again or "All games" for
+    the whole slate. Games already under way are dimmed.</p>
 
-    <h2>Early look</h2>
-    <p>The Today page also has an Early look tab: the next game day's projections, built by the
-    same model from that day's rosters and the current injury reports, before any sportsbook lines
-    exist. It refreshes with every daily run and looks up to 10 days ahead, so in the week before
-    opening night it shows opening night. Treat it as a first read: injury news and lineups can
-    still change, and the Today board (with lines and edge coloring) takes over at 8 PM Arizona
-    time the night before.</p>
+    <h3>Reading a cell</h3>
+    <ul>
+      <li><b>The big number</b> is the projection. Its color shows where it sits against the book's
+        line: gold within 3% of the line, then red (below) or green (above), full color at 25% off.
+        It's a direction guide, for example how safe a lower alt line looks, not a bet signal: in the
+        backtest, betting everything 6%+ off the line lost about 6%, because the line knows things
+        the model doesn't.</li>
+      <li><b>L 26.5</b> is the book's line.</li>
+      <li><b>hit 7/10</b> means he went over tonight's line in 7 of his last 10 games (green 7+, red 3
+        or fewer). A gut check, not part of the model.</li>
+      <li><b>Hover or tap the projection</b> for the model's chance of the over or under.</li>
+      <li><b>A box</b> around the number is the actual bet signal: the blended chance beats the
+        price's break-even by 2+ points (green box = over, red = under). Expect very few; that's on
+        purpose.</li>
+      <li><b>"no call"</b> (grey) means the projection is 1.5x the line or more. A gap that big almost
+        always means the book knows about a role or minutes change the model can't see yet; in the
+        archive (58,329 overs) those overs lost about 7% (PRA 14%).</li>
+      <li><b>L5 PRA chips</b> under the name are his last 5 games, green when they'd have cleared
+        tonight's PRA line. Hover for the points, rebounds and assists.</li>
+    </ul>
 
-    <h2>Injury checks</h2>
-    <p>Lines are pulled early (best prices, boosts), so the board you bet from is the morning
-    one. Injury news keeps coming after that: under NBA rules, teams file a game-day report
-    around midday and must update a player's status as soon as a decision is made, so late
-    scratches land in the hour or two before tip-off. The site saves the morning board and then
-    re-checks ESPN rosters at 3 PM Arizona time and about an hour before each game tips. Each
-    check re-runs the model and shows a one-line summary at the top of Today (how many players
-    were ruled out or cleared since the morning, and how many projections moved); tap it for the
-    names. With a game picked, it counts only that game. Moved cells get a small
-    <span class="pos">▲</span>/<span class="neg">▼</span> with the change. If nothing changed,
-    the box says so. ESPN can lag the official report by a few minutes, so treat a quiet check
-    right before tip-off as "probably fine," not a guarantee.</p>
+    <h3>Early look</h3>
+    <p>The Early look tab shows the next game day's projections from that day's rosters and injury
+    reports, before any lines exist. The Today board takes over at 8 PM Arizona time the night
+    before.</p>
 
-    <h2>Edge coloring</h2>
-    <p>Each projection's color shows where it sits against the book line: red when it's below
-    the line, gold when it's about even (within 3%), green when it's above, getting stronger up to
-    25% off the line. It's a quick read on direction, for example how comfortable a lower alt line
-    looks. It is not a bet signal on its own: in the backtest, betting everything 6% or more off the
-    line lost about 6% of every dollar, because the book's line already knows things the model
-    doesn't.</p>
-    <p>The bet signal is the box. Under each projection is the line; hover or tap the projection for
-    the model's chance of the over or under. That chance isn't the raw model alone: in testing, the raw model was overconfident
-    (when it said 75%, the over hit about 57% of the time), so its view is blended with the chance
-    implied by the sportsbook's prices, using weights fitted on the backtest. A number gets a box
-    (green for over, red for under) when that blended chance beats the price's break-even by 2 or more
-    percentage points. Expect only a handful of boxes a night; that's on purpose.</p>
-    <p>One exception: when the projection is 1.5 times the line or more, the cell turns grey and says
-    "no call" instead of boxing an over, and the parlays skip that player and stat. A gap that big almost
-    always means the book knows about a role or minutes change the model can't see yet (on Oct 21
-    the model had Isaiah Collier at 28.6 PRA, built on last March's games as a starter, against an
-    11.5 line). In the archive (58,329 main-line overs), overs at 1.5x or more hit no more often than
-    the book expected and lost about 7% (PRA 14%), and those players played 20 minutes where the
-    model had projected 23.</p>
+    <h3>Injury checks</h3>
+    <p>Injury news keeps coming after the morning lines: teams file a game-day report around
+    midday and late scratches land in the hour or two before tip. The site re-checks ESPN rosters
+    through the afternoon and about an hour before each game, re-runs the model, and shows a
+    one-line summary at the top of Today (who was ruled out or cleared, how many projections moved;
+    tap it for names). Moved numbers get a small <span class="pos">▲</span>/<span class="neg">▼</span>.
+    ESPN can lag the official report by a few minutes, so a quiet check right before tip-off means
+    "probably fine," not a guarantee.</p>
 
+    <!-- ----------------------------------------------------------- threes -->
+    <h2 id="threes">3PM</h2>
+    <p>Threes made are projected in two parts, because the parts behave very differently:</p>
+    <ul>
+      <li><b>Attempts are steady.</b> A player's threes attempted per 36 minutes in half his games
+        predicts the other half almost perfectly (r = 0.97 last season). They come from their own
+        LightGBM model with the PRA model's inputs, plus how many threes the opponent allows and
+        whether he's coming back from an absence (first games back often have a minutes limit).</li>
+      <li><b>Make rate is mostly noise.</b> The same test on 3P% gives r = 0.2 to 0.3; it takes about
+        400 to 650 attempts before a player's 3P% is even half skill. So the make rate is his recent
+        3P% pulled toward the average for his kind of shooter, as if he had 300 extra attempts at that
+        average (the backtest's best choice).</li>
+      <li><b>Chances</b> of 1+, 2+, 3+... come from combining the two, with a small calibration fitted on
+        earlier seasons.</li>
+    </ul>
+    <p>The table shows the projection, then DraftKings' over price for the safest alt under the line
+    still priced -400 or longer, the line itself, and one and two threes above it. Colors compare our
+    chance with the book's: gold when they agree, green when we like it more, red when less, full color
+    at a 15-point gap. The L5 chips show threes made (hover for made/attempted).</p>
+    <p><b>Record:</b> the backtest matched KSplit's public 3PM numbers (average miss about 0.88 threes,
+    1.48 attempts). Live since the Dec 2 fix: average miss 1.02 threes with no bias, every rung within
+    2 to 3 points of how often it hit, and main-line chances as accurate as DraftKings' (error score
+    0.242 vs 0.241 on 1,258 lines). Matching the book isn't beating it, so the tab makes no picks yet;
+    the next step is blending in the market and testing the big gaps (right 56% of the time so far
+    on 148 lines with a 10+ point gap: worth watching, not proof).</p>
+
+    <!-- ----------------------------------------------------------- parlay -->
     <h2 id="parlay">Parlay of the Day</h2>
-    <p>One parlay per game day: 3 PRA overs at about +100 to +300 real DraftKings/FanDuel odds. It's
-    picked the night before, at about 9:45 PM Arizona time, once the books have posted the next day's
-    player lines (ESPN publishes DraftKings' lines and "N+" prices for free, usually by mid-evening),
-    using the night's projections. If no lines were up yet, or more games have posted since, an 11:30 PM
-    run picks again; games still without lines are listed as not in play.</p>
-    <p>How the legs are chosen (since Nov 2, 2026): the pool is the night's top projected players with
-    26+ projected minutes who aren't on the injury report, and since Nov 3 only stars: the book's PRA
-    line must be 30.5 or more (a 2-3 week trial; on this season's saved boards that version went 5 of
-    11, and last season's replay showed star PRA legs on 30.5+ lines doing slightly better than smaller
-    lines). A player qualifies when he's "green" on the
-    Today board, meaning our PRA projection is above the book's line, and not 1.5x the line or more (see
-    Edge coloring). Each leg is the book's line or an alt line below it (always below our projection),
-    priced no shorter than -300, since a -400 leg barely moves the payout. Of every 3-leg combination,
-    one leg per game, that lands at +100 to +300, the one with the most total green wins (green = how
-    far the projection is over the book's line, as a share of the line). Ties go to the combination
-    the book rates likeliest to hit. If no 3-leg combination fits, legs priced up to -350 are allowed;
-    if there's still nothing, the parlay drops to 2 legs (same rules, up to -350), and the page says so.
-    Only if even that fails is there no parlay that day. No game with a 12+ point spread.</p>
-    <p>Earlier versions: 3-4 overs at about +200 to +320, ranked by the model's chance minus the
-    book's (Oct 20 - Nov 2; points or PRA only from Oct 30), went 2-11 through Nov 1. Replayed on
-    this season's saved boards and prices (Oct 21 - Nov 1, using each day's last pre-tip board), the
-    green rule would have gone 3-8, about even in units, with legs hitting 21 of 33 where the books'
-    prices expected about 21. That is a small sample and no proof of an edge.</p>
-    <p>The track record starts Nov 4, 2026, the first day of today's rules; the earlier tries
-    (Oct 20 - Nov 2, 4 legs of points, rebounds or assists, 3-11 and about −4.8 units) are left off
-    so the record measures only this formula.</p>
-    <p>The track record shows the win-loss record and units: 1 unit on every graded parlay at its
-    posted combined odds (a win at +250 is +2.5 units, a loss is −1). If a leg is voided because the
-    player sat, the win is paid on the remaining legs' odds, as the books do.</p>
-    <p>The evening pick is a first look: the evening board can be missing players whose lines haven't
-    posted yet. Since Nov 4, 2026, it stays provisional, and every run re-picks it from the current board,
-    until the morning odds run (scheduled 6 AM; GitHub often starts it hours late, lately around 11 AM to
-    1 PM Arizona time). That run re-picks it from scratch with the full morning board and the same rules,
-    locks it, and the page lists any legs that changed from the evening version. If nothing fits in the morning, the evening legs are kept
-    unless a player is out or his line is gone. After the morning pick the legs don't change (you may
-    have bet them); later runs only re-check it, flag injuries, and update the "last checked" time,
-    which matches the Today board's update time. Any run that happens after the 8 PM board flip counts
-    as an evening pick, so the morning always gets its re-pick.
-    Each leg is graded the next morning against the box score (a player who didn't play is void, like a
-    sportsbook would do it). Opening week used earlier versions: a "most likely overs" rule on Oct 20,
-    and a morning pick Oct 21.</p>
+    <p>One parlay per game day: 3 PRA overs at about +100 to +300 real odds, for fun.</p>
+    <h3>The rules</h3>
+    <ul>
+      <li><b>Pool:</b> the night's top 60 players by projected PRA with 26+ projected minutes, not on
+        the injury report (day-to-day and questionable players are skipped), in games with a spread
+        under 12.</li>
+      <li><b>Stars only:</b> the book's PRA line must be 30.5 or more.</li>
+      <li><b>Green only:</b> our projection must be over the book's line (but under 1.5x it).</li>
+      <li><b>Each leg</b> is the book's line or an alt below it, always below our projection, priced
+        -300 or longer, one leg per game.</li>
+      <li><b>The pick:</b> of every combination that lands at +100 to +300, the one with the most total
+        green (how far each projection is over its line, as a share of the line). Ties go to the one
+        the book rates likeliest.</li>
+      <li><b>Fallbacks:</b> if nothing fits, legs up to -350 are allowed; then a 2-leg parlay; then no
+        parlay, and the page says exactly why (for example, only one star fits, or a green star was
+        left out for being day-to-day).</li>
+    </ul>
+    <h3>Timing</h3>
+    <p>A first pick is made the evening before (about 9:45 PM Arizona, retried at 11:30 PM) from
+    ESPN's free DraftKings lines. It stays provisional, refreshed by every run, until the morning odds
+    run re-picks it from the full morning board and locks it; the page lists any legs that changed.
+    After that the legs never change (you may have bet them); later runs only flag injuries. On a day
+    with no parlay, later runs keep looking until tip-off, since nothing has been bet; a status change
+    or line move can produce a "late pick".</p>
+    <h3>Grading and track record</h3>
+    <p>Legs are graded the next morning (a player who didn't play is void, as at a sportsbook). The
+    record counts 1 unit on every parlay at its posted odds: a win at +250 is +2.5 units, a loss −1,
+    and a voided leg pays on the remaining legs. The record starts Nov 4, 2026, when these rules
+    began. Through Dec 21 it was 13-24, +2.79 units, close to what the posted odds implied (about 11
+    wins); see the <a href="parlay.html">Parlay</a> tab for the current record.</p>
 
-    <h2 id="threes">3PM model</h2>
-    <p>The 3PM tab projects 3-pointers made in two parts, because they behave very differently. Attempts
-    are steady: last season a player's three-point attempts per 36 minutes in half of his games
-    predicted the other half almost perfectly (r = 0.97). Make rate is mostly noise: the same test on
-    3P% gave r = 0.2-0.3, and in 2023-26 it took about 400-650 attempts before a player's 3P% was even
-    half skill (an older 2014 study said about 750). So:</p>
-    <p><b>Attempts</b> come from a LightGBM model with the same inputs and training as the PRA model:
-    minutes and role, recent attempts per minute (short and long memory), teammates out, pace and the
-    game total, the spread, how many threes the opponent allows, and whether he's coming back from an
-    absence (days since he last played, games missed lately, games since returning and how long he was
-    out: first games back often come with a minutes limit). Defenses control how many threes
-    opponents take far more than how many they make, so the opponent's 3P% allowed isn't used.
-    <b>Make rate</b> is the player's recent 3P% (a 120-game half-life) pulled toward the average for
-    his kind of shooter (by how often he shoots threes), as if he had 300 extra attempts at that
-    average. The backtest picked 300: 150-500 were nearly as good, 800 and up clearly worse.
-    <b>Chances</b>: attempts vary around the projection a bit more than a coin-flip count would, each
-    attempt goes in at the make rate, and that gives the chance of 1+, 2+, 3+ threes. A small
-    calibration per rung, fitted on earlier seasons, trims the 1+ and 2+ chances, which ran 2-4
-    points high.</p>
-    <p>Backtest (walk-forward: each month projected with a model trained only on earlier games), every
-    player who played: 2025-26 average miss 0.88 threes made and 1.48 attempts; this season Oct 20 -
-    Nov 6, 0.89 and 1.52. For comparison, KSplit's public 3PM diagnostics for the same window report
-    0.86 and 1.48 on a similar number of player-games. The coming-back-from-absence inputs cut the
-    attempts error for players in their first three games back by 3-6% and their over-projection by
-    more than half (2025-26: +0.17 attempts to +0.07). Teammates out work as in the PRA model (see
-    The model): before the Nov 29 fix, live attempts ran 9% high (4.5 projected vs 4.1 taken) while
-    the make rate was right on (36.3% vs 36.3%). Day-to-day players are projected as if they play, because a prop on
-    a player who sits is voided; their status is shown, and every run saves the statuses so a later
-    test can decide how to treat them. The book's prices (DraftKings via ESPN, free)
-    are saved every run, last price before tip-off, so the model can be tested against the market and
-    blended with it after a few weeks. Until then the tab shows the gap between our chance and the
-    book's but makes no picks. The table shows each player's projected threes, then DraftKings' over
-    price for the safest alt under the line still priced -400 or longer, at the line, and one and
-    two threes above it. Colors work like the Today board: gold where
-    our chance and the book's agree, then green (we like it more) or red (less), full color at a
-    15-point gap; the projection takes the main line's color. Because 3PM lines
-    are small, the gap is in chance points, not projection versus line. Its track record (average miss, and each rung's predicted chance vs
-    how often it hit) is graded every morning. Like the Today board, an Early look shows the next
-    game day's projections (model only, made after tonight's board) until the books post lines that morning;
-    early-look projections aren't graded, only the game-day ones are.</p>
-    <p>Out of beta Dec 22, 2026, on its live record. Nov 8 - Dec 2 (24 nights): average miss 1.06 threes,
-    projections 0.14 threes high because attempts ran 9% high (the teammates-out problem). Dec 3 - 21
-    (18 nights, 2,000+ player-games) after the fix: average miss 1.02, bias −0.01 threes and −0.01
-    attempts, each rung within 2-3 points of how often it hit, and the main-line chances as accurate
-    as DraftKings' (error score 0.242 vs 0.241 on 1,258 lines). That's a solid projection; it still
-    makes no picks, because matching the book isn't beating it. Where our chance and the book's
-    differ by 10+ points we've been on the right side 56% of the time since the fix (148 lines),
-    worth watching but not yet proof.</p>
-
+    <!-- ------------------------------------------------------------ jokic -->
     <h2 id="jokic">Jokic TD tracker</h2>
-    <p>A separate tab for Nikola Jokic's triple-double prop. It leads with one call: bet the
-    triple-double Yes tonight, or don't. His chance starts from his long-run number (his
-    triple-double rate over his last 80 games, pulled halfway to 50%) and is updated with this
-    season's games, the long-run number counting as 20 games. The call is Yes only when that chance
-    beats the price's break-even by more than the estimate's own uncertainty (about 8 to 11
-    points), for example +200 (needs 33%) when he's at 45%. With no price that day, there's no call.</p>
-    <p>Why the change (Nov 29, 2026): the long-run number alone said 47 to 50% every night while he
-    went 4 for 17 this season (rebounds down to 10.8 a game), and the old rule, Yes whenever his
-    chance beat the break-even at all, made 14 Yes calls that went 2 for 14 (about −9 units).
-    Replayed on every game since 2024-25 (174 games), no version predicts a given night better than
-    a coin flip, including the PRA model's rebound and assist projections drawn together (about 10
-    points low) and recent-form blends that chase streaks. The season update scores the same as the
-    old number over all three seasons and follows a season like this one much better, so it's the
-    number shown. Since nothing knows more than a coin flip about a particular night, a Yes needs a
-    clear price gap; under the new rule this season would have had one Yes call instead of 14. The
-    test scripts are in the repo (scripts/td_backtest.py, scripts/td_backtest_season.py).</p>
+    <p>One call: bet Jokic's triple-double Yes tonight, or don't.</p>
+    <ul>
+      <li><b>His chance</b> starts from his long-run number (his triple-double rate over his last 80
+        games, pulled halfway to 50%) and is updated with this season's games, the long-run number
+        counting as 20 games.</li>
+      <li><b>The call</b> is Yes only when that chance beats the price's break-even by more than the
+        estimate's own uncertainty (about 8 to 11 points). For example, +200 needs 33%, so he'd need
+        to be at about 42% or more. No price that day means no call.</li>
+    </ul>
+    <p>Why so cautious: replayed on every game since 2024-25 (174 games), nothing we tried, including
+    the PRA model's rebound and assist projections and recent-form blends, predicted a given night
+    better than a coin flip. The number reflects his level, not tonight's matchup, so a Yes needs a
+    clear price gap. The old rule (Yes whenever the chance beat break-even at all) went 2 for 14 on
+    Yes calls this season; the new rule would have made one.</p>
 
+    <!-- ---------------------------------------------------------- results -->
     <h2 id="results">Results</h2>
-    <p>Every morning, last night's board is graded against the real box scores. Two things are
-    tracked. First, accuracy: how many points, rebounds, assists and PRA each projection missed
-    by on average. Second, the edge calls: every green or red cell (see Edge coloring) counts as a
-    call on the over or under. At standard -110 pricing a call needs
-    to win 52.4% of the time just to break even, so that's the bar the hit rate is judged
-    against. The board flips to the next day's slate at 8 PM Arizona time, but a night is only
-    graded once all its games are over.</p>
+    <p>Every morning, last night's board is graded against the box scores: the average miss for
+    points, rebounds, assists and PRA, and the record of the boxed edge calls. A call needs to win
+    52.4% at standard -110 prices just to break even, so that's the bar. Through Dec 21 the boxes went
+    12-7, too few to mean much. A night is graded only once all its games are over.</p>
 
-    <h2>Data and schedule</h2>
-    <p>Rosters, injury statuses, schedules and box scores come from ESPN. Sportsbook lines come first
-    from ESPN, which publishes DraftKings' player lines and "N+" prices for points, rebounds, assists
-    and PRA for free, usually by the evening before; every run pulls them. A free odds plan (about 16
-    credits a day once baseball is over; each stat costs 1 credit per game) only buys what ESPN doesn't
-    have on the 6 AM run: a game or stat it skipped, in this order: PRA lines, alt-line prices for the
-    games with the top projected players, then points, rebounds and assists lines. Unused credits carry
-    over. No sportsbook is preferred; the board shows whichever line the data came from. If a free
-    PropLine key is set up, main lines come from there too at no cost. The site updates at 6 AM Arizona
-    time (lines, last night's grading, the Parlay of the Day check), 3 PM, and about an hour before each
-    game tips (injury checks); it flips to the next day's slate at 8 PM, and picks the next day's Parlay
-    of the Day at 9:45 PM (and 11:30 PM if needed).</p>
-    <p>Known limits: early in a season the model leans on last season's games (including the
-    playoffs), so projections for stars can run low for the first few weeks, and players who
-    changed teams are projected in their old role until they've played a few games. Still ahead:
-    confirmed starting lineups, which would sharpen minutes projections more than anything else.</p>
+    <!-- ------------------------------------------------------------- data -->
+    <h2 id="data">Data and schedule</h2>
+    <ul>
+      <li><b>ESPN</b> supplies rosters, injury statuses, schedules, box scores, and DraftKings' player
+        lines and "N+" prices (free, usually posted the evening before).</li>
+      <li><b>A small paid odds plan</b> fills gaps on the morning run (games or stats ESPN skipped:
+        PRA first, then alt prices for the top players' games, then points, rebounds and assists).
+        No sportsbook is preferred; the board shows whichever line it has.</li>
+      <li><b>Runs</b> (Arizona time): 6 AM (lines, grading, the parlay lock; 8 AM backup), 3 PM,
+        injury checks through the afternoon and before each tip, 8 PM (the board flips to tomorrow),
+        and 9:45 PM / 11:30 PM (tomorrow's first parlay pick). GitHub often starts scheduled runs late,
+        sometimes by hours; the "updated" time on each page is the real one.</li>
+    </ul>
+
+    <!-- ----------------------------------------------------------- limits -->
+    <h2 id="limits">Known limits</h2>
+    <ul>
+      <li><b>New roles lag.</b> After a trade or lineup change, the model needs a few games to see the
+        new role; the books adjust the same day.</li>
+      <li><b>No confirmed lineups yet.</b> Starting lineups would sharpen minutes more than anything
+        else.</li>
+      <li><b>Early exits can't be predicted.</b> About 4% of games end 10+ minutes short (injury,
+        blowout), for the books too.</li>
+      <li><b>Points and PRA:</b> the books' lines are still a little more accurate. A blend with the
+        market for rebounds and assists is a possible next step.</li>
+    </ul>
+
+    <!-- ---------------------------------------------------------- changes -->
+    <h2 id="changes">Changes</h2>
+    <ul class="changes">
+      <li><b>Dec 22, 2026:</b> 3PM out of beta. Parlay track record starts Nov 4 (current rules).
+        No-parlay days keep looking until tip-off, with an exact reason shown.</li>
+      <li><b>Dec 2:</b> game buttons on Today and 3PM; one-line injury check. Teammates-out fix: the
+        model had learned "out" from box scores, which list benched players but almost never injured
+        ones, while live runs counted the whole injury report (56 minutes out per team vs 22 in
+        training). That pushed PRA 0.8 to 1.8 high and 3-point attempts 9% high; replaying Nov 8-25 the
+        way the site runs, the fix took PRA bias from +1.3 to −0.1 and cut the average miss about 3.5%.</li>
+      <li><b>Nov 29:</b> Jokic TD chance updated with this season's games; Yes calls need a margin.</li>
+      <li><b>Nov 8:</b> 3PM tab added; last-10 hit rate on the Today board.</li>
+      <li><b>Nov 2-4:</b> Parlay of the Day became 3 green PRA legs from stars with 30.5+ lines,
+        picked the evening before and locked in the morning. Earlier versions (Oct 20 - Nov 2, 3-4
+        legs of points, rebounds or assists ranked by the model's chance minus the book's) went 3-11.</li>
+      <li><b>Oct 21:</b> "no call" for projections 1.5x the line or more.</li>
+      <li><b>Oct 20:</b> opening night.</li>
+    </ul>
   </div>
 
   <footer class="site">

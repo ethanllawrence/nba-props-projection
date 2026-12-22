@@ -159,7 +159,7 @@ def candidates(con, date_s, proj, alts, spreads=None, not_before=None, main_line
            FROM probable_players pp JOIN players p ON p.player_id = pp.player_id
            JOIN games g ON g.game_id = pp.game_id WHERE pp.date = ?""", (date_s,)).fetchall()
     spreads = spreads or {}
-    pool = []
+    pool, held = [], []
     for r in rows:
         tip = _tip(r["tipoff_utc"])
         if not_before is not None and tip is not None and tip <= not_before:
@@ -171,6 +171,8 @@ def candidates(con, date_s, proj, alts, spreads=None, not_before=None, main_line
         if (pr and (r["status"] or "active") == "active" and pr.get("minutes", 0) >= MIN_MINUTES
                 and pr.get("has_history", True) and not pr.get("new_team")):
             pool.append((pr["pra"], r, pr))
+        elif pr and (r["status"] or "active") not in ("active", "out"):
+            held.append((r, pr))          # day-to-day / questionable: not used, but named in the note
     pool = sorted(pool, key=lambda x: -x[0])[:POOL_TOP]
     matched, _ = odds.match_lines([r["name"] for _, r, _ in pool], alts)
     main_matched = odds.match_lines([r["name"] for _, r, _ in pool], main_lines)[0] if main_lines else {}
@@ -204,8 +206,21 @@ def candidates(con, date_s, proj, alts, spreads=None, not_before=None, main_line
                 out.append({**who, "stat": stat, "line": line, "odds": int(price), "book": step.get("book"),
                             "model_prob": round(pm, 3), "book_prob": round(pb, 3), "gap": round(pm - pb, 3),
                             "proj": round(float(pr[stat]), 1), "book_line": ml, "green": round(green, 4)})
+    # stars left out only because of their injury status (Dec 22: Stephen Curry,
+    # day-to-day, was green over 33.5 when the pick was made), for the no-parlay note
+    HELD.clear()
+    if held and main_lines:
+        hm = odds.match_lines([r["name"] for r, _ in held], main_lines)[0]
+        for r, pr in held:
+            for stat in PARLAY_STATS:
+                ml = ((hm.get(r["name"]) or {}).get(stat) or {}).get("line")
+                if ml and ml >= MIN_BOOK_LINE and stat in pr and ml < pr[stat] < ml * FAR_RATIO:
+                    HELD.append({"player": r["name"], "status": r["status"], "stat": stat, "book_line": ml})
     # greenest first, then the book's own chance (safer legs first on ties)
     return sorted(out, key=lambda c: (-c["green"], -c["book_prob"]))
+
+
+HELD = []      # filled by candidates(): green stars skipped for their injury status
 
 
 SEARCH_TOP = 60          # greenest legs considered when combining

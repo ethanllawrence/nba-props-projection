@@ -106,6 +106,10 @@ function checkedNote(t) {
 
 /* Night pick (from the evening board) and its morning re-pick. */
 function nightNotes(t) {
+  if (t.late_pick) {
+    return `<div class="dim" style="margin-top:8px;font-size:12px;line-height:1.45">Late pick ${esc(atTime(t.picked_at))}:
+      nothing fit at the morning lock, then a status change or line move made this one fit (games not yet started only).</div>`;
+  }
   if (t.method !== "night") return "";
   const pickedAt = (t.night && t.night.picked_at) || t.first_picked_at || t.picked_at;
   const day = (iso) => iso ? new Date(iso).toLocaleString([], { weekday: "short", hour: "numeric", minute: "2-digit" }) : "";

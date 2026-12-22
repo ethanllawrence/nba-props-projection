@@ -346,3 +346,14 @@ tr.moved td:first-child { box-shadow: inset 3px 0 var(--gold); }
 .check-box.ck-fold[open] { padding-bottom: 10px; }
 .check-box.ck-fold > :not(summary) { margin-left: 12px; margin-right: 12px; }
 .check-box .ck-since { color: var(--dim); font-size: 11.5px; }
+/* Method page (Dec 22): summary box, contents line, small table */
+.prose .glance { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin: 4px 0 12px; }
+.prose .glance ul { margin: 6px 0 2px 18px; }
+.prose .toc { font-size: 13px; color: var(--dim); line-height: 1.8; }
+.prose .toc a, .prose a { color: var(--accent); text-decoration: none; }
+.prose h2[id] { scroll-margin-top: 12px; }
+.prose .mtbl { border-collapse: collapse; width: 100%; max-width: 460px; font-size: 13.5px; margin: 6px 0 10px; font-variant-numeric: tabular-nums; }
+.prose .mtbl th, .prose .mtbl td { padding: 5px 8px; border-bottom: 1px solid var(--line); text-align: left; }
+.prose .mtbl th { color: var(--dim); font-weight: 600; font-size: 12px; }
+.prose .mtbl .num { text-align: right; }
+.prose .changes li { font-size: 13.5px; }

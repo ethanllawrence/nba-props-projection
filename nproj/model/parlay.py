@@ -499,12 +499,47 @@ def _public(con, date_s, saved, l):
     return leg
 
 
+LAST_CANDS = []       # the last price_first() candidate legs, for the no-parlay note
+
+
 def price_first(con, date_s, saved, not_before=None):
     """-> (public legs, combined price, number of candidate legs)."""
     from . import early_parlay
     cands = _cands(con, date_s, saved, not_before)
+    LAST_CANDS[:] = cands
     legs, price = early_parlay.select(cands)
     return [_public(con, date_s, saved, l) for l in legs], price, len(cands)
+
+
+def no_parlay_reason(prefix, lines_posted=True):
+    """Why there's no parlay, in words (Dec 22, Robin: "ESPN hasn't posted
+    tomorrow's lines" stayed up all day after the lines had posted). Counts
+    players, not price options: two prices for one player aren't two legs."""
+    from . import early_parlay as ep
+    if not lines_posted:
+        return f"{prefix}: ESPN hasn't posted the player lines yet."
+    who = {}
+    for c in LAST_CANDS:
+        who.setdefault(c["player"], c)
+    rule = (f"a star with a {ep.MIN_BOOK_LINE:g}+ PRA line, projected over it, priced "
+            f"{ep.LEG_ODDS[0]} or longer")
+    if not who:
+        msg = f"{prefix}: no player fits ({rule})."
+    elif len(who) == 1:
+        (name, c), = who.items()
+        msg = (f"{prefix}: only {name} fits ({rule}), and a parlay needs at least 2 from "
+               "different games.")
+    elif len({c["game_id"] for c in who.values()}) == 1:
+        msg = (f"{prefix}: only {' and '.join(who)} fit, and they're in the same game "
+               "(one leg per game).")
+    else:
+        msg = (f"{prefix}: {len(who)} players fit ({', '.join(who)}), but no 2- or 3-leg mix, one "
+               f"per game, lands at +{ep.TARGET_LO} to +{ep.TARGET_HI}.")
+    held = [h for h in ep.HELD if h["player"] not in who]
+    if held:
+        names = ", ".join(f"{h['player']} ({h['status']})" for h in held)
+        msg += f" Left out for injury status: {names}."
+    return msg
 
 
 # ------------------------------------------------------------ night pick ----
@@ -542,11 +577,9 @@ def night_pick(con, date_s):
     base = {"date": date_s, "method": "night", "picked_at": now, "missing_games": missing,
             "candidates": n}
     if not legs:
+        n_games = con.execute("SELECT COUNT(*) FROM games WHERE date=?", (date_s,)).fetchone()[0]
         return {**base, "legs": [], "status": "none",
-                "note": (f"No parlay yet: {n} green PRA legs passed the price range, but no "
-                         f"2- or 3-leg combination (one per game) lands at +{early_parlay.TARGET_LO} to "
-                         f"+{early_parlay.TARGET_HI}." if n else
-                         "No parlay yet: ESPN hasn't posted tomorrow's player lines.")}
+                "note": no_parlay_reason("No parlay yet", lines_posted=len(missing) < n_games)}
     return {**base, "legs": legs, "combined_odds": price, "status": "pending"}
 
 
@@ -862,7 +895,8 @@ def update(con, date_s, allow_spend=False, repick=False, mode=None):
         elif pj.get("legs"):
             new, changes = morning_check(con, date_s, saved, pj)
         else:
-            new, changes = ({**pj, "legs": [], "combined_odds": None, "status": "none"}, [])
+            new, changes = ({**pj, "legs": [], "combined_odds": None, "status": "none",
+                             "note": no_parlay_reason("No parlay today")}, [])
         new["morning_checked"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         new["changes"] = changes
         if not new.get("legs"):
@@ -903,6 +937,24 @@ def update(con, date_s, allow_spend=False, repick=False, mode=None):
             log["repicked"] = {"legs": len(legs), "odds": price}
         else:
             log["repick"] = f"no new parlay ({n} candidate legs); the morning pick stays"
+    elif (locked and data.get("no_parlay_date") == date_s and has_slate and saved.get("lines")
+          and live.PROJ and not (_pick_for(data, date_s)[1] or {}).get("legs")):
+        # Dec 22: a "no parlay" day keeps looking until tip-off (nothing has been bet,
+        # so there's nothing to protect): a status change or a line move can make
+        # one fit later. Only games that haven't started.
+        from datetime import timedelta
+        now = datetime.now(timezone.utc)
+        legs, price, n = price_first(con, date_s, saved, now + timedelta(minutes=REPICK_LEAD_MIN))
+        log["candidates"] = n
+        if legs:
+            _put(data, {"date": date_s, "combined_odds": price, "status": "pending",
+                        "method": "price-first", "late_pick": True, "legs": legs,
+                        "picked_at": now.strftime("%Y-%m-%dT%H:%M:%SZ")})
+            data.pop("no_parlay_reason", None)
+            data.pop("no_parlay_date", None)
+            log["late_pick"] = {"legs": len(legs), "odds": price}
+        else:
+            data["no_parlay_reason"] = no_parlay_reason("No parlay today")
     elif locked:
         # picked this morning: legs never change after that (you may have bet
         # them). Later runs only flag changed legs (nproj/injury_check.py).
@@ -937,9 +989,7 @@ def update(con, date_s, allow_spend=False, repick=False, mode=None):
                 data["today"] = None
             data["no_parlay_date"] = date_s
             data["no_parlay_reason"] = (
-                f"No parlay today: {len(cands)} green PRA legs passed the price range, but no 2- or "
-                f"3-leg combination (one per game) lands at +{early_parlay.TARGET_LO} to "
-                f"+{early_parlay.TARGET_HI}." if method == "price-first" else
+                no_parlay_reason("No parlay today") if method == "price-first" else
                 "No parlay today: not enough overs cleared the conviction bar "
                 f"({len(cands)} main-line overs, {len(alt_options(pool, saved))} alt overs "
                 f"qualified) to reach +{TARGET_LO} without forcing it.")

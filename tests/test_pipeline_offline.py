@@ -962,7 +962,24 @@ def test_td_estimate():
     print("OK Jokic TD estimate")
 
 
+def test_no_parlay_reason():
+    """Dec 22: the no-parlay note says what actually happened."""
+    from nproj.model import early_parlay as ep, parlay as P
+    P.LAST_CANDS[:] = [{"player": "Anthony Davis", "game_id": "g1"}, {"player": "Anthony Davis", "game_id": "g1"}]
+    ep.HELD[:] = [{"player": "Stephen Curry", "status": "day-to-day", "stat": "pra", "book_line": 33.5}]
+    m = P.no_parlay_reason("No parlay today")
+    assert m.startswith("No parlay today: only Anthony Davis fits") and "Stephen Curry (day-to-day)" in m, m
+    P.LAST_CANDS[:] = [{"player": "A", "game_id": "g1"}, {"player": "B", "game_id": "g2"}]
+    ep.HELD[:] = []
+    assert "2 players fit (A, B)" in P.no_parlay_reason("No parlay today")
+    P.LAST_CANDS[:] = []
+    assert "no player fits" in P.no_parlay_reason("No parlay yet")
+    assert "hasn't posted" in P.no_parlay_reason("No parlay yet", lines_posted=False)
+    print("OK no-parlay reasons")
+
+
 if __name__ == "__main__":
+    test_no_parlay_reason()
     test_td_estimate()
     test_threes_model_and_export()
     test_parlay_mode_after_flip()
