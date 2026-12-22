@@ -4688,7 +4688,7 @@
   ],
   "early": {},
   "note": "3 PRA overs (2 if no 3-leg parlay fits) from the greenest stars on the board (book PRA line 30.5+, our projection furthest over it), one per game, at about +100 to +300 real odds. First picked the evening before, refreshed by each run, then re-picked from the full morning board and locked. Graded the next morning. It's for fun: expect the book's cut over time.",
-  "generated_at": "2026-12-22T19:49:42Z",
+  "generated_at": "2026-12-22T20:40:08Z",
   "early_history": [
     {
       "date": "2026-10-20",
@@ -4925,6 +4925,71 @@
     }
   ],
   "history_start": "2026-11-04",
-  "no_parlay_date": "2026-12-22",
-  "no_parlay_reason": "No parlay yet: ESPN hasn't posted tomorrow's player lines."
+  "today": {
+    "date": "2026-12-22",
+    "combined_odds": 152,
+    "status": "pending",
+    "method": "price-first",
+    "late_pick": true,
+    "legs": [
+      {
+        "player": "Yaxel Lendeborg",
+        "player_id": "5175737",
+        "game_id": "401910171",
+        "team": "GSW",
+        "opp": "DAL",
+        "home": true,
+        "time_et": "8:30 PM",
+        "stat": "pra",
+        "side": "over",
+        "line": 29.5,
+        "line_type": "alt",
+        "book_line": 30.5,
+        "proj": 31.5,
+        "prob": 0.54,
+        "book_prob": 0.614,
+        "gap": -0.074,
+        "odds": -179,
+        "book": "DraftKings",
+        "blowout_risk": "low",
+        "minutes_confidence": "high",
+        "green": 0.0323,
+        "tier": 2,
+        "reasoning": "Model projects 31.5 PRA, 3% over the book's 30.5 line; this leg is 29.5 at -179 (book 61%, model 54%). Projected for 32.8 minutes; GSW -3.5 spread.",
+        "check": {
+          "kind": "projection",
+          "proj_from": 28.9,
+          "proj_to": 31.5,
+          "against": false
+        }
+      },
+      {
+        "player": "Anthony Davis",
+        "player_id": "6583",
+        "game_id": "401910169",
+        "team": "WAS",
+        "opp": "TOR",
+        "home": true,
+        "time_et": "5:00 PM",
+        "stat": "pra",
+        "side": "over",
+        "line": 34.5,
+        "line_type": "alt",
+        "book_line": 36.5,
+        "proj": 36.7,
+        "prob": 0.547,
+        "book_prob": 0.592,
+        "gap": -0.045,
+        "odds": -162,
+        "book": "DraftKings",
+        "blowout_risk": "low",
+        "minutes_confidence": "high",
+        "green": 0.0059,
+        "tier": 2,
+        "reasoning": "Model projects 36.7 PRA, 1% over the book's 36.5 line; this leg is 34.5 at -162 (book 59%, model 55%). Projected for 34.3 minutes; WAS -1.5 spread."
+      }
+    ],
+    "picked_at": "2026-12-22T20:40:08Z",
+    "checked_at": "2026-12-22T20:40:08Z"
+  }
 }
