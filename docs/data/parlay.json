@@ -4756,11 +4756,149 @@
       "picked_at": "2026-12-22T20:40:08Z",
       "checked_at": "2026-12-23T01:54:35Z",
       "result": "loss"
+    },
+    {
+      "date": "2026-12-23",
+      "method": "night",
+      "picked_at": "2026-12-23T14:11:14Z",
+      "missing_games": [],
+      "candidates": 14,
+      "legs": [
+        {
+          "player": "Bam Adebayo",
+          "player_id": "4066261",
+          "game_id": "401910177",
+          "team": "MIA",
+          "opp": "CHI",
+          "home": true,
+          "time_et": "5:30 PM",
+          "stat": "pra",
+          "side": "over",
+          "line": 29.5,
+          "line_type": "alt",
+          "book_line": 33.5,
+          "proj": 34.7,
+          "prob": 0.66,
+          "book_prob": 0.659,
+          "gap": 0.001,
+          "odds": -221,
+          "book": "DraftKings",
+          "blowout_risk": "medium",
+          "minutes_confidence": "high",
+          "green": 0.0369,
+          "reasoning": "Model projects 34.7 PRA, 4% over the book's 33.5 line; this leg is 29.5 at -221 (book 66%, model 66%). Projected for 33.2 minutes; MIA -9.5 spread.",
+          "night_odds": -207,
+          "actual": 17,
+          "hit": false
+        },
+        {
+          "player": "Victor Wembanyama",
+          "player_id": "5104157",
+          "game_id": "401910176",
+          "team": "SAS",
+          "opp": "BKN",
+          "home": false,
+          "time_et": "5:30 PM",
+          "stat": "pra",
+          "side": "over",
+          "line": 39.5,
+          "line_type": "alt",
+          "book_line": 45.5,
+          "proj": 46.5,
+          "prob": 0.695,
+          "book_prob": 0.706,
+          "gap": -0.011,
+          "odds": -281,
+          "book": "DraftKings",
+          "blowout_risk": "medium",
+          "minutes_confidence": "high",
+          "green": 0.0229,
+          "reasoning": "Model projects 46.5 PRA, 2% over the book's 45.5 line; this leg is 39.5 at -281 (book 71%, model 70%). Projected for 33.3 minutes; SAS -11.5 spread.",
+          "actual": 41,
+          "hit": true
+        },
+        {
+          "player": "Austin Reaves",
+          "player_id": "4066457",
+          "game_id": "401910184",
+          "team": "LAL",
+          "opp": "DEN",
+          "home": true,
+          "time_et": "8:00 PM",
+          "stat": "pra",
+          "side": "over",
+          "line": 29.5,
+          "line_type": "alt",
+          "book_line": 33.5,
+          "proj": 33.9,
+          "prob": 0.629,
+          "book_prob": 0.678,
+          "gap": -0.049,
+          "odds": -243,
+          "book": "DraftKings",
+          "blowout_risk": "low",
+          "minutes_confidence": "high",
+          "green": 0.0106,
+          "reasoning": "Model projects 33.9 PRA, 1% over the book's 33.5 line; this leg is 29.5 at -243 (book 68%, model 63%). Projected for 35.9 minutes; LAL -3.5 spread.",
+          "night_odds": -237,
+          "actual": 25,
+          "hit": false
+        }
+      ],
+      "combined_odds": 178,
+      "status": "loss",
+      "first_picked_at": "2026-12-23T09:25:25Z",
+      "refreshed": 2,
+      "checked_at": "2026-12-24T02:08:57Z",
+      "morning_repick": true,
+      "night": {
+        "combined_odds": 244,
+        "picked_at": "2026-12-23T14:11:14Z",
+        "legs": [
+          {
+            "player": "Bam Adebayo",
+            "stat": "pra",
+            "line": 29.5,
+            "odds": -207
+          },
+          {
+            "player": "Austin Reaves",
+            "stat": "pra",
+            "line": 29.5,
+            "odds": -237
+          },
+          {
+            "player": "Jayson Tatum",
+            "stat": "pra",
+            "line": 39.5,
+            "odds": -159
+          }
+        ]
+      },
+      "morning_checked": "2026-12-23T19:30:51Z",
+      "changes": [
+        {
+          "out": {
+            "player": "Jayson Tatum",
+            "stat": "pra",
+            "line": 39.5,
+            "odds": -159
+          },
+          "why": "re-picked from the morning board",
+          "in": {
+            "player": "Victor Wembanyama",
+            "stat": "pra",
+            "line": 39.5,
+            "odds": -281
+          }
+        }
+      ],
+      "result": "loss"
     }
   ],
   "early": {},
   "note": "3 PRA overs (2 if no 3-leg parlay fits) from the greenest stars on the board (book PRA line 30.5+, our projection furthest over it), one per game, at about +100 to +300 real odds. First picked the evening before, refreshed by each run, then re-picked from the full morning board and locked. Graded the next morning. It's for fun: expect the book's cut over time.",
-  "generated_at": "2026-12-24T02:08:57Z",
+  "generated_at": "2026-12-24T09:38:29Z",
   "early_history": [
     {
       "date": "2026-10-20",
@@ -4997,135 +5135,5 @@
     }
   ],
   "history_start": "2026-11-04",
-  "today": {
-    "date": "2026-12-23",
-    "method": "night",
-    "picked_at": "2026-12-23T14:11:14Z",
-    "missing_games": [],
-    "candidates": 14,
-    "legs": [
-      {
-        "player": "Bam Adebayo",
-        "player_id": "4066261",
-        "game_id": "401910177",
-        "team": "MIA",
-        "opp": "CHI",
-        "home": true,
-        "time_et": "5:30 PM",
-        "stat": "pra",
-        "side": "over",
-        "line": 29.5,
-        "line_type": "alt",
-        "book_line": 33.5,
-        "proj": 34.7,
-        "prob": 0.66,
-        "book_prob": 0.659,
-        "gap": 0.001,
-        "odds": -221,
-        "book": "DraftKings",
-        "blowout_risk": "medium",
-        "minutes_confidence": "high",
-        "green": 0.0369,
-        "reasoning": "Model projects 34.7 PRA, 4% over the book's 33.5 line; this leg is 29.5 at -221 (book 66%, model 66%). Projected for 33.2 minutes; MIA -9.5 spread.",
-        "night_odds": -207
-      },
-      {
-        "player": "Victor Wembanyama",
-        "player_id": "5104157",
-        "game_id": "401910176",
-        "team": "SAS",
-        "opp": "BKN",
-        "home": false,
-        "time_et": "5:30 PM",
-        "stat": "pra",
-        "side": "over",
-        "line": 39.5,
-        "line_type": "alt",
-        "book_line": 45.5,
-        "proj": 46.5,
-        "prob": 0.695,
-        "book_prob": 0.706,
-        "gap": -0.011,
-        "odds": -281,
-        "book": "DraftKings",
-        "blowout_risk": "medium",
-        "minutes_confidence": "high",
-        "green": 0.0229,
-        "reasoning": "Model projects 46.5 PRA, 2% over the book's 45.5 line; this leg is 39.5 at -281 (book 71%, model 70%). Projected for 33.3 minutes; SAS -11.5 spread."
-      },
-      {
-        "player": "Austin Reaves",
-        "player_id": "4066457",
-        "game_id": "401910184",
-        "team": "LAL",
-        "opp": "DEN",
-        "home": true,
-        "time_et": "8:00 PM",
-        "stat": "pra",
-        "side": "over",
-        "line": 29.5,
-        "line_type": "alt",
-        "book_line": 33.5,
-        "proj": 33.9,
-        "prob": 0.629,
-        "book_prob": 0.678,
-        "gap": -0.049,
-        "odds": -243,
-        "book": "DraftKings",
-        "blowout_risk": "low",
-        "minutes_confidence": "high",
-        "green": 0.0106,
-        "reasoning": "Model projects 33.9 PRA, 1% over the book's 33.5 line; this leg is 29.5 at -243 (book 68%, model 63%). Projected for 35.9 minutes; LAL -3.5 spread.",
-        "night_odds": -237
-      }
-    ],
-    "combined_odds": 178,
-    "status": "pending",
-    "first_picked_at": "2026-12-23T09:25:25Z",
-    "refreshed": 2,
-    "checked_at": "2026-12-24T02:08:57Z",
-    "morning_repick": true,
-    "night": {
-      "combined_odds": 244,
-      "picked_at": "2026-12-23T14:11:14Z",
-      "legs": [
-        {
-          "player": "Bam Adebayo",
-          "stat": "pra",
-          "line": 29.5,
-          "odds": -207
-        },
-        {
-          "player": "Austin Reaves",
-          "stat": "pra",
-          "line": 29.5,
-          "odds": -237
-        },
-        {
-          "player": "Jayson Tatum",
-          "stat": "pra",
-          "line": 39.5,
-          "odds": -159
-        }
-      ]
-    },
-    "morning_checked": "2026-12-23T19:30:51Z",
-    "changes": [
-      {
-        "out": {
-          "player": "Jayson Tatum",
-          "stat": "pra",
-          "line": 39.5,
-          "odds": -159
-        },
-        "why": "re-picked from the morning board",
-        "in": {
-          "player": "Victor Wembanyama",
-          "stat": "pra",
-          "line": 39.5,
-          "odds": -281
-        }
-      }
-    ]
-  }
+  "today": null
 }
