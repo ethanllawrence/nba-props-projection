@@ -4898,7 +4898,7 @@
   ],
   "early": {},
   "note": "3 PRA overs (2 if no 3-leg parlay fits) from the greenest stars on the board (book PRA line 30.5+, our projection furthest over it), one per game, at about +100 to +300 real odds. First picked the evening before, refreshed by each run, then re-picked from the full morning board and locked. Graded the next morning. It's for fun: expect the book's cut over time.",
-  "generated_at": "2026-12-25T14:09:58Z",
+  "generated_at": "2026-12-25T19:13:05Z",
   "early_history": [
     {
       "date": "2026-10-20",
@@ -5143,6 +5143,32 @@
     "candidates": 12,
     "legs": [
       {
+        "player": "Bam Adebayo",
+        "player_id": "4066261",
+        "game_id": "401909098",
+        "team": "MIA",
+        "opp": "BOS",
+        "home": false,
+        "time_et": "12:30 PM",
+        "stat": "pra",
+        "side": "over",
+        "line": 29.5,
+        "line_type": "main",
+        "book_line": 29.5,
+        "proj": 31.3,
+        "prob": 0.533,
+        "book_prob": 0.497,
+        "gap": 0.036,
+        "odds": -108,
+        "book": "DraftKings",
+        "blowout_risk": "low",
+        "minutes_confidence": "high",
+        "green": 0.0615,
+        "tier": 2,
+        "reasoning": "Model projects 31.3 PRA, 6% over the book's 29.5 line; this leg is 29.5 at -108 (book 50%, model 53%). Projected for 33.7 minutes; MIA +6.5 spread.",
+        "night_odds": -135
+      },
+      {
         "player": "Jamal Murray",
         "player_id": "3936299",
         "game_id": "401909101",
@@ -5159,64 +5185,54 @@
         "prob": 0.72,
         "book_prob": 0.713,
         "gap": 0.007,
-        "odds": -293,
+        "odds": -292,
         "book": "DraftKings",
         "blowout_risk": "low",
         "minutes_confidence": "high",
         "green": 0.0605,
-        "reasoning": "Model projects 36.6 PRA, 6% over the book's 34.5 line; this leg is 29.5 at -293 (book 71%, model 72%). Projected for 35.0 minutes; DEN -4.5 spread."
-      },
-      {
-        "player": "Victor Wembanyama",
-        "player_id": "5104157",
-        "game_id": "401909097",
-        "team": "SAS",
-        "opp": "NYK",
-        "home": false,
-        "time_et": "10:00 AM",
-        "stat": "pra",
-        "side": "over",
-        "line": 39.5,
-        "line_type": "alt",
-        "book_line": 44.5,
-        "proj": 46.7,
-        "prob": 0.699,
-        "book_prob": 0.695,
-        "gap": 0.004,
-        "odds": -265,
-        "book": "DraftKings",
-        "blowout_risk": "low",
-        "minutes_confidence": "high",
-        "green": 0.0491,
-        "reasoning": "Model projects 46.7 PRA, 5% over the book's 44.5 line; this leg is 39.5 at -265 (book 70%, model 70%). Projected for 33.9 minutes; SAS -5.5 spread."
-      },
-      {
-        "player": "Bam Adebayo",
-        "player_id": "4066261",
-        "game_id": "401909098",
-        "team": "MIA",
-        "opp": "BOS",
-        "home": false,
-        "time_et": "12:30 PM",
-        "stat": "pra",
-        "side": "over",
-        "line": 29.5,
-        "line_type": "alt",
-        "book_line": 30.5,
-        "proj": 31.4,
-        "prob": 0.535,
-        "book_prob": 0.55,
-        "gap": -0.015,
-        "odds": -135,
-        "book": "DraftKings",
-        "blowout_risk": "low",
-        "minutes_confidence": "high",
-        "green": 0.0284,
-        "reasoning": "Model projects 31.4 PRA, 3% over the book's 30.5 line; this leg is 29.5 at -135 (book 55%, model 54%). Projected for 33.5 minutes; MIA +6.5 spread."
+        "tier": 2,
+        "reasoning": "Model projects 36.6 PRA, 6% over the book's 34.5 line; this leg is 29.5 at -292 (book 71%, model 72%). Projected for 35.1 minutes; DEN -4.5 spread.",
+        "night_odds": -293
       }
     ],
-    "combined_odds": 222,
+    "combined_odds": 159,
     "status": "pending",
-    "checked_at": "2026-12-25T14:09:58Z"
+    "checked_at": "2026-12-25T19:13:05Z",
+    "night": {
+      "combined_odds": 222,
+      "picked_at": "2026-12-25T09:42:45Z",
+      "legs": [
+        {
+          "player": "Jamal Murray",
+          "stat": "pra",
+          "line": 29.5,
+          "odds": -293
+        },
+        {
+          "player": "Victor Wembanyama",
+          "stat": "pra",
+          "line": 39.5,
+          "odds": -265
+        },
+        {
+          "player": "Bam Adebayo",
+          "stat": "pra",
+          "line": 29.5,
+          "odds": -135
+        }
+      ]
+    },
+    "morning_checked": "2026-12-25T19:13:05Z",
+    "changes": [
+      {
+        "out": {
+          "player": "Victor Wembanyama",
+          "stat": "pra",
+          "line": 39.5,
+          "odds": -265
+        },
+        "why": "Victor Wembanyama over 39.5 is no longer offered"
+      }
+    ]
   }
 }
