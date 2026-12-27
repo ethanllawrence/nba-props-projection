@@ -5003,7 +5003,7 @@
   ],
   "early": {},
   "note": "3 PRA overs (2 if no 3-leg parlay fits) from the greenest stars on the board (book PRA line 30.5+, our projection furthest over it), one per game, at about +100 to +300 real odds. First picked the evening before, refreshed by each run, then re-picked from the full morning board and locked. Graded the next morning. It's for fun: expect the book's cut over time.",
-  "generated_at": "2026-12-27T13:47:38Z",
+  "generated_at": "2026-12-27T18:23:24Z",
   "early_history": [
     {
       "date": "2026-10-20",
@@ -5248,30 +5248,6 @@
     "candidates": 11,
     "legs": [
       {
-        "player": "LeBron James",
-        "player_id": "1966",
-        "game_id": "401910205",
-        "team": "PHI",
-        "opp": "LAC",
-        "home": false,
-        "time_et": "7:00 PM",
-        "stat": "pra",
-        "side": "over",
-        "line": 29.5,
-        "line_type": "alt",
-        "book_line": 30.5,
-        "proj": 33.0,
-        "prob": 0.599,
-        "book_prob": 0.57,
-        "gap": 0.03,
-        "odds": -147,
-        "book": "DraftKings",
-        "blowout_risk": "medium",
-        "minutes_confidence": "high",
-        "green": 0.0829,
-        "reasoning": "Model projects 33.0 PRA, 8% over the book's 30.5 line; this leg is 29.5 at -147 (book 57%, model 60%). Projected for 33.9 minutes; PHI -8.5 spread."
-      },
-      {
         "player": "Jalen Brunson",
         "player_id": "3934672",
         "game_id": "401910198",
@@ -5284,16 +5260,42 @@
         "line": 29.5,
         "line_type": "alt",
         "book_line": 33.5,
-        "proj": 35.0,
-        "prob": 0.67,
+        "proj": 35.2,
+        "prob": 0.675,
         "book_prob": 0.686,
-        "gap": -0.016,
+        "gap": -0.011,
         "odds": -253,
         "book": "DraftKings",
         "blowout_risk": "medium",
         "minutes_confidence": "high",
-        "green": 0.0451,
-        "reasoning": "Model projects 35.0 PRA, 5% over the book's 33.5 line; this leg is 29.5 at -253 (book 69%, model 67%). Projected for 35.9 minutes; NYK -11.5 spread."
+        "green": 0.0499,
+        "reasoning": "Model projects 35.2 PRA, 5% over the book's 33.5 line; this leg is 29.5 at -253 (book 69%, model 68%). Projected for 35.9 minutes; NYK -10.5 spread.",
+        "night_odds": -253
+      },
+      {
+        "player": "LeBron James",
+        "player_id": "1966",
+        "game_id": "401910205",
+        "team": "PHI",
+        "opp": "LAC",
+        "home": false,
+        "time_et": "7:00 PM",
+        "stat": "pra",
+        "side": "over",
+        "line": 29.5,
+        "line_type": "alt",
+        "book_line": 31.5,
+        "proj": 33.0,
+        "prob": 0.599,
+        "book_prob": 0.586,
+        "gap": 0.013,
+        "odds": -158,
+        "book": "DraftKings",
+        "blowout_risk": "medium",
+        "minutes_confidence": "high",
+        "green": 0.0485,
+        "reasoning": "Model projects 33.0 PRA, 5% over the book's 31.5 line; this leg is 29.5 at -158 (book 59%, model 60%). Projected for 33.7 minutes; PHI -9.5 spread.",
+        "night_odds": -147
       },
       {
         "player": "Keyonte George",
@@ -5307,23 +5309,51 @@
         "side": "over",
         "line": 29.5,
         "line_type": "alt",
-        "book_line": 32.5,
+        "book_line": 31.5,
         "proj": 32.8,
-        "prob": 0.589,
-        "book_prob": 0.624,
-        "gap": -0.034,
-        "odds": -187,
+        "prob": 0.591,
+        "book_prob": 0.603,
+        "gap": -0.012,
+        "odds": -170,
         "book": "DraftKings",
         "blowout_risk": "low",
         "minutes_confidence": "high",
-        "green": 0.0082,
-        "reasoning": "Model projects 32.8 PRA, 1% over the book's 32.5 line; this leg is 29.5 at -187 (book 62%, model 59%). Projected for 33.8 minutes; UTA -2.5 spread."
+        "green": 0.0414,
+        "reasoning": "Model projects 32.8 PRA, 4% over the book's 31.5 line; this leg is 29.5 at -170 (book 60%, model 59%). Projected for 33.8 minutes; UTA -2.5 spread.",
+        "night_odds": -187
       }
     ],
-    "combined_odds": 260,
+    "combined_odds": 262,
     "status": "pending",
     "first_picked_at": "2026-12-27T11:31:13Z",
     "refreshed": 1,
-    "checked_at": "2026-12-27T13:47:38Z"
+    "checked_at": "2026-12-27T18:23:24Z",
+    "morning_repick": true,
+    "night": {
+      "combined_odds": 260,
+      "picked_at": "2026-12-27T13:47:38Z",
+      "legs": [
+        {
+          "player": "LeBron James",
+          "stat": "pra",
+          "line": 29.5,
+          "odds": -147
+        },
+        {
+          "player": "Jalen Brunson",
+          "stat": "pra",
+          "line": 29.5,
+          "odds": -253
+        },
+        {
+          "player": "Keyonte George",
+          "stat": "pra",
+          "line": 29.5,
+          "odds": -187
+        }
+      ]
+    },
+    "morning_checked": "2026-12-27T18:23:24Z",
+    "changes": []
   }
 }
