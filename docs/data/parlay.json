@@ -5132,7 +5132,7 @@
   ],
   "early": {},
   "note": "3 PRA overs (2 if no 3-leg parlay fits) from the greenest stars on the board (book PRA line 30.5+, our projection furthest over it), one per game, at about +100 to +300 real odds. First picked the evening before, refreshed by each run, then re-picked from the full morning board and locked. Graded the next morning. It's for fun: expect the book's cut over time.",
-  "generated_at": "2026-12-28T10:39:06Z",
+  "generated_at": "2026-12-28T13:45:37Z",
   "early_history": [
     {
       "date": "2026-10-20",
@@ -5372,9 +5372,9 @@
   "today": {
     "date": "2026-12-28",
     "method": "night",
-    "picked_at": "2026-12-28T10:39:06Z",
+    "picked_at": "2026-12-28T13:45:37Z",
     "missing_games": [],
-    "candidates": 6,
+    "candidates": 4,
     "legs": [
       {
         "player": "Jamal Murray",
@@ -5390,45 +5390,47 @@
         "line_type": "alt",
         "book_line": 36.5,
         "proj": 37.0,
-        "prob": 0.556,
-        "book_prob": 0.579,
-        "gap": -0.022,
-        "odds": -153,
+        "prob": 0.557,
+        "book_prob": 0.596,
+        "gap": -0.039,
+        "odds": -165,
         "book": "DraftKings",
         "blowout_risk": "low",
         "minutes_confidence": "high",
-        "green": 0.0138,
+        "green": 0.0144,
         "tier": 2,
-        "reasoning": "Model projects 37.0 PRA, 1% over the book's 36.5 line; this leg is 34.5 at -153 (book 58%, model 56%). Projected for 35.4 minutes; DEN -5.5 spread."
+        "reasoning": "Model projects 37.0 PRA, 1% over the book's 36.5 line; this leg is 34.5 at -165 (book 60%, model 56%). Projected for 35.4 minutes; DEN -5.5 spread."
       },
       {
-        "player": "Jayson Tatum",
-        "player_id": "4065648",
+        "player": "Donovan Mitchell",
+        "player_id": "3908809",
         "game_id": "401910208",
-        "team": "BOS",
-        "opp": "CLE",
-        "home": true,
+        "team": "CLE",
+        "opp": "BOS",
+        "home": false,
         "time_et": "6:00 PM",
         "stat": "pra",
         "side": "over",
-        "line": 39.5,
+        "line": 29.5,
         "line_type": "alt",
-        "book_line": 41.5,
-        "proj": 42.0,
-        "prob": 0.553,
-        "book_prob": 0.605,
-        "gap": -0.052,
-        "odds": -172,
+        "book_line": 32.5,
+        "proj": 32.7,
+        "prob": 0.587,
+        "book_prob": 0.613,
+        "gap": -0.025,
+        "odds": -178,
         "book": "DraftKings",
         "blowout_risk": "medium",
         "minutes_confidence": "high",
-        "green": 0.0115,
+        "green": 0.0068,
         "tier": 2,
-        "reasoning": "Model projects 42.0 PRA, 1% over the book's 41.5 line; this leg is 39.5 at -172 (book 60%, model 55%). Projected for 35.2 minutes; BOS -10.5 spread."
+        "reasoning": "Model projects 32.7 PRA, 1% over the book's 32.5 line; this leg is 29.5 at -178 (book 61%, model 59%). Projected for 34.8 minutes; CLE +10.5 spread."
       }
     ],
-    "combined_odds": 161,
+    "combined_odds": 151,
     "status": "pending",
-    "checked_at": "2026-12-28T10:39:06Z"
+    "first_picked_at": "2026-12-28T10:39:06Z",
+    "refreshed": 1,
+    "checked_at": "2026-12-28T13:45:37Z"
   }
 }
