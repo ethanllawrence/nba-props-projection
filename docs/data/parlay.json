@@ -5270,7 +5270,7 @@
   ],
   "early": {},
   "note": "3 PRA overs (2 if no 3-leg parlay fits) from the greenest stars on the board (book PRA line 30.5+, our projection furthest over it), one per game, at about +100 to +300 real odds. First picked the evening before, refreshed by each run, then re-picked from the full morning board and locked. Graded the next morning. It's for fun: expect the book's cut over time.",
-  "generated_at": "2026-12-30T14:37:32Z",
+  "generated_at": "2026-12-30T20:03:52Z",
   "early_history": [
     {
       "date": "2026-10-20",
@@ -5512,7 +5512,7 @@
     "method": "night",
     "picked_at": "2026-12-30T14:37:32Z",
     "missing_games": [],
-    "candidates": 4,
+    "candidates": 8,
     "legs": [
       {
         "player": "Alperen Sengun",
@@ -5529,44 +5529,82 @@
         "book_line": 38.5,
         "proj": 39.2,
         "prob": 0.634,
-        "book_prob": 0.657,
-        "gap": -0.023,
-        "odds": -219,
+        "book_prob": 0.645,
+        "gap": -0.012,
+        "odds": -207,
         "book": "DraftKings",
         "blowout_risk": "medium",
         "minutes_confidence": "high",
         "green": 0.0186,
         "tier": 2,
-        "reasoning": "Model projects 39.2 PRA, 2% over the book's 38.5 line; this leg is 34.5 at -219 (book 66%, model 63%). Projected for 34.4 minutes; HOU -7.5 spread."
+        "reasoning": "Model projects 39.2 PRA, 2% over the book's 38.5 line; this leg is 34.5 at -207 (book 64%, model 63%). Projected for 34.3 minutes; HOU -8.5 spread.",
+        "night_odds": -219
       },
       {
-        "player": "Keyonte George",
-        "player_id": "4433627",
+        "player": "Karl-Anthony Towns",
+        "player_id": "3136195",
         "game_id": "401910224",
-        "team": "UTA",
-        "opp": "NYK",
-        "home": true,
+        "team": "NYK",
+        "opp": "UTA",
+        "home": false,
         "time_et": "7:00 PM",
         "stat": "pra",
         "side": "over",
-        "line": 29.5,
+        "line": 34.5,
         "line_type": "alt",
-        "book_line": 31.5,
-        "proj": 31.8,
-        "prob": 0.552,
-        "book_prob": 0.59,
-        "gap": -0.039,
-        "odds": -161,
+        "book_line": 37.5,
+        "proj": 37.9,
+        "prob": 0.587,
+        "book_prob": 0.63,
+        "gap": -0.043,
+        "odds": -193,
         "book": "DraftKings",
         "blowout_risk": "low",
         "minutes_confidence": "high",
-        "green": 0.0089,
+        "green": 0.0095,
         "tier": 2,
-        "reasoning": "Model projects 31.8 PRA, 1% over the book's 31.5 line; this leg is 29.5 at -161 (book 59%, model 55%). Projected for 34.1 minutes; UTA +4.5 spread."
+        "reasoning": "Model projects 37.9 PRA, 1% over the book's 37.5 line; this leg is 34.5 at -193 (book 63%, model 59%). Projected for 34.4 minutes; NYK -5.5 spread."
       }
     ],
-    "combined_odds": 136,
+    "combined_odds": 125,
     "status": "pending",
-    "checked_at": "2026-12-30T14:37:32Z"
+    "checked_at": "2026-12-30T20:03:52Z",
+    "morning_repick": true,
+    "night": {
+      "combined_odds": 136,
+      "picked_at": "2026-12-30T14:37:32Z",
+      "legs": [
+        {
+          "player": "Alperen Sengun",
+          "stat": "pra",
+          "line": 34.5,
+          "odds": -219
+        },
+        {
+          "player": "Keyonte George",
+          "stat": "pra",
+          "line": 29.5,
+          "odds": -161
+        }
+      ]
+    },
+    "morning_checked": "2026-12-30T20:03:52Z",
+    "changes": [
+      {
+        "out": {
+          "player": "Keyonte George",
+          "stat": "pra",
+          "line": 29.5,
+          "odds": -161
+        },
+        "why": "re-picked from the morning board",
+        "in": {
+          "player": "Karl-Anthony Towns",
+          "stat": "pra",
+          "line": 34.5,
+          "odds": -193
+        }
+      }
+    ]
   }
 }
