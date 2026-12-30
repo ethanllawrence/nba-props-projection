@@ -5128,11 +5128,149 @@
       "morning_checked": "2026-12-27T18:23:24Z",
       "changes": [],
       "result": "win"
+    },
+    {
+      "date": "2026-12-29",
+      "method": "night",
+      "picked_at": "2026-12-29T15:19:02Z",
+      "missing_games": [],
+      "candidates": 10,
+      "legs": [
+        {
+          "player": "Julius Randle",
+          "player_id": "3064514",
+          "game_id": "401910217",
+          "team": "BKN",
+          "opp": "POR",
+          "home": false,
+          "time_et": "8:00 PM",
+          "stat": "pra",
+          "side": "over",
+          "line": 29.5,
+          "line_type": "alt",
+          "book_line": 31.5,
+          "proj": 32.9,
+          "prob": 0.595,
+          "book_prob": 0.589,
+          "gap": 0.006,
+          "odds": -160,
+          "book": "DraftKings",
+          "blowout_risk": "medium",
+          "minutes_confidence": "high",
+          "green": 0.0453,
+          "reasoning": "Model projects 32.9 PRA, 5% over the book's 31.5 line; this leg is 29.5 at -160 (book 59%, model 60%). Projected for 33.5 minutes; BKN +9.5 spread.",
+          "night_odds": -164,
+          "actual": 36,
+          "hit": true
+        },
+        {
+          "player": "Bam Adebayo",
+          "player_id": "4066261",
+          "game_id": "401910214",
+          "team": "MIA",
+          "opp": "DAL",
+          "home": false,
+          "time_et": "6:00 PM",
+          "stat": "pra",
+          "side": "over",
+          "line": 29.5,
+          "line_type": "alt",
+          "book_line": 30.5,
+          "proj": 31.7,
+          "prob": 0.546,
+          "book_prob": 0.56,
+          "gap": -0.013,
+          "odds": -141,
+          "book": "DraftKings",
+          "blowout_risk": "low",
+          "minutes_confidence": "high",
+          "green": 0.0378,
+          "reasoning": "Model projects 31.7 PRA, 4% over the book's 30.5 line; this leg is 29.5 at -141 (book 56%, model 55%). Projected for 32.7 minutes; MIA -1.5 spread.",
+          "night_odds": -133,
+          "actual": 26,
+          "hit": false
+        },
+        {
+          "player": "Austin Reaves",
+          "player_id": "4066457",
+          "game_id": "401910219",
+          "team": "LAL",
+          "opp": "HOU",
+          "home": true,
+          "time_et": "8:30 PM",
+          "stat": "pra",
+          "side": "over",
+          "line": 29.5,
+          "line_type": "alt",
+          "book_line": 34.5,
+          "proj": 35.3,
+          "prob": 0.679,
+          "book_prob": 0.7,
+          "gap": -0.021,
+          "odds": -272,
+          "book": "DraftKings",
+          "blowout_risk": "low",
+          "minutes_confidence": "high",
+          "green": 0.0229,
+          "reasoning": "Model projects 35.3 PRA, 2% over the book's 34.5 line; this leg is 29.5 at -272 (book 70%, model 68%). Projected for 36.0 minutes; LAL +1.5 spread.",
+          "actual": 28,
+          "hit": false
+        }
+      ],
+      "combined_odds": 280,
+      "status": "loss",
+      "first_picked_at": "2026-12-29T10:17:17Z",
+      "refreshed": 2,
+      "checked_at": "2026-12-30T02:23:59Z",
+      "morning_repick": true,
+      "night": {
+        "combined_odds": 284,
+        "picked_at": "2026-12-29T15:19:02Z",
+        "legs": [
+          {
+            "player": "Bam Adebayo",
+            "stat": "pra",
+            "line": 29.5,
+            "odds": -133
+          },
+          {
+            "player": "Julius Randle",
+            "stat": "pra",
+            "line": 29.5,
+            "odds": -164
+          },
+          {
+            "player": "Darius Acuff Jr.",
+            "stat": "pra",
+            "line": 29.5,
+            "odds": -277
+          }
+        ]
+      },
+      "morning_checked": "2026-12-29T20:39:17Z",
+      "changes": [
+        {
+          "out": {
+            "player": "Darius Acuff Jr.",
+            "stat": "pra",
+            "line": 29.5,
+            "odds": -277
+          },
+          "why": "re-picked from the morning board",
+          "in": {
+            "player": "Austin Reaves",
+            "stat": "pra",
+            "line": 29.5,
+            "odds": -272
+          }
+        }
+      ],
+      "result": "loss"
     }
   ],
   "early": {},
   "note": "3 PRA overs (2 if no 3-leg parlay fits) from the greenest stars on the board (book PRA line 30.5+, our projection furthest over it), one per game, at about +100 to +300 real odds. First picked the evening before, refreshed by each run, then re-picked from the full morning board and locked. Graded the next morning. It's for fun: expect the book's cut over time.",
-  "generated_at": "2026-12-30T02:23:59Z",
+  "generated_at": "2026-12-30T10:08:36Z",
   "early_history": [
     {
       "date": "2026-10-20",
@@ -5370,134 +5508,13 @@
   ],
   "history_start": "2026-11-04",
   "today": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "method": "night",
-    "picked_at": "2026-12-29T15:19:02Z",
+    "picked_at": "2026-12-30T10:08:36Z",
     "missing_games": [],
-    "candidates": 10,
-    "legs": [
-      {
-        "player": "Julius Randle",
-        "player_id": "3064514",
-        "game_id": "401910217",
-        "team": "BKN",
-        "opp": "POR",
-        "home": false,
-        "time_et": "8:00 PM",
-        "stat": "pra",
-        "side": "over",
-        "line": 29.5,
-        "line_type": "alt",
-        "book_line": 31.5,
-        "proj": 32.9,
-        "prob": 0.595,
-        "book_prob": 0.589,
-        "gap": 0.006,
-        "odds": -160,
-        "book": "DraftKings",
-        "blowout_risk": "medium",
-        "minutes_confidence": "high",
-        "green": 0.0453,
-        "reasoning": "Model projects 32.9 PRA, 5% over the book's 31.5 line; this leg is 29.5 at -160 (book 59%, model 60%). Projected for 33.5 minutes; BKN +9.5 spread.",
-        "night_odds": -164
-      },
-      {
-        "player": "Bam Adebayo",
-        "player_id": "4066261",
-        "game_id": "401910214",
-        "team": "MIA",
-        "opp": "DAL",
-        "home": false,
-        "time_et": "6:00 PM",
-        "stat": "pra",
-        "side": "over",
-        "line": 29.5,
-        "line_type": "alt",
-        "book_line": 30.5,
-        "proj": 31.7,
-        "prob": 0.546,
-        "book_prob": 0.56,
-        "gap": -0.013,
-        "odds": -141,
-        "book": "DraftKings",
-        "blowout_risk": "low",
-        "minutes_confidence": "high",
-        "green": 0.0378,
-        "reasoning": "Model projects 31.7 PRA, 4% over the book's 30.5 line; this leg is 29.5 at -141 (book 56%, model 55%). Projected for 32.7 minutes; MIA -1.5 spread.",
-        "night_odds": -133
-      },
-      {
-        "player": "Austin Reaves",
-        "player_id": "4066457",
-        "game_id": "401910219",
-        "team": "LAL",
-        "opp": "HOU",
-        "home": true,
-        "time_et": "8:30 PM",
-        "stat": "pra",
-        "side": "over",
-        "line": 29.5,
-        "line_type": "alt",
-        "book_line": 34.5,
-        "proj": 35.3,
-        "prob": 0.679,
-        "book_prob": 0.7,
-        "gap": -0.021,
-        "odds": -272,
-        "book": "DraftKings",
-        "blowout_risk": "low",
-        "minutes_confidence": "high",
-        "green": 0.0229,
-        "reasoning": "Model projects 35.3 PRA, 2% over the book's 34.5 line; this leg is 29.5 at -272 (book 70%, model 68%). Projected for 36.0 minutes; LAL +1.5 spread."
-      }
-    ],
-    "combined_odds": 280,
-    "status": "pending",
-    "first_picked_at": "2026-12-29T10:17:17Z",
-    "refreshed": 2,
-    "checked_at": "2026-12-30T02:23:59Z",
-    "morning_repick": true,
-    "night": {
-      "combined_odds": 284,
-      "picked_at": "2026-12-29T15:19:02Z",
-      "legs": [
-        {
-          "player": "Bam Adebayo",
-          "stat": "pra",
-          "line": 29.5,
-          "odds": -133
-        },
-        {
-          "player": "Julius Randle",
-          "stat": "pra",
-          "line": 29.5,
-          "odds": -164
-        },
-        {
-          "player": "Darius Acuff Jr.",
-          "stat": "pra",
-          "line": 29.5,
-          "odds": -277
-        }
-      ]
-    },
-    "morning_checked": "2026-12-29T20:39:17Z",
-    "changes": [
-      {
-        "out": {
-          "player": "Darius Acuff Jr.",
-          "stat": "pra",
-          "line": 29.5,
-          "odds": -277
-        },
-        "why": "re-picked from the morning board",
-        "in": {
-          "player": "Austin Reaves",
-          "stat": "pra",
-          "line": 29.5,
-          "odds": -272
-        }
-      }
-    ]
+    "candidates": 2,
+    "legs": [],
+    "status": "none",
+    "note": "No parlay yet: only Keyonte George fits (a star with a 30.5+ PRA line, projected over it, priced -350 or longer), and a parlay needs at least 2 from different games."
   }
 }
