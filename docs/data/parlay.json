@@ -5270,7 +5270,7 @@
   ],
   "early": {},
   "note": "3 PRA overs (2 if no 3-leg parlay fits) from the greenest stars on the board (book PRA line 30.5+, our projection furthest over it), one per game, at about +100 to +300 real odds. First picked the evening before, refreshed by each run, then re-picked from the full morning board and locked. Graded the next morning. It's for fun: expect the book's cut over time.",
-  "generated_at": "2026-12-30T12:22:31Z",
+  "generated_at": "2026-12-30T14:37:32Z",
   "early_history": [
     {
       "date": "2026-10-20",
@@ -5510,11 +5510,63 @@
   "today": {
     "date": "2026-12-30",
     "method": "night",
-    "picked_at": "2026-12-30T12:22:31Z",
+    "picked_at": "2026-12-30T14:37:32Z",
     "missing_games": [],
-    "candidates": 2,
-    "legs": [],
-    "status": "none",
-    "note": "No parlay yet: only Keyonte George fits (a star with a 30.5+ PRA line, projected over it, priced -350 or longer), and a parlay needs at least 2 from different games."
+    "candidates": 4,
+    "legs": [
+      {
+        "player": "Alperen Sengun",
+        "player_id": "4871144",
+        "game_id": "401910225",
+        "team": "HOU",
+        "opp": "GSW",
+        "home": false,
+        "time_et": "8:00 PM",
+        "stat": "pra",
+        "side": "over",
+        "line": 34.5,
+        "line_type": "alt",
+        "book_line": 38.5,
+        "proj": 39.2,
+        "prob": 0.634,
+        "book_prob": 0.657,
+        "gap": -0.023,
+        "odds": -219,
+        "book": "DraftKings",
+        "blowout_risk": "medium",
+        "minutes_confidence": "high",
+        "green": 0.0186,
+        "tier": 2,
+        "reasoning": "Model projects 39.2 PRA, 2% over the book's 38.5 line; this leg is 34.5 at -219 (book 66%, model 63%). Projected for 34.4 minutes; HOU -7.5 spread."
+      },
+      {
+        "player": "Keyonte George",
+        "player_id": "4433627",
+        "game_id": "401910224",
+        "team": "UTA",
+        "opp": "NYK",
+        "home": true,
+        "time_et": "7:00 PM",
+        "stat": "pra",
+        "side": "over",
+        "line": 29.5,
+        "line_type": "alt",
+        "book_line": 31.5,
+        "proj": 31.8,
+        "prob": 0.552,
+        "book_prob": 0.59,
+        "gap": -0.039,
+        "odds": -161,
+        "book": "DraftKings",
+        "blowout_risk": "low",
+        "minutes_confidence": "high",
+        "green": 0.0089,
+        "tier": 2,
+        "reasoning": "Model projects 31.8 PRA, 1% over the book's 31.5 line; this leg is 29.5 at -161 (book 59%, model 55%). Projected for 34.1 minutes; UTA +4.5 spread."
+      }
+    ],
+    "combined_odds": 136,
+    "status": "pending",
+    "checked_at": "2026-12-30T14:37:32Z"
   }
 }
