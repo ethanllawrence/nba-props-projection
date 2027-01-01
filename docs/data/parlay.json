@@ -5532,7 +5532,7 @@
   ],
   "early": {},
   "note": "3 PRA overs (2 if no 3-leg parlay fits) from the greenest stars on the board (book PRA line 30.5+, our projection furthest over it), one per game, at about +100 to +300 real odds. First picked the evening before, refreshed by each run, then re-picked from the full morning board and locked. Graded the next morning. It's for fun: expect the book's cut over time.",
-  "generated_at": "2027-01-01T10:31:16Z",
+  "generated_at": "2027-01-01T13:17:14Z",
   "early_history": [
     {
       "date": "2026-10-20",
@@ -5772,11 +5772,63 @@
   "today": {
     "date": "2027-01-01",
     "method": "night",
-    "picked_at": "2027-01-01T10:31:16Z",
+    "picked_at": "2027-01-01T13:17:14Z",
     "missing_games": [],
-    "candidates": 7,
-    "legs": [],
-    "status": "none",
-    "note": "No parlay yet: only Tyrese Maxey and Joel Embiid and Jaylen Brown fit, and they're in the same game (one leg per game)."
+    "candidates": 10,
+    "legs": [
+      {
+        "player": "Tyrese Maxey",
+        "player_id": "4431678",
+        "game_id": "401910238",
+        "team": "PHI",
+        "opp": "MIL",
+        "home": false,
+        "time_et": "6:00 PM",
+        "stat": "pra",
+        "side": "over",
+        "line": 31.5,
+        "line_type": "main",
+        "book_line": 31.5,
+        "proj": 34.1,
+        "prob": 0.561,
+        "book_prob": 0.514,
+        "gap": 0.047,
+        "odds": -116,
+        "book": "DraftKings",
+        "blowout_risk": "medium",
+        "minutes_confidence": "high",
+        "green": 0.0811,
+        "tier": 2,
+        "reasoning": "Model projects 34.1 PRA, 8% over the book's 31.5 line; this leg is 31.5 at -116 (book 51%, model 56%). Projected for 33.6 minutes; PHI -11.5 spread."
+      },
+      {
+        "player": "Keyonte George",
+        "player_id": "4433627",
+        "game_id": "401910240",
+        "team": "UTA",
+        "opp": "BOS",
+        "home": true,
+        "time_et": "7:30 PM",
+        "stat": "pra",
+        "side": "over",
+        "line": 24.5,
+        "line_type": "alt",
+        "book_line": 30.5,
+        "proj": 32.1,
+        "prob": 0.755,
+        "book_prob": 0.743,
+        "gap": 0.012,
+        "odds": -347,
+        "book": "DraftKings",
+        "blowout_risk": "medium",
+        "minutes_confidence": "high",
+        "green": 0.054,
+        "tier": 2,
+        "reasoning": "Model projects 32.1 PRA, 5% over the book's 30.5 line; this leg is 24.5 at -347 (book 74%, model 76%). Projected for 34.5 minutes; UTA +8.5 spread."
+      }
+    ],
+    "combined_odds": 140,
+    "status": "pending",
+    "checked_at": "2027-01-01T13:17:14Z"
   }
 }
