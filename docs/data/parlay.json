@@ -5532,7 +5532,7 @@
   ],
   "early": {},
   "note": "3 PRA overs (2 if no 3-leg parlay fits) from the greenest stars on the board (book PRA line 30.5+, our projection furthest over it), one per game, at about +100 to +300 real odds. First picked the evening before, refreshed by each run, then re-picked from the full morning board and locked. Graded the next morning. It's for fun: expect the book's cut over time.",
-  "generated_at": "2027-01-01T15:15:01Z",
+  "generated_at": "2027-01-01T20:42:25Z",
   "early_history": [
     {
       "date": "2026-10-20",
@@ -5789,17 +5789,17 @@
         "line": 31.5,
         "line_type": "main",
         "book_line": 31.5,
-        "proj": 34.1,
-        "prob": 0.561,
-        "book_prob": 0.514,
-        "gap": 0.047,
-        "odds": -116,
+        "proj": 33.9,
+        "prob": 0.555,
+        "book_prob": 0.522,
+        "gap": 0.033,
+        "odds": -120,
         "book": "DraftKings",
-        "blowout_risk": "medium",
+        "blowout_risk": "high",
         "minutes_confidence": "high",
-        "green": 0.0811,
-        "tier": 2,
-        "reasoning": "Model projects 34.1 PRA, 8% over the book's 31.5 line; this leg is 31.5 at -116 (book 51%, model 56%). Projected for 33.6 minutes; PHI -11.5 spread."
+        "green": 0.0761,
+        "reasoning": "Model projects 33.9 PRA, 8% over the book's 31.5 line; this leg is 31.5 at -120 (book 52%, model 56%). Projected for 32.8 minutes; PHI -12.5 spread.",
+        "night_odds": -116
       },
       {
         "player": "Keyonte George",
@@ -5816,19 +5816,39 @@
         "book_line": 30.5,
         "proj": 32.1,
         "prob": 0.755,
-        "book_prob": 0.743,
-        "gap": 0.012,
-        "odds": -347,
+        "book_prob": 0.75,
+        "gap": 0.005,
+        "odds": -363,
         "book": "DraftKings",
         "blowout_risk": "medium",
         "minutes_confidence": "high",
         "green": 0.054,
-        "tier": 2,
-        "reasoning": "Model projects 32.1 PRA, 5% over the book's 30.5 line; this leg is 24.5 at -347 (book 74%, model 76%). Projected for 34.5 minutes; UTA +8.5 spread."
+        "reasoning": "Model projects 32.1 PRA, 5% over the book's 30.5 line; this leg is 24.5 at -363 (book 75%, model 76%). Projected for 34.6 minutes; UTA +8.5 spread.",
+        "night_odds": -347
       }
     ],
-    "combined_odds": 140,
+    "combined_odds": 134,
     "status": "pending",
-    "checked_at": "2027-01-01T15:15:01Z"
+    "checked_at": "2027-01-01T20:42:25Z",
+    "night": {
+      "combined_odds": 140,
+      "picked_at": "2027-01-01T13:17:14Z",
+      "legs": [
+        {
+          "player": "Tyrese Maxey",
+          "stat": "pra",
+          "line": 31.5,
+          "odds": -116
+        },
+        {
+          "player": "Keyonte George",
+          "stat": "pra",
+          "line": 24.5,
+          "odds": -347
+        }
+      ]
+    },
+    "morning_checked": "2027-01-01T20:42:25Z",
+    "changes": []
   }
 }
