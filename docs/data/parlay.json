@@ -5376,11 +5376,163 @@
         }
       ],
       "result": "win"
+    },
+    {
+      "date": "2026-12-31",
+      "method": "night",
+      "picked_at": "2026-12-31T12:47:36Z",
+      "missing_games": [],
+      "candidates": 6,
+      "legs": [
+        {
+          "player": "Jamal Murray",
+          "player_id": "3936299",
+          "game_id": "401910230",
+          "team": "DEN",
+          "opp": "MIN",
+          "home": false,
+          "time_et": "2:00 PM",
+          "stat": "pra",
+          "side": "over",
+          "line": 34.5,
+          "line_type": "alt",
+          "book_line": 36.5,
+          "proj": 37.0,
+          "prob": 0.556,
+          "book_prob": 0.597,
+          "gap": -0.042,
+          "odds": -166,
+          "book": "DraftKings",
+          "blowout_risk": "low",
+          "minutes_confidence": "high",
+          "green": 0.013,
+          "reasoning": "Model projects 37.0 PRA, 1% over the book's 36.5 line; this leg is 34.5 at -166 (book 60%, model 56%). Projected for 35.6 minutes; DEN -1.5 spread.",
+          "night_odds": -162,
+          "actual": 44,
+          "hit": true
+        },
+        {
+          "player": "Austin Reaves",
+          "player_id": "4066457",
+          "game_id": "401910232",
+          "team": "LAL",
+          "opp": "NOP",
+          "home": false,
+          "time_et": "6:00 PM",
+          "stat": "pra",
+          "side": "over",
+          "line": 29.5,
+          "line_type": "alt",
+          "book_line": 34.5,
+          "proj": 34.8,
+          "prob": 0.661,
+          "book_prob": 0.704,
+          "gap": -0.043,
+          "odds": -279,
+          "book": "DraftKings",
+          "blowout_risk": "medium",
+          "minutes_confidence": "high",
+          "green": 0.0075,
+          "reasoning": "Model projects 34.8 PRA, 1% over the book's 34.5 line; this leg is 29.5 at -279 (book 70%, model 66%). Projected for 34.9 minutes; LAL -10.5 spread.",
+          "actual": 44,
+          "hit": true
+        },
+        {
+          "player": "Bam Adebayo",
+          "player_id": "4066261",
+          "game_id": "401910233",
+          "team": "MIA",
+          "opp": "OKC",
+          "home": false,
+          "time_et": "6:00 PM",
+          "stat": "pra",
+          "side": "over",
+          "line": 29.5,
+          "line_type": "alt",
+          "book_line": 30.5,
+          "proj": 30.7,
+          "prob": 0.509,
+          "book_prob": 0.553,
+          "gap": -0.044,
+          "odds": -137,
+          "book": "DraftKings",
+          "blowout_risk": "low",
+          "minutes_confidence": "high",
+          "green": 0.0064,
+          "reasoning": "Model projects 30.7 PRA, 1% over the book's 30.5 line; this leg is 29.5 at -137 (book 55%, model 51%). Projected for 32.8 minutes; MIA +2.5 spread.",
+          "actual": 27,
+          "hit": false
+        }
+      ],
+      "combined_odds": 277,
+      "status": "loss",
+      "first_picked_at": "2026-12-31T10:00:57Z",
+      "refreshed": 1,
+      "checked_at": "2027-01-01T02:23:17Z",
+      "morning_repick": true,
+      "night": {
+        "combined_odds": 286,
+        "picked_at": "2026-12-31T12:47:36Z",
+        "legs": [
+          {
+            "player": "Victor Wembanyama",
+            "stat": "pra",
+            "line": 39.5,
+            "odds": -195
+          },
+          {
+            "player": "James Harden",
+            "stat": "pra",
+            "line": 29.5,
+            "odds": -173
+          },
+          {
+            "player": "Jamal Murray",
+            "stat": "pra",
+            "line": 34.5,
+            "odds": -162
+          }
+        ]
+      },
+      "morning_checked": "2026-12-31T20:26:33Z",
+      "changes": [
+        {
+          "out": {
+            "player": "Victor Wembanyama",
+            "stat": "pra",
+            "line": 39.5,
+            "odds": -195
+          },
+          "why": "re-picked from the morning board",
+          "in": {
+            "player": "Austin Reaves",
+            "stat": "pra",
+            "line": 29.5,
+            "odds": -279
+          }
+        },
+        {
+          "out": {
+            "player": "James Harden",
+            "stat": "pra",
+            "line": 29.5,
+            "odds": -173
+          },
+          "why": "re-picked from the morning board",
+          "in": {
+            "player": "Bam Adebayo",
+            "stat": "pra",
+            "line": 29.5,
+            "odds": -137
+          }
+        }
+      ],
+      "result": "loss"
     }
   ],
   "early": {},
   "note": "3 PRA overs (2 if no 3-leg parlay fits) from the greenest stars on the board (book PRA line 30.5+, our projection furthest over it), one per game, at about +100 to +300 real odds. First picked the evening before, refreshed by each run, then re-picked from the full morning board and locked. Graded the next morning. It's for fun: expect the book's cut over time.",
-  "generated_at": "2027-01-01T02:23:17Z",
+  "generated_at": "2027-01-01T10:31:16Z",
   "early_history": [
     {
       "date": "2026-10-20",
@@ -5618,148 +5770,13 @@
   ],
   "history_start": "2026-11-04",
   "today": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "method": "night",
-    "picked_at": "2026-12-31T12:47:36Z",
+    "picked_at": "2027-01-01T10:31:16Z",
     "missing_games": [],
-    "candidates": 6,
-    "legs": [
-      {
-        "player": "Jamal Murray",
-        "player_id": "3936299",
-        "game_id": "401910230",
-        "team": "DEN",
-        "opp": "MIN",
-        "home": false,
-        "time_et": "2:00 PM",
-        "stat": "pra",
-        "side": "over",
-        "line": 34.5,
-        "line_type": "alt",
-        "book_line": 36.5,
-        "proj": 37.0,
-        "prob": 0.556,
-        "book_prob": 0.597,
-        "gap": -0.042,
-        "odds": -166,
-        "book": "DraftKings",
-        "blowout_risk": "low",
-        "minutes_confidence": "high",
-        "green": 0.013,
-        "reasoning": "Model projects 37.0 PRA, 1% over the book's 36.5 line; this leg is 34.5 at -166 (book 60%, model 56%). Projected for 35.6 minutes; DEN -1.5 spread.",
-        "night_odds": -162
-      },
-      {
-        "player": "Austin Reaves",
-        "player_id": "4066457",
-        "game_id": "401910232",
-        "team": "LAL",
-        "opp": "NOP",
-        "home": false,
-        "time_et": "6:00 PM",
-        "stat": "pra",
-        "side": "over",
-        "line": 29.5,
-        "line_type": "alt",
-        "book_line": 34.5,
-        "proj": 34.8,
-        "prob": 0.661,
-        "book_prob": 0.704,
-        "gap": -0.043,
-        "odds": -279,
-        "book": "DraftKings",
-        "blowout_risk": "medium",
-        "minutes_confidence": "high",
-        "green": 0.0075,
-        "reasoning": "Model projects 34.8 PRA, 1% over the book's 34.5 line; this leg is 29.5 at -279 (book 70%, model 66%). Projected for 34.9 minutes; LAL -10.5 spread."
-      },
-      {
-        "player": "Bam Adebayo",
-        "player_id": "4066261",
-        "game_id": "401910233",
-        "team": "MIA",
-        "opp": "OKC",
-        "home": false,
-        "time_et": "6:00 PM",
-        "stat": "pra",
-        "side": "over",
-        "line": 29.5,
-        "line_type": "alt",
-        "book_line": 30.5,
-        "proj": 30.7,
-        "prob": 0.509,
-        "book_prob": 0.553,
-        "gap": -0.044,
-        "odds": -137,
-        "book": "DraftKings",
-        "blowout_risk": "low",
-        "minutes_confidence": "high",
-        "green": 0.0064,
-        "reasoning": "Model projects 30.7 PRA, 1% over the book's 30.5 line; this leg is 29.5 at -137 (book 55%, model 51%). Projected for 32.8 minutes; MIA +2.5 spread."
-      }
-    ],
-    "combined_odds": 277,
-    "status": "pending",
-    "first_picked_at": "2026-12-31T10:00:57Z",
-    "refreshed": 1,
-    "checked_at": "2027-01-01T02:23:17Z",
-    "morning_repick": true,
-    "night": {
-      "combined_odds": 286,
-      "picked_at": "2026-12-31T12:47:36Z",
-      "legs": [
-        {
-          "player": "Victor Wembanyama",
-          "stat": "pra",
-          "line": 39.5,
-          "odds": -195
-        },
-        {
-          "player": "James Harden",
-          "stat": "pra",
-          "line": 29.5,
-          "odds": -173
-        },
-        {
-          "player": "Jamal Murray",
-          "stat": "pra",
-          "line": 34.5,
-          "odds": -162
-        }
-      ]
-    },
-    "morning_checked": "2026-12-31T20:26:33Z",
-    "changes": [
-      {
-        "out": {
-          "player": "Victor Wembanyama",
-          "stat": "pra",
-          "line": 39.5,
-          "odds": -195
-        },
-        "why": "re-picked from the morning board",
-        "in": {
-          "player": "Austin Reaves",
-          "stat": "pra",
-          "line": 29.5,
-          "odds": -279
-        }
-      },
-      {
-        "out": {
-          "player": "James Harden",
-          "stat": "pra",
-          "line": 29.5,
-          "odds": -173
-        },
-        "why": "re-picked from the morning board",
-        "in": {
-          "player": "Bam Adebayo",
-          "stat": "pra",
-          "line": 29.5,
-          "odds": -137
-        }
-      }
-    ]
+    "candidates": 7,
+    "legs": [],
+    "status": "none",
+    "note": "No parlay yet: only Tyrese Maxey and Joel Embiid and Jaylen Brown fit, and they're in the same game (one leg per game)."
   }
 }
